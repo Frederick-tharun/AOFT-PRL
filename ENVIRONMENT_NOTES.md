@@ -9,6 +9,7 @@
 - timm version: 0.9.16
 - NumPy version: 1.26.4
 - SciPy version: 1.13.1
+- Matplotlib version: 3.9.2
 - Python/timm choice: Python 3.10 and 3.11 are unavailable directly and through modules. Python 3.12 is available, and pinned timm 0.9.16 declares Python 3.12 support while retaining `create_scheduler`, `NativeScaler`, and `model_parameters` at the import paths used by this repository.
 - Environment creation commands:
 
