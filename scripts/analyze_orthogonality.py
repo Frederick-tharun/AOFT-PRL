@@ -187,44 +187,60 @@ def probability_density(angles: np.ndarray, edges: np.ndarray) -> np.ndarray:
     return counts.astype(np.float64) / (angles.size * widths)
 
 
-def add_layer_lines(
+def add_layer_histograms(
     ax: plt.Axes,
     matrix_type: str,
     blocks: list[int],
     densities: dict[tuple[str, int], np.ndarray],
-    centers: np.ndarray,
+    edges: np.ndarray,
     colors: np.ndarray,
 ) -> None:
+    centers = (edges[:-1] + edges[1:]) / 2.0
+    widths = np.diff(edges)
     for color_index, block in enumerate(blocks):
         density = densities[(matrix_type, block)]
-        ax.plot(
+        ax.bar(
             centers,
             density,
+            width=widths,
+            align="center",
             color=colors[color_index],
-            linewidth=1.2,
-            alpha=0.9,
+            edgecolor=colors[color_index],
+            linewidth=0.3,
+            alpha=0.22,
             label=f"Encoder Block {block + 1}",
         )
     ax.set_xlim(0.0, 180.0)
     ax.set_xlabel("Angle (Degree)")
     ax.set_ylabel("Probability Density")
-    ax.grid(alpha=0.2, linewidth=0.5)
+    ax.set_axisbelow(True)
+    ax.grid(axis="y", alpha=0.2, linewidth=0.5)
 
 
 def save_figure1(
     output_dir: Path,
     blocks: list[int],
     densities: dict[tuple[str, int], np.ndarray],
-    centers: np.ndarray,
+    edges: np.ndarray,
     colors: np.ndarray,
 ) -> None:
     fig, axes = plt.subplots(1, 2, figsize=(13, 4.8), sharex=True, sharey=True)
     for ax, matrix_type, title in zip(axes, ("Wq", "Wv"), ("(a) Wq", "(b) Wv")):
-        add_layer_lines(ax, matrix_type, blocks, densities, centers, colors)
+        add_layer_histograms(ax, matrix_type, blocks, densities, edges, colors)
         ax.set_title(title)
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="center left", bbox_to_anchor=(0.89, 0.5), frameon=False)
-    fig.tight_layout(rect=(0.0, 0.0, 0.88, 1.0))
+    fig.legend(
+        handles,
+        labels,
+        loc="lower center",
+        bbox_to_anchor=(0.5, -0.01),
+        ncol=6,
+        columnspacing=1.0,
+        handlelength=1.4,
+        fontsize=8,
+        frameon=False,
+    )
+    fig.tight_layout(rect=(0.0, 0.12, 1.0, 1.0))
     path = output_dir / "figure1_Wq_Wv.png"
     fig.savefig(path, dpi=300, bbox_inches="tight")
     plt.close(fig)
@@ -235,12 +251,12 @@ def save_figure8(
     output_dir: Path,
     blocks: list[int],
     densities: dict[tuple[str, int], np.ndarray],
-    centers: np.ndarray,
+    edges: np.ndarray,
     colors: np.ndarray,
 ) -> None:
     fig, axes = plt.subplots(2, 3, figsize=(15, 8.5), sharex=True)
     for ax, matrix_type in zip(axes.flat, MATRIX_ORDER):
-        add_layer_lines(ax, matrix_type, blocks, densities, centers, colors)
+        add_layer_histograms(ax, matrix_type, blocks, densities, edges, colors)
         ax.set_title(matrix_type)
     handles, labels = axes.flat[0].get_legend_handles_labels()
     fig.legend(
@@ -249,6 +265,9 @@ def save_figure8(
         loc="lower center",
         bbox_to_anchor=(0.5, -0.01),
         ncol=6,
+        columnspacing=1.0,
+        handlelength=1.4,
+        fontsize=8,
         frameon=False,
     )
     fig.tight_layout(rect=(0.0, 0.08, 1.0, 1.0))
@@ -312,8 +331,6 @@ def main() -> int:
             edges = np.append(edges, 180.0)
         else:
             edges[-1] = 180.0
-        centers = (edges[:-1] + edges[1:]) / 2.0
-
         rows: list[dict[str, object]] = []
         densities: dict[tuple[str, int], np.ndarray] = {}
         with np.load(checkpoint, allow_pickle=False) as weights:
@@ -340,11 +357,11 @@ def main() -> int:
 
         colors = plt.get_cmap("tab20")(np.linspace(0.0, 1.0, max(len(blocks), 2)))
         if {"Wq", "Wv"}.issubset(matrix_types):
-            save_figure1(output_dir, blocks, densities, centers, colors)
+            save_figure1(output_dir, blocks, densities, edges, colors)
         else:
             print("Skipped figure1_Wq_Wv.png because Wq and Wv were not both selected")
         if set(MATRIX_ORDER).issubset(matrix_types):
-            save_figure8(output_dir, blocks, densities, centers, colors)
+            save_figure8(output_dir, blocks, densities, edges, colors)
         else:
             print("Skipped figure8_all_matrices.png because not all six matrices were selected")
 
