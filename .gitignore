@@ -1,2 +1,6 @@
 .venv/
 checkpoints/
+
+logs/
+results/orthogonality/block0_sanity/
+results/orthogonality/previous_line_plots/
