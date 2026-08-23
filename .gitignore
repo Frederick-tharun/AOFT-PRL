@@ -7,3 +7,8 @@ results/orthogonality/previous_line_plots/
 
 aoft_table2_review.tar.gz
 aoft_table2_final_review.tar.gz
+
+.vtab-data-venv/
+
+vtab_phase_b2_review.tar.gz
+vtab_legacy_final_review.tar.gz

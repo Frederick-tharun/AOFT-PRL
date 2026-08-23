@@ -25,6 +25,7 @@ from model.vtab_methods import (
     build_vtab_model,
     parameter_counts,
     peft_parameters,
+    trainable_parameters,
 )
 
 from model.vit_table2 import (
@@ -36,6 +37,7 @@ from model.vit_table2 import (
     FC_0,
     FC_1,
     Block,
+    VisionTransformerTable2,
 )
 
 
@@ -253,9 +255,35 @@ class MethodStructureTests(unittest.TestCase):
                 self._dispose(plain)
                 self._dispose(scaled)
 
-        with self.assertRaisesRegex(ValueError, "explicit method name"):
-            build_vtab_model("lora_aoft", num_classes=2, aoft_use_scaling=True)
-        with self.assertRaisesRegex(ValueError, "explicit method name"):
+        direct_expectations = {
+            "lora_aoft": False,
+            "lora_aoft_star": True,
+            "adapter_aoft": False,
+            "adapter_aoft_star": True,
+        }
+        for method, expected_scaling in direct_expectations.items():
+            with self.subTest(direct_method=method):
+                model = VisionTransformerTable2(
+                    CONFIGS["testing"],
+                    method=method,
+                    rank=1,
+                )
+                block = model.transformer.encoder.layer[0]
+                module = (
+                    block.attn.query
+                    if method.startswith("lora")
+                    else block.ffn_adapter
+                )
+                self.assertEqual(module.use_scaling, expected_scaling)
+                self._dispose(model)
+
+        with self.assertRaises(TypeError):
+            VisionTransformerTable2(
+                CONFIGS["testing"],
+                method="lora_aoft",
+                aoft_use_scaling=True,
+            )
+        with self.assertRaises(TypeError):
             build_vtab_model(
                 "adapter_aoft_star",
                 num_classes=2,
@@ -270,8 +298,6 @@ class MethodStructureTests(unittest.TestCase):
                     method=method,
                     rank=8,
                     alpha=8.0,
-                    aoft_use_scaling=False,
-                    adapter_use_scaling=method.endswith("_star"),
                     drop_path=0.0,
                 ).eval()
                 observed = {}
@@ -424,6 +450,76 @@ class CheckpointForwardAndGradientTests(unittest.TestCase):
                             torch.from_numpy(weights[f"{root}/{key}/bias"]).reshape(-1),
                         )
         self._dispose(model)
+
+    def test_full_model_multistep_zero_head_dynamics(self) -> None:
+        config = CONFIGS["testing"].copy_and_resolve_references()
+        config.hidden_size = 8
+        config.transformer.mlp_dim = 16
+        config.transformer.num_heads = 2
+        config.transformer.num_layers = 2
+
+        for method in PRIMARY_METHODS:
+            with self.subTest(method=method):
+                torch.manual_seed(101)
+                model = VisionTransformerTable2(
+                    config,
+                    method=method,
+                    img_size=16,
+                    num_classes=3,
+                    rank=8,
+                    zero_head=True,
+                ).eval()
+                model.requires_grad_(False)
+                selected_peft = peft_parameters(model)
+                selected_head = tuple(model.head.parameters())
+                for parameter in selected_peft + selected_head:
+                    parameter.requires_grad_(True)
+
+                peft_before = [parameter.detach().clone() for parameter in selected_peft]
+                head_before = [parameter.detach().clone() for parameter in selected_head]
+                frozen_before = [
+                    (name, parameter, parameter.detach().clone())
+                    for name, parameter in model.named_parameters()
+                    if not parameter.requires_grad
+                ]
+                optimizer = torch.optim.SGD(trainable_parameters(model), lr=0.05)
+                inputs = torch.randn(2, 3, 16, 16)
+                targets = torch.tensor([0, 1])
+                losses = []
+
+                for _step in range(3):
+                    optimizer.zero_grad(set_to_none=True)
+                    loss = F.cross_entropy(model(inputs), targets)
+                    self.assertTrue(torch.isfinite(loss))
+                    losses.append(loss.detach())
+                    loss.backward()
+                    optimizer.step()
+                    for module in model.modules():
+                        if isinstance(module, (AOFTLinear, AOFTAdapter)):
+                            assert_safe_ao_denominator(module.q_down0)
+                            assert_safe_ao_denominator(module.q_up0)
+
+                self.assertTrue(torch.stack(losses).isfinite().all())
+                self.assertTrue(
+                    any(
+                        not torch.equal(before, after)
+                        for before, after in zip(head_before, selected_head)
+                    )
+                )
+                self.assertTrue(
+                    any(
+                        not torch.equal(before, after)
+                        for before, after in zip(peft_before, selected_peft)
+                    )
+                )
+                for name, parameter, before in frozen_before:
+                    self.assertTrue(
+                        torch.equal(parameter, before),
+                        f"frozen backbone parameter changed: {name}",
+                    )
+
+                del optimizer, peft_before, head_before, frozen_before
+                self._dispose(model)
 
     def test_gradients_are_restricted_to_peft_and_head(self) -> None:
         for method in METHODS:

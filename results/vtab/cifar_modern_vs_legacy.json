@@ -1,0 +1,68 @@
+{
+  "identical": true,
+  "legacy_builder": "cifar100:3.0.2",
+  "legacy_root": "/home/woody/rlvl/rlvl177v/datasets/vtab_legacy_proof",
+  "legacy_split_expressions": {
+    "test": "test",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+train[45000:45200]",
+    "val200": "train[45000:45200]"
+  },
+  "modern_builder": "cifar100:3.0.2",
+  "modern_root": "/home/woody/rlvl/rlvl177v/datasets/vtab",
+  "modern_split_expressions": {
+    "test": "test",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+train[45000:45200]",
+    "val200": "train[45000:45200]"
+  },
+  "scope_note": "A CIFAR result does not establish invariance for any other VTAB task.",
+  "split_expressions_identical": true,
+  "splits": {
+    "test": {
+      "counts_identical": true,
+      "first_label_mismatch": null,
+      "first_pixel_hash_mismatch": null,
+      "first_source_id_mismatch": null,
+      "labels_identical": true,
+      "legacy_count": 10000,
+      "modern_count": 10000,
+      "pixel_hashes_identical": true,
+      "source_ids_identical": true
+    },
+    "train800": {
+      "counts_identical": true,
+      "first_label_mismatch": null,
+      "first_pixel_hash_mismatch": null,
+      "first_source_id_mismatch": null,
+      "labels_identical": true,
+      "legacy_count": 800,
+      "modern_count": 800,
+      "pixel_hashes_identical": true,
+      "source_ids_identical": true
+    },
+    "train800val200": {
+      "counts_identical": true,
+      "first_label_mismatch": null,
+      "first_pixel_hash_mismatch": null,
+      "first_source_id_mismatch": null,
+      "labels_identical": true,
+      "legacy_count": 1000,
+      "modern_count": 1000,
+      "pixel_hashes_identical": true,
+      "source_ids_identical": true
+    },
+    "val200": {
+      "counts_identical": true,
+      "first_label_mismatch": null,
+      "first_pixel_hash_mismatch": null,
+      "first_source_id_mismatch": null,
+      "labels_identical": true,
+      "legacy_count": 200,
+      "modern_count": 200,
+      "pixel_hashes_identical": true,
+      "source_ids_identical": true
+    }
+  },
+  "task": "cifar"
+}

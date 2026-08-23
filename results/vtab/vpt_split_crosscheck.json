@@ -1,0 +1,54 @@
+{
+  "checked_utc_date": "2026-08-23",
+  "official_release": {
+    "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567",
+    "filename": "vtab_trainval_splits.json",
+    "google_drive_url": "https://drive.google.com/drive/folders/1mnvxTkYxmOr2W9QjcgS64UBpoJ4UmKaM",
+    "google_drive_status": "HTTP 404",
+    "box_url": "https://cornell.app.box.com/v/vptfgvcsplits",
+    "box_status": "HTTP 404",
+    "official_file_retrieved": false
+  },
+  "secondary_evidence": {
+    "status": "used only because both first-party release URLs were inaccessible",
+    "copies": [
+      "ChengHan111/E2VPT master",
+      "ChengHan111/VPT-or-FT main"
+    ],
+    "copies_byte_identical": true,
+    "sha256": "812741d9e08941c675b1254af16822f3b6d86723afa85d450b06429d45b3d925"
+  },
+  "crosscheck": {
+    "cifar": {
+      "release_key": "cifar(num_classes=100)",
+      "train800": {
+        "proof_count": 800,
+        "release_count": 800,
+        "multiset_identical": true,
+        "sequence_identical": false,
+        "interpretation": "same selected identities; VPT training loader shuffles order"
+      },
+      "val200": {
+        "proof_count": 200,
+        "release_count": 200,
+        "multiset_identical": true,
+        "sequence_identical": true
+      },
+      "status": "PASS"
+    },
+    "caltech101": {
+      "release_key": "caltech101",
+      "proof_train_count": 800,
+      "release_train_count": 800,
+      "proof_val_count": 200,
+      "release_val_count": 200,
+      "status": "NOT_USABLE_FOR_UNIQUE_IDENTITY",
+      "reason": "release values are repeated basenames without class or path; no mapping was invented"
+    },
+    "explicitly_unavailable_in_vpt_release": [
+      "dsprites",
+      "smallnorb",
+      "svhn"
+    ]
+  }
+}

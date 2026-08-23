@@ -27,6 +27,16 @@ CONFIGS = {
     "ViT-B_16": configs.get_b16_config(),
     "testing": configs.get_testing(),
 }
+SUPPORTED_METHODS = frozenset(
+    {
+        "lora",
+        "lora_aoft",
+        "lora_aoft_star",
+        "adapter",
+        "adapter_aoft",
+        "adapter_aoft_star",
+    }
+)
 
 
 def np2th(weights: np.ndarray, conv: bool = False) -> torch.Tensor:
@@ -51,7 +61,6 @@ def _attention_linear(
     adapted: bool,
     rank: int,
     alpha: float,
-    aoft_use_scaling: bool,
 ) -> nn.Module:
     if not adapted:
         return nn.Linear(in_features, out_features, bias=True)
@@ -68,7 +77,7 @@ def _attention_linear(
             in_features,
             out_features,
             rank=rank,
-            use_scaling=aoft_use_scaling,
+            use_scaling=method == "lora_aoft_star",
             lambda_init="normal",
             bias=True,
         )
@@ -83,7 +92,6 @@ class Attention(nn.Module):
         method: str,
         rank: int,
         alpha: float,
-        aoft_use_scaling: bool,
     ) -> None:
         super().__init__()
         self.num_attention_heads = config.transformer["num_heads"]
@@ -94,7 +102,6 @@ class Attention(nn.Module):
             "method": method,
             "rank": rank,
             "alpha": alpha,
-            "aoft_use_scaling": aoft_use_scaling,
         }
         self.query = _attention_linear(
             in_features=config.hidden_size,
@@ -166,8 +173,6 @@ class Block(nn.Module):
         method: str,
         rank: int,
         alpha: float,
-        aoft_use_scaling: bool,
-        adapter_use_scaling: bool,
         drop_path: float,
     ) -> None:
         super().__init__()
@@ -178,7 +183,6 @@ class Block(nn.Module):
             method=method,
             rank=rank,
             alpha=alpha,
-            aoft_use_scaling=aoft_use_scaling,
         )
         self.ffn = MLP(config)
         self.drop_path1 = nn.Dropout(drop_path)
@@ -194,7 +198,7 @@ class Block(nn.Module):
             self.ffn_adapter = AOFTAdapter(
                 hidden_dim=config.hidden_size,
                 rank=rank,
-                use_scaling=adapter_use_scaling,
+                use_scaling=method == "adapter_aoft_star",
                 lambda_init="uniform",
             )
         else:
@@ -218,8 +222,6 @@ class Encoder(nn.Module):
         method: str,
         rank: int,
         alpha: float,
-        aoft_use_scaling: bool,
-        adapter_use_scaling: bool,
         drop_path: float,
     ) -> None:
         super().__init__()
@@ -231,8 +233,6 @@ class Encoder(nn.Module):
                     method=method,
                     rank=rank,
                     alpha=alpha,
-                    aoft_use_scaling=aoft_use_scaling,
-                    adapter_use_scaling=adapter_use_scaling,
                     drop_path=float(rates[index]),
                 )
                 for index in range(config.transformer["num_layers"])
@@ -281,8 +281,6 @@ class Transformer(nn.Module):
         method: str,
         rank: int,
         alpha: float,
-        aoft_use_scaling: bool,
-        adapter_use_scaling: bool,
         drop_path: float,
     ) -> None:
         super().__init__()
@@ -292,8 +290,6 @@ class Transformer(nn.Module):
             method=method,
             rank=rank,
             alpha=alpha,
-            aoft_use_scaling=aoft_use_scaling,
-            adapter_use_scaling=adapter_use_scaling,
             drop_path=drop_path,
         )
 
@@ -313,12 +309,13 @@ class VisionTransformerTable2(nn.Module):
         num_classes: int = 100,
         rank: int = 8,
         alpha: float = 8.0,
-        aoft_use_scaling: bool = False,
-        adapter_use_scaling: bool = True,
         drop_path: float = 0.0,
         zero_head: bool = True,
     ) -> None:
         super().__init__()
+        if method not in SUPPORTED_METHODS:
+            choices = ", ".join(sorted(SUPPORTED_METHODS))
+            raise ValueError(f"unknown method {method!r}; choose one of: {choices}")
         self.method = method
         self.num_classes = num_classes
         self.classifier = config.classifier
@@ -329,8 +326,6 @@ class VisionTransformerTable2(nn.Module):
             method=method,
             rank=rank,
             alpha=alpha,
-            aoft_use_scaling=aoft_use_scaling,
-            adapter_use_scaling=adapter_use_scaling,
             drop_path=drop_path,
         )
         self.head = nn.Linear(config.hidden_size, num_classes)

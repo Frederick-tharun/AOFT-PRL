@@ -193,8 +193,6 @@ def build_vtab_model(
     img_size: int = 224,
     rank: int = 8,
     alpha: float = 8.0,
-    aoft_use_scaling: bool | None = None,
-    adapter_use_scaling: bool | None = None,
     drop_path: float = 0.0,
     zero_head: bool = True,
 ) -> VisionTransformerTable2:
@@ -204,24 +202,6 @@ def build_vtab_model(
     if method == "lora" and alpha != 8.0:
         raise ValueError("the frozen Table-2 reproduction protocol requires alpha 8")
 
-    expected_aoft_scaling = method == "lora_aoft_star"
-    expected_adapter_scaling = method == "adapter_aoft_star"
-    if aoft_use_scaling is not None and aoft_use_scaling != expected_aoft_scaling:
-        raise ValueError(
-            "AOFT scaling is encoded in the explicit method name; use "
-            "'lora_aoft' or 'lora_aoft_star'"
-        )
-    if (
-        adapter_use_scaling is not None
-        and adapter_use_scaling != expected_adapter_scaling
-    ):
-        raise ValueError(
-            "Adapter AOFT scaling is encoded in the explicit method name; use "
-            "'adapter_aoft' or 'adapter_aoft_star'"
-        )
-    aoft_use_scaling = expected_aoft_scaling
-    adapter_use_scaling = expected_adapter_scaling
-
     model = VisionTransformerTable2(
         CONFIGS["ViT-B_16"],
         method=method,
@@ -229,8 +209,6 @@ def build_vtab_model(
         num_classes=num_classes,
         rank=rank,
         alpha=alpha,
-        aoft_use_scaling=aoft_use_scaling,
-        adapter_use_scaling=adapter_use_scaling,
         drop_path=drop_path,
         zero_head=zero_head,
     )
