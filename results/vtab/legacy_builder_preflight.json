@@ -1,6 +1,7 @@
 {
   "builders": [
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "label": true
@@ -8,6 +9,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "caltech101:3.0.1",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "label"
@@ -16,6 +18,7 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "label": true
@@ -23,6 +26,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "cifar100:3.0.2",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "label"
@@ -31,6 +35,7 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "label": true
@@ -38,6 +43,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "dtd:3.0.1",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "label"
@@ -46,6 +52,9 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {
+        "scipy.io": true
+      },
       "feature_availability": {
         "image": true,
         "label": true
@@ -53,6 +62,9 @@
       "instantiated": true,
       "reason": null,
       "requested": "oxford_flowers102:2.1.1",
+      "required_dependencies": [
+        "scipy.io"
+      ],
       "required_features": [
         "image",
         "label"
@@ -61,6 +73,7 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "label": true
@@ -68,6 +81,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "oxford_iiit_pet:3.2.0",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "label"
@@ -76,6 +90,7 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "label": true
@@ -83,6 +98,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "svhn_cropped:3.0.0",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "label"
@@ -91,6 +107,7 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "label": true
@@ -98,6 +115,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "sun397/tfds:4.0.0",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "label"
@@ -106,6 +124,7 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "label": true
@@ -113,6 +132,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "patch_camelyon:2.0.0",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "label"
@@ -121,6 +141,7 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "label": true
@@ -128,6 +149,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "eurosat/rgb:2.0.0",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "label"
@@ -136,6 +158,7 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "objects.pixel_coords": true,
@@ -144,6 +167,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "clevr:3.1.0",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "objects.size",
@@ -153,6 +177,7 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "label": true
@@ -160,6 +185,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "dmlab:2.0.1",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "label"
@@ -168,6 +194,7 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "objects.location": true,
@@ -176,6 +203,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "kitti:3.2.0",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "objects.type",
@@ -185,6 +213,7 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "label_orientation": true,
@@ -193,6 +222,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "dsprites:2.0.0",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "label_x_position",
@@ -202,6 +232,7 @@
       "status": "PASS"
     },
     {
+      "dependency_availability": {},
       "feature_availability": {
         "image": true,
         "label_azimuth": true,
@@ -210,6 +241,7 @@
       "instantiated": true,
       "reason": null,
       "requested": "smallnorb:2.0.0",
+      "required_dependencies": [],
       "required_features": [
         "image",
         "label_azimuth",

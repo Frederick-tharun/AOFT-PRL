@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import importlib
 import json
 import platform
 from pathlib import Path
@@ -29,6 +30,10 @@ BUILDERS = (
     ("smallnorb:2.0.0", ("image", "label_azimuth", "label_elevation")),
 )
 
+BUILDER_DEPENDENCIES = {
+    "oxford_flowers102:2.1.1": ("scipy.io",),
+}
+
 
 def _feature_exists(features, dotted_path: str) -> bool:
     current = features
@@ -43,16 +48,26 @@ def _feature_exists(features, dotted_path: str) -> bool:
 def preflight(data_dir: Path) -> dict:
     rows = []
     for requested, required_features in BUILDERS:
+        required_dependencies = BUILDER_DEPENDENCIES.get(requested, ())
         row = {
             "requested": requested,
             "instantiated": False,
             "resolved_version": None,
             "required_features": list(required_features),
             "feature_availability": {},
+            "required_dependencies": list(required_dependencies),
+            "dependency_availability": {},
             "status": "BLOCKED",
             "reason": None,
         }
         try:
+            for dependency in required_dependencies:
+                try:
+                    importlib.import_module(dependency)
+                except ImportError:
+                    row["dependency_availability"][dependency] = False
+                else:
+                    row["dependency_availability"][dependency] = True
             builder = tfds.builder(requested, data_dir=str(data_dir))
             row["instantiated"] = True
             row["resolved_version"] = str(builder.info.version)
@@ -74,6 +89,15 @@ def preflight(data_dir: Path) -> dict:
                     if not available
                 ]
                 row["reason"] = "missing required features: {}".format(", ".join(missing))
+            elif not all(row["dependency_availability"].values()):
+                missing = [
+                    name
+                    for name, available in row["dependency_availability"].items()
+                    if not available
+                ]
+                row["reason"] = "missing required dependencies: {}".format(
+                    ", ".join(missing)
+                )
             else:
                 row["status"] = "PASS"
         except Exception as error:

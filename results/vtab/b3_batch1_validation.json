@@ -1,0 +1,596 @@
+{
+  "batch": "B3 Batch 1",
+  "completed_utc": "2026-08-24T10:53:27.561053+00:00",
+  "datasets": [
+    {
+      "actual_tfds_version": "3.0.1",
+      "aoft_loader": {
+        "batch_size": 4,
+        "dataset": "dtd",
+        "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+        "num_workers": 0,
+        "splits": {
+          "test": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 1880,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          "train800": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 800,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          "train800val200": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 1000,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          "val200": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 200,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          }
+        },
+        "status": "PASS",
+        "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+      },
+      "class_count": 47,
+      "completed_utc": "2026-08-24T10:19:19.565107+00:00",
+      "dataloader_status": "PASS",
+      "dataset": "dtd",
+      "first_preparation_status": "SKIPPED_VALID",
+      "historical_builder_split_counts": {
+        "test": 1880,
+        "train": 1880,
+        "validation": 1880
+      },
+      "idempotent_second_run_status": "SKIPPED_VALID",
+      "preflight_resolved_version": "3.0.1",
+      "provenance": {
+        "identity_method": "native_identifier:file_name",
+        "independent_source_ids": 2880,
+        "independent_source_ids_unique": true,
+        "native_identifier_records": 2880,
+        "native_identifiers_unique": true
+      },
+      "requested_tfds_builder": "dtd:3.0.1",
+      "requested_tfds_version": "3.0.1",
+      "split_counts": {
+        "test": 1880,
+        "train800": 800,
+        "train800val200": 1000,
+        "val200": 200
+      },
+      "split_expressions": {
+        "test": "test",
+        "train800": "train[:800]",
+        "train800val200": "train[:800]+validation[:200]",
+        "val200": "validation[:200]"
+      },
+      "storage": {
+        "download_cache_added_bytes": 0,
+        "download_cache_after_bytes": 2303379489,
+        "download_cache_before_bytes": 2303379489,
+        "exported_dataset_bytes": 1088750591,
+        "exported_images": 2880,
+        "human_readable": {
+          "download_cache_added_bytes": "0.00 B",
+          "download_cache_after_bytes": "2.15 GiB",
+          "download_cache_before_bytes": "2.15 GiB",
+          "exported_dataset_bytes": "1.01 GiB",
+          "prepared_tfds_record_bytes": "603.09 MiB",
+          "total_additional_bytes": "0.00 B"
+        },
+        "measurement": "apparent file bytes; per-task additions are before/after deltas",
+        "prepared_tfds_record_bytes": 632388143,
+        "total_additional_bytes": 0
+      },
+      "validation_errors": [],
+      "validation_status": "PASS",
+      "validation_warnings": []
+    },
+    {
+      "actual_tfds_version": "2.1.1",
+      "aoft_loader": {
+        "batch_size": 4,
+        "dataset": "oxford_flowers102",
+        "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+        "num_workers": 0,
+        "splits": {
+          "test": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 6149,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          "train800": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 800,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          "train800val200": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 1000,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          "val200": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 200,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          }
+        },
+        "status": "PASS",
+        "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+      },
+      "class_count": 102,
+      "completed_utc": "2026-08-24T10:37:27.350781+00:00",
+      "dataloader_status": "PASS",
+      "dataset": "oxford_flowers102",
+      "first_preparation_status": "PREPARED",
+      "historical_builder_split_counts": {
+        "test": 6149,
+        "train": 1020,
+        "validation": 1020
+      },
+      "idempotent_second_run_status": "SKIPPED_VALID",
+      "preflight_resolved_version": "2.1.1",
+      "provenance": {
+        "identity_method": "native_identifier:file_name",
+        "independent_source_ids": 7149,
+        "independent_source_ids_unique": true,
+        "native_identifier_records": 7149,
+        "native_identifiers_unique": true
+      },
+      "requested_tfds_builder": "oxford_flowers102:2.1.1",
+      "requested_tfds_version": "2.1.1",
+      "split_counts": {
+        "test": 6149,
+        "train800": 800,
+        "train800val200": 1000,
+        "val200": 200
+      },
+      "split_expressions": {
+        "test": "test",
+        "train800": "train[:800]",
+        "train800val200": "train[:800]+validation[:200]",
+        "val200": "validation[:200]"
+      },
+      "storage": {
+        "download_cache_added_bytes": 0,
+        "download_cache_after_bytes": 2303379489,
+        "download_cache_before_bytes": 2303379489,
+        "exported_dataset_bytes": 2934223905,
+        "exported_images": 7149,
+        "human_readable": {
+          "download_cache_added_bytes": "0.00 B",
+          "download_cache_after_bytes": "2.15 GiB",
+          "download_cache_before_bytes": "2.15 GiB",
+          "exported_dataset_bytes": "2.73 GiB",
+          "prepared_tfds_record_bytes": "331.47 MiB",
+          "total_additional_bytes": "3.06 GiB"
+        },
+        "measurement": "apparent file bytes; per-task additions are before/after deltas",
+        "prepared_tfds_record_bytes": 347576227,
+        "total_additional_bytes": 3281800132
+      },
+      "validation_errors": [],
+      "validation_status": "PASS",
+      "validation_warnings": []
+    },
+    {
+      "actual_tfds_version": "3.2.0",
+      "aoft_loader": {
+        "batch_size": 4,
+        "dataset": "oxford_iiit_pet",
+        "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+        "num_workers": 0,
+        "splits": {
+          "test": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 3669,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          "train800": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 800,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          "train800val200": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 1000,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          "val200": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 200,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          }
+        },
+        "status": "PASS",
+        "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+      },
+      "class_count": 37,
+      "completed_utc": "2026-08-24T10:43:31.807384+00:00",
+      "dataloader_status": "PASS",
+      "dataset": "oxford_iiit_pet",
+      "first_preparation_status": "PREPARED",
+      "historical_builder_split_counts": {
+        "test": 3669,
+        "train": 3680
+      },
+      "idempotent_second_run_status": "SKIPPED_VALID",
+      "preflight_resolved_version": "3.2.0",
+      "provenance": {
+        "identity_method": "native_identifier:file_name",
+        "independent_source_ids": 4669,
+        "independent_source_ids_unique": true,
+        "native_identifier_records": 4669,
+        "native_identifiers_unique": true
+      },
+      "requested_tfds_builder": "oxford_iiit_pet:3.2.0",
+      "requested_tfds_version": "3.2.0",
+      "split_counts": {
+        "test": 3669,
+        "train800": 800,
+        "train800val200": 1000,
+        "val200": 200
+      },
+      "split_expressions": {
+        "test": "test",
+        "train800": "train[:800]",
+        "train800val200": "train[:800]+train[2944:3144]",
+        "val200": "train[2944:3144]"
+      },
+      "storage": {
+        "download_cache_added_bytes": 1630364037,
+        "download_cache_after_bytes": 3933743526,
+        "download_cache_before_bytes": 2303379489,
+        "exported_dataset_bytes": 1450087204,
+        "exported_images": 4669,
+        "human_readable": {
+          "download_cache_added_bytes": "1.52 GiB",
+          "download_cache_after_bytes": "3.66 GiB",
+          "download_cache_before_bytes": "2.15 GiB",
+          "exported_dataset_bytes": "1.35 GiB",
+          "prepared_tfds_record_bytes": "774.81 MiB",
+          "total_additional_bytes": "3.63 GiB"
+        },
+        "measurement": "apparent file bytes; per-task additions are before/after deltas",
+        "prepared_tfds_record_bytes": 812448454,
+        "total_additional_bytes": 3892899695
+      },
+      "validation_errors": [],
+      "validation_status": "PASS",
+      "validation_warnings": []
+    },
+    {
+      "actual_tfds_version": "3.0.0",
+      "aoft_loader": {
+        "batch_size": 4,
+        "dataset": "svhn",
+        "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+        "num_workers": 0,
+        "splits": {
+          "test": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 26032,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          "train800": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 800,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          "train800val200": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 1000,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          },
+          "val200": {
+            "batch_shape": [
+              4,
+              3,
+              224,
+              224
+            ],
+            "count": 200,
+            "device": "cpu",
+            "label_batch_shape": [
+              4
+            ],
+            "representative_label_type": "int",
+            "representative_shape": [
+              3,
+              224,
+              224
+            ]
+          }
+        },
+        "status": "PASS",
+        "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+      },
+      "class_count": 10,
+      "completed_utc": "2026-08-24T10:53:27.560936+00:00",
+      "dataloader_status": "PASS",
+      "dataset": "svhn",
+      "first_preparation_status": "PREPARED",
+      "historical_builder_split_counts": {
+        "extra": 531131,
+        "test": 26032,
+        "train": 73257
+      },
+      "idempotent_second_run_status": "SKIPPED_VALID",
+      "preflight_resolved_version": "3.0.0",
+      "provenance": {
+        "identity_method": "base_split:absolute_index",
+        "independent_source_ids": 27032,
+        "independent_source_ids_unique": true,
+        "native_identifier_records": 0,
+        "native_identifiers_unique": null
+      },
+      "requested_tfds_builder": "svhn_cropped:3.0.0",
+      "requested_tfds_version": "3.0.0",
+      "split_counts": {
+        "test": 26032,
+        "train800": 800,
+        "train800val200": 1000,
+        "val200": 200
+      },
+      "split_expressions": {
+        "test": "test",
+        "train800": "train[:800]",
+        "train800val200": "train[:800]+train[65931:66131]",
+        "val200": "train[65931:66131]"
+      },
+      "storage": {
+        "download_cache_added_bytes": 1575595629,
+        "download_cache_after_bytes": 5509339155,
+        "download_cache_before_bytes": 3933743526,
+        "exported_dataset_bytes": 52546761,
+        "exported_images": 27032,
+        "human_readable": {
+          "download_cache_added_bytes": "1.47 GiB",
+          "download_cache_after_bytes": "5.13 GiB",
+          "download_cache_before_bytes": "3.66 GiB",
+          "exported_dataset_bytes": "50.11 MiB",
+          "prepared_tfds_record_bytes": "1.08 GiB",
+          "total_additional_bytes": "2.60 GiB"
+        },
+        "measurement": "apparent file bytes; per-task additions are before/after deltas",
+        "prepared_tfds_record_bytes": 1164203364,
+        "total_additional_bytes": 2792345754
+      },
+      "validation_errors": [],
+      "validation_status": "PASS",
+      "validation_warnings": []
+    }
+  ],
+  "environment": {
+    "cuda_visible_devices": "",
+    "hostname": "tg081",
+    "python": "3.7.12",
+    "scipy": "1.7.3",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "schema_version": 1,
+  "started_utc": "2026-08-24T10:18:10.670577+00:00",
+  "status": "PASS",
+  "task_order": [
+    "dtd",
+    "oxford_flowers102",
+    "oxford_iiit_pet",
+    "svhn"
+  ]
+}

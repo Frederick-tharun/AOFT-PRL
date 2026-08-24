@@ -240,6 +240,7 @@ tensorflow-cpu              2.7.4
 tfds-nightly                4.4.0.dev202201080107
 reported TFDS version       4.4.0+nightly
 numpy                       1.21.6
+scipy                       1.7.3
 protobuf                    3.19.6
 Pillow                      9.5.0
 GPU devices visible         []
@@ -249,6 +250,10 @@ legacy TFDS/source root     /home/woody/rlvl/rlvl177v/datasets/vtab_sources_lega
 
 The full pip lock is `requirements-vtab-legacy-lock.txt`. TensorFlow 2.7.4 is
 the tested reproduction choice; VPT did not pin it.
+
+SciPy 1.7.3 is required by the historical Oxford Flowers 102 builder for
+`scipy.io.loadmat`. The builder preflight imports `scipy.io`, and B3 checks the
+exact SciPy version before beginning any dataset preparation.
 
 Construction-only preflight (no `download_and_prepare`) passed exact version
 resolution and required exporter features for every automatic source:
@@ -322,3 +327,21 @@ dSprites, SmallNORB, or SVHN.
 not select epochs, checkpoints, learning rates, weight decay, seeds, or methods.
 Tune-stage model selection uses only `train800.txt` and `val200.txt`; final
 training uses `train800val200.txt`.
+
+<!-- B3_BATCH1_START -->
+## B3 Batch 1
+
+Completed on `2026-08-24T10:53:27.561053+00:00` on Slurm compute node `tg081` using the verified legacy environment with TensorFlow GPU visibility disabled.
+
+| Task | TFDS version | train800 | val200 | train800val200 | test | Provenance identity | Added storage |
+|---|---:|---:|---:|---:|---:|---|---:|
+| `dtd` | `3.0.1` | 800 | 200 | 1000 | 1880 | native_identifier:file_name | 0.00 B |
+| `oxford_flowers102` | `2.1.1` | 800 | 200 | 1000 | 6149 | native_identifier:file_name | 3.06 GiB |
+| `oxford_iiit_pet` | `3.2.0` | 800 | 200 | 1000 | 3669 | native_identifier:file_name | 3.63 GiB |
+| `svhn` | `3.0.0` | 800 | 200 | 1000 | 26032 | base_split:absolute_index | 2.60 GiB |
+
+Every task passed strict validation, the unmodified AOFT `ImageFilelist`
+check, CPU `[4, 3, 224, 224]` DataLoader checks for all four lists, and
+an identical second preparation invocation returned `SKIPPED_VALID`.
+SVHN used only `train` and `test`; `extra` was not selected.
+<!-- B3_BATCH1_END -->
