@@ -1,0 +1,14 @@
+{
+  "batch_size": 32,
+  "dataset": "eurosat",
+  "drop_path": 0.1,
+  "epochs": 2,
+  "learning_rate": 0.0003,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/eurosat/adapter_aoft_star/job-1792368_7",
+  "seed": 42,
+  "stage": "pilot_tune",
+  "warmup_epochs": 1,
+  "weight_decay": 0.005
+}

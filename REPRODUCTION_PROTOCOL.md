@@ -89,5 +89,11 @@ The framework records, but does not yet execute, two experiment stages:
   exactly once. Test accuracy must never select a checkpoint, epoch,
   hyperparameter, method, or seed.
 
+Before a final run may open `test.txt`, a training-only stability gate rejects
+an unmistakable catastrophic collapse: final training accuracy dropping more
+than 30 percentage points from its own peak while final training loss exceeds
+both three times its own minimum and 1.0. The gate reads neither validation nor
+test metrics and does not alter the model, optimizer, schedule, data, or method.
+
 Dataset preparation, TensorFlow installation, training, hyperparameter search,
 and Slurm submission are outside the scope of this implementation phase.

@@ -1,0 +1,16 @@
+{
+  "best_validation_accuracy": 52.0,
+  "checkpoint_sha256": "df9bec404a7f886e7e68d664f0ebb68037a1d277f975bff99be915d7265fb026",
+  "configuration_hash": "fede91c63af632eb98017611029d7b830b22c10b14ca5af57d4662b02d1fa038",
+  "dataset": "dtd",
+  "epochs": 2,
+  "method": "adapter",
+  "metric_rows": 2,
+  "peak_gpu_memory_bytes": 3300499968,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/dtd/adapter/job-1792364_2",
+  "runtime_seconds": 11.812938226386905,
+  "stage": "pilot_tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-24T19:22:20Z"
+}

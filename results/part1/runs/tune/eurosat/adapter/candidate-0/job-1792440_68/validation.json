@@ -1,0 +1,30 @@
+{
+  "best_validation_accuracy": 98.5,
+  "checkpoint_sha256": "da76a5d492dc5a90da7ace08d2e4ce0654586dfb11375c2bbc838016769ac93a",
+  "configuration_hash": "38a84af885ce7dd925968f0aa76a1551415a1250d5583e8786571b3de0ce2b67",
+  "dataset": "eurosat",
+  "epochs": 100,
+  "final_validation_accuracy": 97.5,
+  "final_validation_loss": 0.11067971229553222,
+  "method": "adapter",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3300043264,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter/candidate-0/job-1792440_68",
+  "runtime_seconds": 399.0393903297372,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-28T15:19:42Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 100.0,
+    "final_train_loss": 0.004762451648712158,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.004736006259918213,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}

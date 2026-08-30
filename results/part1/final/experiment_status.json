@@ -1,0 +1,1388 @@
+{
+  "experiments": [
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "d4cca43f210ccb2484c5ae4db2269aeb67fe8b1b94a822592e694d17c89a0a8a",
+          "final_test_accuracy": 86.19,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/cifar/lora/job-1792780_4"
+        }
+      ],
+      "category": "natural",
+      "dataset": "cifar",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/cifar/lora/job-1792780_4",
+      "selected_configuration_hash": "d4cca43f210ccb2484c5ae4db2269aeb67fe8b1b94a822592e694d17c89a0a8a",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "2014f48747472d5b45ae37dd0302f3c6c1f4afdf8e0e46edb34dd4a061a43132",
+          "final_test_accuracy": 84.2,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/cifar/lora_aoft/job-1792780_5"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "eeee8df63452c899ff8aafa5abdc73c7b3a09faa2ac2be67f2a3302411a623e9",
+          "final_test_accuracy": 84.97,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/cifar/lora_aoft/job-1796652_5"
+        }
+      ],
+      "category": "natural",
+      "dataset": "cifar",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/cifar/lora_aoft/job-1796652_5",
+      "selected_configuration_hash": "eeee8df63452c899ff8aafa5abdc73c7b3a09faa2ac2be67f2a3302411a623e9",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "4f4f9b2b0610d61b33cd1aa76f2f87ea487daa30f36ff13a11093dd9fede1502",
+          "final_test_accuracy": 85.86,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/cifar/adapter/job-1792780_6"
+        }
+      ],
+      "category": "natural",
+      "dataset": "cifar",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/cifar/adapter/job-1792780_6",
+      "selected_configuration_hash": "4f4f9b2b0610d61b33cd1aa76f2f87ea487daa30f36ff13a11093dd9fede1502",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "4e193e075e5b2144e89b7eef00a15e722f0dfad0b50f43b82595963d588a6d01",
+          "final_test_accuracy": 85.28,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/cifar/adapter_aoft_star/job-1792780_7"
+        }
+      ],
+      "category": "natural",
+      "dataset": "cifar",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/cifar/adapter_aoft_star/job-1792780_7",
+      "selected_configuration_hash": "4e193e075e5b2144e89b7eef00a15e722f0dfad0b50f43b82595963d588a6d01",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "e80f88f4fd2e73c937972d4dd4a27595a911970814fcb7091dc1690394eaac7b",
+          "final_test_accuracy": 93.67192636423405,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/caltech101/lora/job-1792726_0"
+        }
+      ],
+      "category": "natural",
+      "dataset": "caltech101",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/caltech101/lora/job-1792726_0",
+      "selected_configuration_hash": "e80f88f4fd2e73c937972d4dd4a27595a911970814fcb7091dc1690394eaac7b",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "9158fff51a5ad3015205228c022df4271f76b78633949ebb140bfae7d58ea7f2",
+          "final_test_accuracy": 93.47468770545693,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/caltech101/lora_aoft/job-1792726_1"
+        }
+      ],
+      "category": "natural",
+      "dataset": "caltech101",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/caltech101/lora_aoft/job-1792726_1",
+      "selected_configuration_hash": "9158fff51a5ad3015205228c022df4271f76b78633949ebb140bfae7d58ea7f2",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "e8484e4fe7f7f58a1dffdede56f70ff4a2b8ad4a332fdce3820b3e1e82b365bd",
+          "final_test_accuracy": 94.23076923076923,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/caltech101/adapter/job-1792726_2"
+        }
+      ],
+      "category": "natural",
+      "dataset": "caltech101",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/caltech101/adapter/job-1792726_2",
+      "selected_configuration_hash": "e8484e4fe7f7f58a1dffdede56f70ff4a2b8ad4a332fdce3820b3e1e82b365bd",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "3546adcd525976f17db75408955629b57640ec2532d6515f48408e7b27ace9bd",
+          "final_test_accuracy": 91.89677843523998,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/caltech101/adapter_aoft_star/job-1792726_3"
+        }
+      ],
+      "category": "natural",
+      "dataset": "caltech101",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/caltech101/adapter_aoft_star/job-1792726_3",
+      "selected_configuration_hash": "3546adcd525976f17db75408955629b57640ec2532d6515f48408e7b27ace9bd",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "1a622514a65bb1b0a0f4cc882a8d65fca3f58067dd41fb3f8ffdb7fc39555b9b",
+          "final_test_accuracy": 71.27659574468085,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/lora/job-1792790_8"
+        }
+      ],
+      "category": "natural",
+      "dataset": "dtd",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/lora/job-1792790_8",
+      "selected_configuration_hash": "1a622514a65bb1b0a0f4cc882a8d65fca3f58067dd41fb3f8ffdb7fc39555b9b",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "ce36c130ac529dce1024ed105a49ef01e7ebbb0a58800f6c4bdad79ed0e8fe21",
+          "final_test_accuracy": 70.90425531914893,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/lora_aoft/job-1792790_9"
+        }
+      ],
+      "category": "natural",
+      "dataset": "dtd",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/lora_aoft/job-1792790_9",
+      "selected_configuration_hash": "ce36c130ac529dce1024ed105a49ef01e7ebbb0a58800f6c4bdad79ed0e8fe21",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "7e1d823564ce9494ef3b1bddb5aa69303ad3a8b00f4bdc88f7467bd63a46198d",
+          "final_test_accuracy": 69.94680851063829,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/adapter/job-1792790_10"
+        }
+      ],
+      "category": "natural",
+      "dataset": "dtd",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/adapter/job-1792790_10",
+      "selected_configuration_hash": "7e1d823564ce9494ef3b1bddb5aa69303ad3a8b00f4bdc88f7467bd63a46198d",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "132fc93442f36f6ac2a6393e61dc7a5bd3c9d7f4407ed3bc8d8002cf4f164b66",
+          "final_test_accuracy": 69.62765957446808,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/adapter_aoft_star/job-1792790_11"
+        }
+      ],
+      "category": "natural",
+      "dataset": "dtd",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/adapter_aoft_star/job-1792790_11",
+      "selected_configuration_hash": "132fc93442f36f6ac2a6393e61dc7a5bd3c9d7f4407ed3bc8d8002cf4f164b66",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "8e8790ccf0474eef400500065200a501c350938d8c2eda2d68d0ec059552d751",
+          "final_test_accuracy": 99.2031224589364,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/lora/job-1792827_12"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "b6bc503d7093847f97a945d7dd71cf53c74ed3647fbac44c34c997ae1c27b6aa",
+          "final_test_accuracy": 99.21938526589689,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/lora/job-1796652_12"
+        }
+      ],
+      "category": "natural",
+      "dataset": "oxford_flowers102",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/lora/job-1796652_12",
+      "selected_configuration_hash": "b6bc503d7093847f97a945d7dd71cf53c74ed3647fbac44c34c997ae1c27b6aa",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "3bede2c455005bbbae3789c1d54e51024a70aff44444c6e077cd8bfd4daf3721",
+          "final_test_accuracy": 99.23564807285737,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/lora_aoft/job-1792827_13"
+        }
+      ],
+      "category": "natural",
+      "dataset": "oxford_flowers102",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/lora_aoft/job-1792827_13",
+      "selected_configuration_hash": "3bede2c455005bbbae3789c1d54e51024a70aff44444c6e077cd8bfd4daf3721",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "3f01e7507358fdc910fa4f3bd22506637055b29a545ad14776a98288035ed63c",
+          "final_test_accuracy": 99.21938526589689,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/adapter/job-1792827_14"
+        }
+      ],
+      "category": "natural",
+      "dataset": "oxford_flowers102",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/adapter/job-1792827_14",
+      "selected_configuration_hash": "3f01e7507358fdc910fa4f3bd22506637055b29a545ad14776a98288035ed63c",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "08a404013ad631bbc41a65f0cea583b8ebe29268fe66c0b5f5742f72b5566269",
+          "final_test_accuracy": 99.23564807285737,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/adapter_aoft_star/job-1792827_15"
+        }
+      ],
+      "category": "natural",
+      "dataset": "oxford_flowers102",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/adapter_aoft_star/job-1792827_15",
+      "selected_configuration_hash": "08a404013ad631bbc41a65f0cea583b8ebe29268fe66c0b5f5742f72b5566269",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "c43799c16aaf12d4603aa550d00da734a74c7ff8af7c62a3fc0bf2716c91ffe6",
+          "final_test_accuracy": 90.07904061052058,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_iiit_pet/lora/job-1792947_16"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "25082a0651ef52e11d29af512eef66db0a02524d0c75cc58b85d51823c0a38e6",
+          "final_test_accuracy": 91.06023439629327,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_iiit_pet/lora/job-1796652_16"
+        }
+      ],
+      "category": "natural",
+      "dataset": "oxford_iiit_pet",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_iiit_pet/lora/job-1796652_16",
+      "selected_configuration_hash": "25082a0651ef52e11d29af512eef66db0a02524d0c75cc58b85d51823c0a38e6",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "d466e0b6a74661d5cfe9d68547a865d22ce745e6039c833c7843a519462e2a1f",
+          "final_test_accuracy": 90.89670209866449,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_iiit_pet/lora_aoft/job-1792947_17"
+        }
+      ],
+      "category": "natural",
+      "dataset": "oxford_iiit_pet",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_iiit_pet/lora_aoft/job-1792947_17",
+      "selected_configuration_hash": "d466e0b6a74661d5cfe9d68547a865d22ce745e6039c833c7843a519462e2a1f",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "3989a8291fb67c9c6990c896b53f6ada3a648dedbd2c5c0ec06f56c860ab033f",
+          "final_test_accuracy": 90.1880621422731,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_iiit_pet/adapter/job-1792947_18"
+        }
+      ],
+      "category": "natural",
+      "dataset": "oxford_iiit_pet",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_iiit_pet/adapter/job-1792947_18",
+      "selected_configuration_hash": "3989a8291fb67c9c6990c896b53f6ada3a648dedbd2c5c0ec06f56c860ab033f",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "758446ebd40d42422583b401133a92549fb0fdc915d71ee7ec19f5f318789481",
+          "final_test_accuracy": 90.48787135459253,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_iiit_pet/adapter_aoft_star/job-1792947_19"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "c7942b772ff6c2e18c452379c4a0db5b8ea6f23b4acd3694f881c5865fe92db7",
+          "final_test_accuracy": 89.50667756881984,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_iiit_pet/adapter_aoft_star/job-1796652_19"
+        }
+      ],
+      "category": "natural",
+      "dataset": "oxford_iiit_pet",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_iiit_pet/adapter_aoft_star/job-1796652_19",
+      "selected_configuration_hash": "c7942b772ff6c2e18c452379c4a0db5b8ea6f23b4acd3694f881c5865fe92db7",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "FAILED_FINAL_ATTEMPT",
+          "configuration_hash": "c42fb7e7def90568d80850a63b0d10535329421b8b2396c5c1d731cd4310a4cc",
+          "final_test_accuracy": 19.69499078057775,
+          "reason": "CATASTROPHIC_FINAL_TRAINING_COLLAPSE",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora/job-1792992_20"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "acc0dd45fba86deef54a47d748f7702cfcc1de5498d56192779b845e3ee78039",
+          "final_test_accuracy": 84.61124769514444,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora/job-1793022_20"
+        }
+      ],
+      "category": "natural",
+      "dataset": "svhn",
+      "failed_or_incomplete_run_dirs": [
+        "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora/job-1792992_20"
+      ],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora/job-1793022_20",
+      "selected_configuration_hash": "acc0dd45fba86deef54a47d748f7702cfcc1de5498d56192779b845e3ee78039",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "INCOMPLETE",
+          "reason": "missing required artifacts: ['final_validation.json', 'final_result.json', 'validation.json']",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora_aoft/job-1792992_21"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "3eb77fa99bc27af683b9808e916df8950f965ed33220e5b071c213e677d52a00",
+          "final_test_accuracy": 83.81991395205901,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora_aoft/job-1793022_21"
+        }
+      ],
+      "category": "natural",
+      "dataset": "svhn",
+      "failed_or_incomplete_run_dirs": [
+        "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora_aoft/job-1792992_21"
+      ],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora_aoft/job-1793022_21",
+      "selected_configuration_hash": "3eb77fa99bc27af683b9808e916df8950f965ed33220e5b071c213e677d52a00",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "652ff4d4cf8343990aeff077ed4c85c046558e262e49a002544493a18bf17da6",
+          "final_test_accuracy": 85.73678549477566,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/adapter/job-1793022_22"
+        }
+      ],
+      "category": "natural",
+      "dataset": "svhn",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/adapter/job-1793022_22",
+      "selected_configuration_hash": "652ff4d4cf8343990aeff077ed4c85c046558e262e49a002544493a18bf17da6",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "36fd5d6ce486c45f1e7e34368d54d0e52172812b5f2aedb9fafca4c0b9fac57b",
+          "final_test_accuracy": 81.92609096496619,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/adapter_aoft_star/job-1793022_23"
+        }
+      ],
+      "category": "natural",
+      "dataset": "svhn",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/adapter_aoft_star/job-1793022_23",
+      "selected_configuration_hash": "36fd5d6ce486c45f1e7e34368d54d0e52172812b5f2aedb9fafca4c0b9fac57b",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "1a39a7820dff1093757140789539b5c2f25cf6c4f4711751716af203ccc5cbe7",
+          "final_test_accuracy": 55.39770114942529,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/lora/job-1792956_24"
+        }
+      ],
+      "category": "natural",
+      "dataset": "sun397",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/lora/job-1792956_24",
+      "selected_configuration_hash": "1a39a7820dff1093757140789539b5c2f25cf6c4f4711751716af203ccc5cbe7",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "963c516db9741692cf1f1054fce3687800393d5aa88f066be3a07a37310e7542",
+          "final_test_accuracy": 56.48275862068966,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/lora_aoft/job-1792956_25"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "f646bb3a76448d3fa22ecd83b869b00a4a83db2d1c21cef3406a51035db8b5ec",
+          "final_test_accuracy": 56.90574712643678,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/lora_aoft/job-1796652_25"
+        }
+      ],
+      "category": "natural",
+      "dataset": "sun397",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/lora_aoft/job-1796652_25",
+      "selected_configuration_hash": "f646bb3a76448d3fa22ecd83b869b00a4a83db2d1c21cef3406a51035db8b5ec",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "af6bd5b0876c0da60446fe08c86603ade850b8ae94cfd9a38ddd7ce8fe8540e8",
+          "final_test_accuracy": 57.324137931034485,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/adapter/job-1792956_26"
+        }
+      ],
+      "category": "natural",
+      "dataset": "sun397",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/adapter/job-1792956_26",
+      "selected_configuration_hash": "af6bd5b0876c0da60446fe08c86603ade850b8ae94cfd9a38ddd7ce8fe8540e8",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "db7aa933764905c57b52d1eed04114595085fbf14fd8f3d0c9e345960cc2d096",
+          "final_test_accuracy": 57.839080459770116,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/adapter_aoft_star/job-1792956_27"
+        }
+      ],
+      "category": "natural",
+      "dataset": "sun397",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/adapter_aoft_star/job-1792956_27",
+      "selected_configuration_hash": "db7aa933764905c57b52d1eed04114595085fbf14fd8f3d0c9e345960cc2d096",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "d52440261163360fa74ad7a10bddd446aa8fd4bef38cb03549ab1c994490bcb1",
+          "final_test_accuracy": 83.8836669921875,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/patch_camelyon/lora/job-1793025_28"
+        }
+      ],
+      "category": "specialized",
+      "dataset": "patch_camelyon",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/patch_camelyon/lora/job-1793025_28",
+      "selected_configuration_hash": "d52440261163360fa74ad7a10bddd446aa8fd4bef38cb03549ab1c994490bcb1",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "ef9c518b60edaec6249e8479d07fbd76e9befd92ad04f5698d2304cd5cf3a6f6",
+          "final_test_accuracy": 84.3353271484375,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/patch_camelyon/lora_aoft/job-1793025_29"
+        }
+      ],
+      "category": "specialized",
+      "dataset": "patch_camelyon",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/patch_camelyon/lora_aoft/job-1793025_29",
+      "selected_configuration_hash": "ef9c518b60edaec6249e8479d07fbd76e9befd92ad04f5698d2304cd5cf3a6f6",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "1074397c1ebb1fe110de0e4faa216f6f1ec747a5845448d6635a118551c16240",
+          "final_test_accuracy": 85.55908203125,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/patch_camelyon/adapter/job-1793025_30"
+        }
+      ],
+      "category": "specialized",
+      "dataset": "patch_camelyon",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/patch_camelyon/adapter/job-1793025_30",
+      "selected_configuration_hash": "1074397c1ebb1fe110de0e4faa216f6f1ec747a5845448d6635a118551c16240",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "349a581d54680df7a8495cf3003d3afb3861a0963549644618fdf3299366773a",
+          "final_test_accuracy": 84.0057373046875,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/patch_camelyon/adapter_aoft_star/job-1793025_31"
+        }
+      ],
+      "category": "specialized",
+      "dataset": "patch_camelyon",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/patch_camelyon/adapter_aoft_star/job-1793025_31",
+      "selected_configuration_hash": "349a581d54680df7a8495cf3003d3afb3861a0963549644618fdf3299366773a",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "e76000c096065ea531bd2f958283e750ac4f0434ea47469fb376ef5829f1cad2",
+          "final_test_accuracy": 96.61111111111111,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/lora/job-1795264_32"
+        }
+      ],
+      "category": "specialized",
+      "dataset": "eurosat",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/lora/job-1795264_32",
+      "selected_configuration_hash": "e76000c096065ea531bd2f958283e750ac4f0434ea47469fb376ef5829f1cad2",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "e0ab446a7b15c8ea9faff0c4e83e3ae996cdbdd24df06e5f2ea359a26f147113",
+          "final_test_accuracy": 96.0925925925926,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/lora_aoft/job-1795264_33"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "beeebfff742781145483e222b7e73732ee2b0bcc0ca5065da7a0c1b52cdff499",
+          "final_test_accuracy": 95.16666666666667,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/lora_aoft/job-1796652_33"
+        }
+      ],
+      "category": "specialized",
+      "dataset": "eurosat",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/lora_aoft/job-1796652_33",
+      "selected_configuration_hash": "beeebfff742781145483e222b7e73732ee2b0bcc0ca5065da7a0c1b52cdff499",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "38a84af885ce7dd925968f0aa76a1551415a1250d5583e8786571b3de0ce2b67",
+          "final_test_accuracy": 96.07407407407408,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/adapter/job-1795264_34"
+        }
+      ],
+      "category": "specialized",
+      "dataset": "eurosat",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/adapter/job-1795264_34",
+      "selected_configuration_hash": "38a84af885ce7dd925968f0aa76a1551415a1250d5583e8786571b3de0ce2b67",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "f75239285899da2968141ba5632df34e420c821aa4cd0bb20b647b522e910336",
+          "final_test_accuracy": 95.12962962962963,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/adapter_aoft_star/job-1795264_35"
+        }
+      ],
+      "category": "specialized",
+      "dataset": "eurosat",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/adapter_aoft_star/job-1795264_35",
+      "selected_configuration_hash": "f75239285899da2968141ba5632df34e420c821aa4cd0bb20b647b522e910336",
+      "status": "PASS"
+    },
+    {
+      "attempts": [],
+      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "category": "specialized",
+      "dataset": "resisc45",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": null,
+      "selected_configuration_hash": null,
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "attempts": [],
+      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "category": "specialized",
+      "dataset": "resisc45",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": null,
+      "selected_configuration_hash": null,
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "attempts": [],
+      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "category": "specialized",
+      "dataset": "resisc45",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": null,
+      "selected_configuration_hash": null,
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "attempts": [],
+      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "category": "specialized",
+      "dataset": "resisc45",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": null,
+      "selected_configuration_hash": null,
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "attempts": [],
+      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "category": "specialized",
+      "dataset": "diabetic_retinopathy",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": null,
+      "selected_configuration_hash": null,
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "attempts": [],
+      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "category": "specialized",
+      "dataset": "diabetic_retinopathy",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": null,
+      "selected_configuration_hash": null,
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "attempts": [],
+      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "category": "specialized",
+      "dataset": "diabetic_retinopathy",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": null,
+      "selected_configuration_hash": null,
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "attempts": [],
+      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "category": "specialized",
+      "dataset": "diabetic_retinopathy",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": null,
+      "selected_configuration_hash": null,
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "8ba1feca512d025189fb48cb325af5029dd7b3629b861556400ef54d483f6d08",
+          "final_test_accuracy": 77.26,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/lora/job-1795264_36"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "77d6f159531771d837eb02a7a5eeadecd93ce2ba9f74d99c215a5ed422e0b32d",
+          "final_test_accuracy": 76.88,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/lora/job-1796652_36"
+        }
+      ],
+      "category": "structured",
+      "dataset": "clevr_count",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/lora/job-1796652_36",
+      "selected_configuration_hash": "77d6f159531771d837eb02a7a5eeadecd93ce2ba9f74d99c215a5ed422e0b32d",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "b07333f9108b53c705dcbffcf8cc571352a51f15e3ae54ff2967c93f885ccd8b",
+          "final_test_accuracy": 64.3,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/lora_aoft/job-1795264_37"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "d942c5f14d5417f26f4277e2a8cee5acae397652a2a45d009b43df1cf8cd4b2f",
+          "final_test_accuracy": 72.95333333333333,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/lora_aoft/job-1796652_37"
+        }
+      ],
+      "category": "structured",
+      "dataset": "clevr_count",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/lora_aoft/job-1796652_37",
+      "selected_configuration_hash": "d942c5f14d5417f26f4277e2a8cee5acae397652a2a45d009b43df1cf8cd4b2f",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "2cd6b24c29c65ab07ebeffa382e67e030fded45ac37fe567fb78b7c9167a3e66",
+          "final_test_accuracy": 72.82666666666667,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/adapter/job-1795264_38"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "18dfdf3bb9cf55d657876b1500dd9e275cbd704a359c39e93d62b22dbd68632f",
+          "final_test_accuracy": 80.30666666666667,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/adapter/job-1796652_38"
+        }
+      ],
+      "category": "structured",
+      "dataset": "clevr_count",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/adapter/job-1796652_38",
+      "selected_configuration_hash": "18dfdf3bb9cf55d657876b1500dd9e275cbd704a359c39e93d62b22dbd68632f",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "1cc6a909557fa9d7f256b9e8f6ee5a53948a1f0527612ba1148f5c5dc5d3beea",
+          "final_test_accuracy": 49.74,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/adapter_aoft_star/job-1795264_39"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "fe4f2156b24895a33df874d17da8a02b4e366afceac7e8cf869a540e67d84a38",
+          "final_test_accuracy": 68.21333333333334,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/adapter_aoft_star/job-1796652_39"
+        }
+      ],
+      "category": "structured",
+      "dataset": "clevr_count",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/adapter_aoft_star/job-1796652_39",
+      "selected_configuration_hash": "fe4f2156b24895a33df874d17da8a02b4e366afceac7e8cf869a540e67d84a38",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "b1523e0db7124ea2c6634343dc9df0bc8919beb0d8b12e91fdb3cf566cf62bc2",
+          "final_test_accuracy": 58.43333333333333,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_dist/lora/job-1795264_40"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "0388eb2b7c6de4bc6c5574538c605a71ae34dcf2bae02076148ab0329caa72d1",
+          "final_test_accuracy": 62.193333333333335,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_dist/lora/job-1796652_40"
+        }
+      ],
+      "category": "structured",
+      "dataset": "clevr_dist",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_dist/lora/job-1796652_40",
+      "selected_configuration_hash": "0388eb2b7c6de4bc6c5574538c605a71ae34dcf2bae02076148ab0329caa72d1",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "ac2c08e84f025c42a04604088c6d8157e819e47bf492d935d9d7556ceda17281",
+          "final_test_accuracy": 60.9,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_dist/lora_aoft/job-1795264_41"
+        }
+      ],
+      "category": "structured",
+      "dataset": "clevr_dist",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_dist/lora_aoft/job-1795264_41",
+      "selected_configuration_hash": "ac2c08e84f025c42a04604088c6d8157e819e47bf492d935d9d7556ceda17281",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "9cf1d806c5c3c8a7aa1bbc9f327dd5e699f74d09a27b02749e76dc202f2f298d",
+          "final_test_accuracy": 59.57333333333333,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_dist/adapter/job-1795264_42"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "515172d83f15b5d10033e5b9a2e1355ad1f6b29a3312f36673968ea42062c7d4",
+          "final_test_accuracy": 57.81333333333333,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_dist/adapter/job-1796652_42"
+        }
+      ],
+      "category": "structured",
+      "dataset": "clevr_dist",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_dist/adapter/job-1796652_42",
+      "selected_configuration_hash": "515172d83f15b5d10033e5b9a2e1355ad1f6b29a3312f36673968ea42062c7d4",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "75f1450162e50e9c65d275d3f3e8e16a7ad3520b4976fdf347b3eeb3270cafae",
+          "final_test_accuracy": 57.04666666666667,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_dist/adapter_aoft_star/job-1795264_43"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "3f264511147eca31acfcf0ea5ff7acdd24eb6add69bde8ff3d249c0354834e26",
+          "final_test_accuracy": 56.333333333333336,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_dist/adapter_aoft_star/job-1796652_43"
+        }
+      ],
+      "category": "structured",
+      "dataset": "clevr_dist",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_dist/adapter_aoft_star/job-1796652_43",
+      "selected_configuration_hash": "3f264511147eca31acfcf0ea5ff7acdd24eb6add69bde8ff3d249c0354834e26",
+      "status": "PASS"
+    },
+    {
+      "attempts": [],
+      "blocker": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
+      "category": "structured",
+      "dataset": "dmlab",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": null,
+      "selected_configuration_hash": null,
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "attempts": [],
+      "blocker": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
+      "category": "structured",
+      "dataset": "dmlab",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": null,
+      "selected_configuration_hash": null,
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "attempts": [],
+      "blocker": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
+      "category": "structured",
+      "dataset": "dmlab",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": null,
+      "selected_configuration_hash": null,
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "attempts": [],
+      "blocker": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
+      "category": "structured",
+      "dataset": "dmlab",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": null,
+      "selected_configuration_hash": null,
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "8932d0feeeec18bca3919915238cc9c11af793040d8a12aa819df05591a046e5",
+          "final_test_accuracy": 36.56821378340366,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/kitti/lora/job-1792997_48"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "db38a710011f6b503651864bd4574b0f25a0c6c268e2dd9b4259dbe7c521e1f8",
+          "final_test_accuracy": 81.0126582278481,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/kitti/lora/job-1796652_48"
+        }
+      ],
+      "category": "structured",
+      "dataset": "kitti",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/kitti/lora/job-1796652_48",
+      "selected_configuration_hash": "db38a710011f6b503651864bd4574b0f25a0c6c268e2dd9b4259dbe7c521e1f8",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "1139894d9d317cbba82e26fac5144821a0cee0fc8e076efd8e5a1899e01f5712",
+          "final_test_accuracy": 77.63713080168776,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/kitti/lora_aoft/job-1792997_49"
+        }
+      ],
+      "category": "structured",
+      "dataset": "kitti",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/kitti/lora_aoft/job-1792997_49",
+      "selected_configuration_hash": "1139894d9d317cbba82e26fac5144821a0cee0fc8e076efd8e5a1899e01f5712",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "a27c41601771c3a8181bd5c5400b4e5c8209c0b41ace0511d54c2fedc4ae4782",
+          "final_test_accuracy": 79.18424753867792,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/kitti/adapter/job-1792997_50"
+        }
+      ],
+      "category": "structured",
+      "dataset": "kitti",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/kitti/adapter/job-1792997_50",
+      "selected_configuration_hash": "a27c41601771c3a8181bd5c5400b4e5c8209c0b41ace0511d54c2fedc4ae4782",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "961df6e26a91c2d45ca3e1552fbbb53955233e3f13389825c39f401642b53662",
+          "final_test_accuracy": 78.19971870604782,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/kitti/adapter_aoft_star/job-1792997_51"
+        }
+      ],
+      "category": "structured",
+      "dataset": "kitti",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/kitti/adapter_aoft_star/job-1792997_51",
+      "selected_configuration_hash": "961df6e26a91c2d45ca3e1552fbbb53955233e3f13389825c39f401642b53662",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "08eeeca751bc7fe76b3ef187c20a3ce5b1b6a242b7c144409ad0831b43bd7ec6",
+          "final_test_accuracy": 85.67572699652777,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_loc/lora/job-1795264_52"
+        }
+      ],
+      "category": "structured",
+      "dataset": "dsprites_loc",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_loc/lora/job-1795264_52",
+      "selected_configuration_hash": "08eeeca751bc7fe76b3ef187c20a3ce5b1b6a242b7c144409ad0831b43bd7ec6",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "13fc6ebe8c4d0acea8e4eaa6cfd01d0173734da0f05554ca00c0d6f108b65f87",
+          "final_test_accuracy": 85.41666666666667,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_loc/lora_aoft/job-1795264_53"
+        }
+      ],
+      "category": "structured",
+      "dataset": "dsprites_loc",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_loc/lora_aoft/job-1795264_53",
+      "selected_configuration_hash": "13fc6ebe8c4d0acea8e4eaa6cfd01d0173734da0f05554ca00c0d6f108b65f87",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "9f5d31002458b5d35c0239ccb07ed5a656115480be3c7c00f82861c0a8fbe413",
+          "final_test_accuracy": 84.54725477430556,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_loc/adapter/job-1795264_54"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "b1184f241c2881452bd07e55fb311b910c7220ded6f79ea6105cbb48d354c259",
+          "final_test_accuracy": 80.96923828125,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_loc/adapter/job-1796652_54"
+        }
+      ],
+      "category": "structured",
+      "dataset": "dsprites_loc",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_loc/adapter/job-1796652_54",
+      "selected_configuration_hash": "b1184f241c2881452bd07e55fb311b910c7220ded6f79ea6105cbb48d354c259",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "b4eb78d8ae0ad0f2ad5f25e76e3d66e8a95a1f3a081a2a1dd62b5914037e6909",
+          "final_test_accuracy": 81.56195746527777,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_loc/adapter_aoft_star/job-1795264_55"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "0760fb0898299b184e336f796b4155bf06c6bb65a645067994734cf48f3aa9b9",
+          "final_test_accuracy": 81.40190972222223,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_loc/adapter_aoft_star/job-1796652_55"
+        }
+      ],
+      "category": "structured",
+      "dataset": "dsprites_loc",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_loc/adapter_aoft_star/job-1796652_55",
+      "selected_configuration_hash": "0760fb0898299b184e336f796b4155bf06c6bb65a645067994734cf48f3aa9b9",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "6c770449baf886b04993865558a89037e72f423bbea0d4c36f7e38843f3c1ca7",
+          "final_test_accuracy": 51.436360677083336,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_ori/lora/job-1795264_56"
+        }
+      ],
+      "category": "structured",
+      "dataset": "dsprites_ori",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_ori/lora/job-1795264_56",
+      "selected_configuration_hash": "6c770449baf886b04993865558a89037e72f423bbea0d4c36f7e38843f3c1ca7",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "3b01906d6d63ea3339b2cdd7d86236086979d4f9fe3b1390aa9a9495109ec8b5",
+          "final_test_accuracy": 55.27886284722222,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_ori/lora_aoft/job-1795264_57"
+        }
+      ],
+      "category": "structured",
+      "dataset": "dsprites_ori",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_ori/lora_aoft/job-1795264_57",
+      "selected_configuration_hash": "3b01906d6d63ea3339b2cdd7d86236086979d4f9fe3b1390aa9a9495109ec8b5",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "a52d353ac03e083aa883b9ebe5b7fe72328dface0b95df1a8b668d4c49e13c06",
+          "final_test_accuracy": 54.37689887152778,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_ori/adapter/job-1795264_58"
+        }
+      ],
+      "category": "structured",
+      "dataset": "dsprites_ori",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_ori/adapter/job-1795264_58",
+      "selected_configuration_hash": "a52d353ac03e083aa883b9ebe5b7fe72328dface0b95df1a8b668d4c49e13c06",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "5cdbacef57d79cb82baabf6b2eeeed8298ddc4f36ad3f87f8edbfb35c2e11361",
+          "final_test_accuracy": 55.764431423611114,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_ori/adapter_aoft_star/job-1795264_59"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "3580458de0c1fa84747e24bf4ea45466ad74a7cedcaef133d22d238c2e475169",
+          "final_test_accuracy": 55.143229166666664,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_ori/adapter_aoft_star/job-1796652_59"
+        }
+      ],
+      "category": "structured",
+      "dataset": "dsprites_ori",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_ori/adapter_aoft_star/job-1796652_59",
+      "selected_configuration_hash": "3580458de0c1fa84747e24bf4ea45466ad74a7cedcaef133d22d238c2e475169",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "5950eaba7fbb974904514f5bf9d32a0bced145951b55b441efdf6dee775477dd",
+          "final_test_accuracy": 19.604938271604937,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/lora/job-1795264_60"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "7e13ca4210268b6e4a207069ca1b83c71d1fac0900de56b3c9e46922ba3042c7",
+          "final_test_accuracy": 35.901234567901234,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/lora/job-1796652_60"
+        }
+      ],
+      "category": "structured",
+      "dataset": "smallnorb_azi",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/lora/job-1796652_60",
+      "selected_configuration_hash": "7e13ca4210268b6e4a207069ca1b83c71d1fac0900de56b3c9e46922ba3042c7",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "38faabd3590e0f29e9a4667e0455f1afa09fe211c94291befe71dd9ca075e7b5",
+          "final_test_accuracy": 23.242798353909464,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/lora_aoft/job-1795264_61"
+        }
+      ],
+      "category": "structured",
+      "dataset": "smallnorb_azi",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/lora_aoft/job-1795264_61",
+      "selected_configuration_hash": "38faabd3590e0f29e9a4667e0455f1afa09fe211c94291befe71dd9ca075e7b5",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "fd136feb55914ff82a56b1b3607776f7a5eb921fcdd8d48be8bf5e6bddda8827",
+          "final_test_accuracy": 19.25925925925926,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/adapter/job-1795264_62"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "e6386d2bf425bf9115187efc6d570be02e14275c5de2365c70b99fb31eb5920e",
+          "final_test_accuracy": 33.96707818930041,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/adapter/job-1796652_62"
+        }
+      ],
+      "category": "structured",
+      "dataset": "smallnorb_azi",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/adapter/job-1796652_62",
+      "selected_configuration_hash": "e6386d2bf425bf9115187efc6d570be02e14275c5de2365c70b99fb31eb5920e",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "918a82855581c231491b58985ab8de83be8f5d3e2e6db2a412c175b88a8fff54",
+          "final_test_accuracy": 18.633744855967077,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/adapter_aoft_star/job-1795264_63"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "f923c74862c619ab5e898afd7c142c80c7ce2e2bda3222b31880d0dcc566ebf3",
+          "final_test_accuracy": 28.625514403292183,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/adapter_aoft_star/job-1796652_63"
+        }
+      ],
+      "category": "structured",
+      "dataset": "smallnorb_azi",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/adapter_aoft_star/job-1796652_63",
+      "selected_configuration_hash": "f923c74862c619ab5e898afd7c142c80c7ce2e2bda3222b31880d0dcc566ebf3",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "7e56bef2599a66a0ef9bf1d5523809d8299316bce644f0e6ae60244ec2fb45d9",
+          "final_test_accuracy": 51.382716049382715,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_ele/lora/job-1795264_64"
+        }
+      ],
+      "category": "structured",
+      "dataset": "smallnorb_ele",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_ele/lora/job-1795264_64",
+      "selected_configuration_hash": "7e56bef2599a66a0ef9bf1d5523809d8299316bce644f0e6ae60244ec2fb45d9",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "b8220982688578eec7e5b732bede10016e48a656b9750d41338ed7d3dc24aeb7",
+          "final_test_accuracy": 47.61316872427984,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_ele/lora_aoft/job-1795264_65"
+        }
+      ],
+      "category": "structured",
+      "dataset": "smallnorb_ele",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "lora_aoft",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_ele/lora_aoft/job-1795264_65",
+      "selected_configuration_hash": "b8220982688578eec7e5b732bede10016e48a656b9750d41338ed7d3dc24aeb7",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "SUPERSEDED_VALID_FINAL",
+          "configuration_hash": "308e061723d2ceb945616c5100e4be4cd50186a0b939a3835b984390603437e4",
+          "final_test_accuracy": 51.267489711934154,
+          "reason": "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_ele/adapter/job-1795264_66"
+        },
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "c43669ddf888f0d9639debf5a158ba3653f89fccf46e40669cc9050d19a4defe",
+          "final_test_accuracy": 43.053497942386834,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_ele/adapter/job-1796652_66"
+        }
+      ],
+      "category": "structured",
+      "dataset": "smallnorb_ele",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_ele/adapter/job-1796652_66",
+      "selected_configuration_hash": "c43669ddf888f0d9639debf5a158ba3653f89fccf46e40669cc9050d19a4defe",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "5a1fb65ae4e357c37c5965ac5483d85d56797015aa55ac1bc67b93dc77f44cf8",
+          "final_test_accuracy": 42.148148148148145,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_ele/adapter_aoft_star/job-1795264_67"
+        }
+      ],
+      "category": "structured",
+      "dataset": "smallnorb_ele",
+      "failed_or_incomplete_run_dirs": [],
+      "method": "adapter_aoft_star",
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_ele/adapter_aoft_star/job-1795264_67",
+      "selected_configuration_hash": "5a1fb65ae4e357c37c5965ac5483d85d56797015aa55ac1bc67b93dc77f44cf8",
+      "status": "PASS"
+    }
+  ],
+  "timestamp": "2026-08-28T16:12:47Z"
+}

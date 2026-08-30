@@ -1,0 +1,28 @@
+{
+  "best_validation_accuracy": null,
+  "checkpoint_sha256": "82eaf944386b775dbc970a6f59552e4bc5177b732288dcaa3279bacb12dcdfe9",
+  "configuration_hash": "4f4f9b2b0610d61b33cd1aa76f2f87ea487daa30f36ff13a11093dd9fede1502",
+  "dataset": "cifar",
+  "epochs": 100,
+  "method": "adapter",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3301154816,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/cifar/adapter/job-1792780_6",
+  "runtime_seconds": 344.42168527795,
+  "stage": "final_train",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-27T06:54:45Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 100.0,
+    "final_train_loss": 0.0166639404296875,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.0166639404296875,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}

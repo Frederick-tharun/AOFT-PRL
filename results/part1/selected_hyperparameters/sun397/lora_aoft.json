@@ -1,0 +1,112 @@
+{
+  "candidate_count": 2,
+  "candidates": [
+    {
+      "best_validation_accuracy_percent": 51.0,
+      "candidate_index": 0,
+      "configuration_hash": "963c516db9741692cf1f1054fce3687800393d5aa88f066be3a07a37310e7542",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "963c516db9741692cf1f1054fce3687800393d5aa88f066be3a07a37310e7542",
+        "dataset": "sun397",
+        "drop_path": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.005,
+        "method": "lora_aoft",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/sun397/lora_aoft/candidate-0/job-1792803_50",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.3,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.005,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 5e-05
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 5e-05
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/sun397/lora_aoft/candidate-0/job-1792803_50",
+      "selection_epoch": 100,
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 49.0
+    },
+    {
+      "best_validation_accuracy_percent": 50.5,
+      "candidate_index": 1,
+      "configuration_hash": "f646bb3a76448d3fa22ecd83b869b00a4a83db2d1c21cef3406a51035db8b5ec",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "f646bb3a76448d3fa22ecd83b869b00a4a83db2d1c21cef3406a51035db8b5ec",
+        "dataset": "sun397",
+        "drop_path": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.001,
+        "method": "lora_aoft",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/sun397/lora_aoft/candidate-1/job-1792803_51",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.3,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.0
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/sun397/lora_aoft/candidate-1/job-1792803_51",
+      "selection_epoch": 100,
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 49.5
+    }
+  ],
+  "dataset": "sun397",
+  "expanded_validation_search": false,
+  "method": "lora_aoft",
+  "selected_candidate_index": 1,
+  "selected_configuration_hash": "f646bb3a76448d3fa22ecd83b869b00a4a83db2d1c21cef3406a51035db8b5ec",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "f646bb3a76448d3fa22ecd83b869b00a4a83db2d1c21cef3406a51035db8b5ec",
+    "dataset": "sun397",
+    "drop_path": 0.3,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "method": "lora_aoft",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/sun397/lora_aoft/candidate-1/job-1792803_51",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.3,
+      "index": 1,
+      "label": "neighboring_historical_grid",
+      "learning_rate": 0.001,
+      "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+      "weight_decay": 0.0
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.0
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/sun397/lora_aoft/candidate-1/job-1792803_51",
+  "selected_validation_accuracy_percent": 49.5,
+  "selection_metric": "validation accuracy at the paper-fixed final epoch among training-stable candidates",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-28T15:19:44Z",
+  "training_stability_rejections": [],
+  "validation_only_ranking": [
+    1,
+    0
+  ]
+}

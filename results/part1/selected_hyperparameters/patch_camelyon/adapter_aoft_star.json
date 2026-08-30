@@ -1,0 +1,106 @@
+{
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "configuration_hash": "85846671f061fb1366d6c5010262c45b47edbd20b05803cd4a3f8eb4fb773b14",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "85846671f061fb1366d6c5010262c45b47edbd20b05803cd4a3f8eb4fb773b14",
+        "dataset": "patch_camelyon",
+        "drop_path": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.0001,
+        "method": "adapter_aoft_star",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/patch_camelyon/adapter_aoft_star/candidate-0/job-1792440_62",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.3,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.0001,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.0005
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0005
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/patch_camelyon/adapter_aoft_star/candidate-0/job-1792440_62",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 84.5
+    },
+    {
+      "candidate_index": 1,
+      "configuration_hash": "349a581d54680df7a8495cf3003d3afb3861a0963549644618fdf3299366773a",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "349a581d54680df7a8495cf3003d3afb3861a0963549644618fdf3299366773a",
+        "dataset": "patch_camelyon",
+        "drop_path": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.001,
+        "method": "adapter_aoft_star",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/patch_camelyon/adapter_aoft_star/candidate-1/job-1792440_63",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.3,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.0
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/patch_camelyon/adapter_aoft_star/candidate-1/job-1792440_63",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 89.0
+    }
+  ],
+  "dataset": "patch_camelyon",
+  "method": "adapter_aoft_star",
+  "selected_candidate_index": 1,
+  "selected_configuration_hash": "349a581d54680df7a8495cf3003d3afb3861a0963549644618fdf3299366773a",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "349a581d54680df7a8495cf3003d3afb3861a0963549644618fdf3299366773a",
+    "dataset": "patch_camelyon",
+    "drop_path": 0.3,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "method": "adapter_aoft_star",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/patch_camelyon/adapter_aoft_star/candidate-1/job-1792440_63",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.3,
+      "index": 1,
+      "label": "neighboring_historical_grid",
+      "learning_rate": 0.001,
+      "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+      "weight_decay": 0.0
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.0
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/patch_camelyon/adapter_aoft_star/candidate-1/job-1792440_63",
+  "selected_validation_accuracy_percent": 89.0,
+  "selection_metric": "best validation accuracy among training-stable candidates",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-25T00:50:48Z",
+  "training_stability_rejections": [],
+  "validation_only_ranking": [
+    1,
+    0
+  ]
+}

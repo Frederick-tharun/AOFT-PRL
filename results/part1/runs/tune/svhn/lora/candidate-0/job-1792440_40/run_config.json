@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "c42fb7e7def90568d80850a63b0d10535329421b8b2396c5c1d731cd4310a4cc",
+  "dataset": "svhn",
+  "drop_path": 0.3,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/svhn/lora/candidate-0/job-1792440_40",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.3,
+    "index": 0,
+    "label": "author_start",
+    "learning_rate": 0.005,
+    "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+    "weight_decay": 5e-05
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 5e-05
+}

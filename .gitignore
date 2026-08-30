@@ -12,3 +12,15 @@ aoft_table2_final_review.tar.gz
 
 vtab_phase_b2_review.tar.gz
 vtab_legacy_final_review.tar.gz
+
+envs/
+__pycache__/
+*.pyc
+*.pyo
+*.orig
+*.tar.gz
+*.pt
+*.pth
+*.ckpt
+*.npz
+.nfs*

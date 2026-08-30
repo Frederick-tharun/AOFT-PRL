@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "758446ebd40d42422583b401133a92549fb0fdc915d71ee7ec19f5f318789481",
+  "dataset": "oxford_iiit_pet",
+  "drop_path": 0.3,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/adapter_aoft_star/candidate-0/job-1792440_38",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.3,
+    "index": 0,
+    "label": "author_start",
+    "learning_rate": 0.001,
+    "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+    "weight_decay": 5e-05
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 5e-05
+}

@@ -1,0 +1,15 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "9d5c1e8562f2fd9aad991c822330c0e91ebe9e7a57e60353e953c25d10e2bebb",
+  "dataset": "dtd",
+  "drop_path": 0.2,
+  "epochs": 2,
+  "learning_rate": 0.003,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/dtd/adapter_aoft_star/job-1792364_3",
+  "seed": 42,
+  "stage": "pilot_tune",
+  "warmup_epochs": 1,
+  "weight_decay": 0.0005
+}

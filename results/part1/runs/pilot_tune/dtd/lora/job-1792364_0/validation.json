@@ -1,0 +1,16 @@
+{
+  "best_validation_accuracy": 55.0,
+  "checkpoint_sha256": "1508ed00cf7f7a0a0524e97baeae12e2e7a7e53fea6907780a540091299d1bed",
+  "configuration_hash": "4f68963730c5db39bee8a36e1b8b29e335592bd3e85e39e435a1f4b754e16ada",
+  "dataset": "dtd",
+  "epochs": 2,
+  "method": "lora",
+  "metric_rows": 2,
+  "peak_gpu_memory_bytes": 3627997696,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/dtd/lora/job-1792364_0",
+  "runtime_seconds": 14.03090440388769,
+  "stage": "pilot_tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-24T19:21:44Z"
+}

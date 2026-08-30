@@ -1,0 +1,2835 @@
+{
+  "aoft_released_pipeline": "same operations as ours",
+  "datasets": [
+    "cifar",
+    "clevr_count",
+    "dsprites_loc",
+    "smallnorb_ele"
+  ],
+  "exact_aoft_matches": 40,
+  "examples_checked": 40,
+  "examples_per_dataset": 10,
+  "maximum_ours_vs_aoft_difference": 0.0,
+  "ours_pipeline": "Resize((224,224), interpolation=PIL code 3/bicubic), ToTensor, Normalize(0.5/0.5)",
+  "records": [
+    {
+      "aoft_released_reference": {
+        "maximum": 0.929411768913269,
+        "mean": -0.34208422899246216,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.36185091733932495
+      },
+      "class_id": 66,
+      "dataset": "cifar",
+      "index": 0,
+      "ours": {
+        "maximum": 0.929411768913269,
+        "mean": -0.34208422899246216,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.36185091733932495
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.199041485786438,
+        "mean_absolute": 0.4048389792442322,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.9577703475952148,
+        "mean_absolute": 0.5337793827056885,
+        "nonzero_elements": 150528
+      },
+      "path": "images/train800_000000.png",
+      "raw_pil_size": [
+        32,
+        32
+      ],
+      "raw_sha256": "60d70c1ac21e3f89dfd9e03fcf12ffee3f023553caf711503db6454e6c44f6fe",
+      "vpetl_baseline_reference": {
+        "maximum": 2.0091617107391357,
+        "mean": -0.5307122468948364,
+        "minimum": -2.1007792949676514,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.7844582796096802
+      },
+      "vpt_reference": {
+        "maximum": 1.9920369386672974,
+        "mean": -0.586184561252594,
+        "minimum": -2.0836544036865234,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.7998164296150208
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": 0.13083095848560333,
+        "minimum": -0.7568627595901489,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.37019193172454834
+      },
+      "class_id": 23,
+      "dataset": "cifar",
+      "index": 1,
+      "ours": {
+        "maximum": 1.0,
+        "mean": 0.13083095848560333,
+        "minimum": -0.7568627595901489,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.37019193172454834
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 0.4584663510322571,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.850893497467041,
+        "mean_absolute": 0.40813586115837097,
+        "nonzero_elements": 150528
+      },
+      "path": "images/train800_000001.png",
+      "raw_pil_size": [
+        32,
+        32
+      ],
+      "raw_sha256": "af5a9a23d9fefee5035533845b1cc01c693207ce0d5cec9506d8d95d50ead8d1",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": 0.5159213542938232,
+        "minimum": -1.5014128684997559,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.8186476230621338
+      },
+      "vpt_reference": {
+        "maximum": 2.5877127647399902,
+        "mean": 0.4244235157966614,
+        "minimum": -1.0561692714691162,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.6849988698959351
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.9764705896377563,
+        "mean": -0.1903122514486313,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3900248408317566
+      },
+      "class_id": 40,
+      "dataset": "cifar",
+      "index": 2,
+      "ours": {
+        "maximum": 0.9764705896377563,
+        "mean": -0.1903122514486313,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3900248408317566
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.3332462310791016,
+        "mean_absolute": 0.3793863356113434,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.8901091814041138,
+        "mean_absolute": 0.37548792362213135,
+        "nonzero_elements": 150528
+      },
+      "path": "images/train800_000002.png",
+      "raw_pil_size": [
+        32,
+        32
+      ],
+      "raw_sha256": "ac4c00ec16c1e98a4043a29912dc05b572f35e805e2c0494be3e6bf42377c23c",
+      "vpetl_baseline_reference": {
+        "maximum": 2.1632845401763916,
+        "mean": -0.19587458670139313,
+        "minimum": -2.0836544036865234,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.8474814891815186
+      },
+      "vpt_reference": {
+        "maximum": 2.1461596488952637,
+        "mean": -0.15252412855625153,
+        "minimum": -2.018207311630249,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.7660294771194458
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.9529411792755127,
+        "mean": 0.29851341247558594,
+        "minimum": -0.7490196228027344,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3753754496574402
+      },
+      "class_id": 39,
+      "dataset": "cifar",
+      "index": 3,
+      "ours": {
+        "maximum": 0.9529411792755127,
+        "mean": 0.29851341247558594,
+        "minimum": -0.7490196228027344,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3753754496574402
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.5633115768432617,
+        "mean_absolute": 0.5986109972000122,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.5093759298324585,
+        "mean_absolute": 0.36645200848579407,
+        "nonzero_elements": 150528
+      },
+      "path": "images/train800_000003.png",
+      "raw_pil_size": [
+        32,
+        32
+      ],
+      "raw_sha256": "28d7a4d4af11f093893cbdef60272d5e6cacbcdc9507399bb1ab71272c46774f",
+      "vpetl_baseline_reference": {
+        "maximum": 2.5005664825439453,
+        "mean": 0.8862703442573547,
+        "minimum": -1.3004200458526611,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.8185940384864807
+      },
+      "vpt_reference": {
+        "maximum": 2.361132860183716,
+        "mean": 0.5334678292274475,
+        "minimum": -1.282913088798523,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5561637878417969
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.9764705896377563,
+        "mean": -0.08408080786466599,
+        "minimum": -0.843137264251709,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4785297214984894
+      },
+      "class_id": 7,
+      "dataset": "cifar",
+      "index": 4,
+      "ours": {
+        "maximum": 0.9764705896377563,
+        "mean": -0.08408080786466599,
+        "minimum": -0.843137264251709,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4785297214984894
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.5537258386611938,
+        "mean_absolute": 0.48030081391334534,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 2.041743040084839,
+        "mean_absolute": 0.4810018837451935,
+        "nonzero_elements": 150528
+      },
+      "path": "images/train800_000004.png",
+      "raw_pil_size": [
+        32,
+        32
+      ],
+      "raw_sha256": "f2b7894fe71d74642939dcebb7f49ad4a74d7f2dc63e174e433d7d00afc35ad6",
+      "vpetl_baseline_reference": {
+        "maximum": 2.483137607574463,
+        "mean": 0.04009610787034035,
+        "minimum": -1.7582842111587524,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 1.0461961030960083
+      },
+      "vpt_reference": {
+        "maximum": 2.483137607574463,
+        "mean": -0.07988154143095016,
+        "minimum": -1.741159439086914,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.9668062329292297
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.9686274528503418,
+        "mean": 0.2755298614501953,
+        "minimum": -0.6000000238418579,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.24520720541477203
+      },
+      "class_id": 15,
+      "dataset": "cifar",
+      "index": 5,
+      "ours": {
+        "maximum": 0.9686274528503418,
+        "mean": 0.2755298614501953,
+        "minimum": -0.6000000238418579,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.24520720541477203
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.5920699834823608,
+        "mean_absolute": 0.5719243884086609,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.69403076171875,
+        "mean_absolute": 0.578943133354187,
+        "nonzero_elements": 150528
+      },
+      "path": "images/train800_000005.png",
+      "raw_pil_size": [
+        32,
+        32
+      ],
+      "raw_sha256": "f4cdcc8fccd32e0039c3791919fa4a83c573957b630290893d68f3c57b4a9812",
+      "vpetl_baseline_reference": {
+        "maximum": 2.552854299545288,
+        "mean": 0.8360266089439392,
+        "minimum": -1.1075435876846313,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5338603854179382
+      },
+      "vpt_reference": {
+        "maximum": 2.552854299545288,
+        "mean": 0.816297709941864,
+        "minimum": -1.0390444993972778,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.492758572101593
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.13493004441261292,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4846651554107666
+      },
+      "class_id": 11,
+      "dataset": "cifar",
+      "index": 6,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.13493004441261292,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4846651554107666
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.4099347591400146,
+        "mean_absolute": 0.45198479294776917,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.972828984260559,
+        "mean_absolute": 0.5411114692687988,
+        "nonzero_elements": 150528
+      },
+      "path": "images/train800_000006.png",
+      "raw_pil_size": [
+        32,
+        32
+      ],
+      "raw_sha256": "0cd806f356ed2c521784f8a8b20a61fa868b470e7aa7d8e2ca19edafc63a489b",
+      "vpetl_baseline_reference": {
+        "maximum": 2.2535014152526855,
+        "mean": -0.07489989697933197,
+        "minimum": -1.9306721687316895,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 1.0077708959579468
+      },
+      "vpt_reference": {
+        "maximum": 2.094785451889038,
+        "mean": -0.2155846357345581,
+        "minimum": -1.895658254623413,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.9892172813415527
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.14077165722846985,
+        "minimum": -0.9372549057006836,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3764317035675049
+      },
+      "class_id": 44,
+      "dataset": "cifar",
+      "index": 7,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.14077165722846985,
+        "minimum": -0.9372549057006836,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3764317035675049
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 0.34676551818847656,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 2.283137559890747,
+        "mean_absolute": 0.4065757691860199,
+        "nonzero_elements": 150528
+      },
+      "path": "images/train800_000007.png",
+      "raw_pil_size": [
+        32,
+        32
+      ],
+      "raw_sha256": "9692f5878dcef594118ec3e31ed7a4b3d287689537db1c64a0df729842624f2d",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -0.08501745760440826,
+        "minimum": -1.647581696510315,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.7853109240531921
+      },
+      "vpt_reference": {
+        "maximum": 2.483137607574463,
+        "mean": -0.21949614584445953,
+        "minimum": -1.6127233505249023,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.730650782585144
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": 0.2151263952255249,
+        "minimum": -0.8745098114013672,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4082344174385071
+      },
+      "class_id": 76,
+      "dataset": "cifar",
+      "index": 8,
+      "ours": {
+        "maximum": 1.0,
+        "mean": 0.2151263952255249,
+        "minimum": -0.8745098114013672,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4082344174385071
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 0.58704674243927,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 2.569847583770752,
+        "mean_absolute": 0.588747501373291,
+        "nonzero_elements": 150528
+      },
+      "path": "images/train800_000008.png",
+      "raw_pil_size": [
+        32,
+        32
+      ],
+      "raw_sha256": "7a7725f880d4f60d0e5e89fec7ab0f1cf12f98d5ad81ba418a18fdb10ea3189f",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": 0.7037392258644104,
+        "minimum": -1.7582842111587524,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.9308844208717346
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": 0.688700795173645,
+        "minimum": -1.7069098949432373,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.9065651297569275
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.529411792755127,
+        "mean": -0.13575980067253113,
+        "minimum": -0.8509804010391235,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3340204358100891
+      },
+      "class_id": 50,
+      "dataset": "cifar",
+      "index": 9,
+      "ours": {
+        "maximum": 0.529411792755127,
+        "mean": -0.13575980067253113,
+        "minimum": -0.8509804010391235,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3340204358100891
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 0.9593901634216309,
+        "mean_absolute": 0.3497179448604584,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.4220738410949707,
+        "mean_absolute": 0.4237116575241089,
+        "nonzero_elements": 150528
+      },
+      "path": "images/train800_000009.png",
+      "raw_pil_size": [
+        32,
+        32
+      ],
+      "raw_sha256": "a766105526a5d3fb656e0de9eb5a007a747ea3ab8fa64ae4f3ff67c5a1bb6465",
+      "vpetl_baseline_reference": {
+        "maximum": 1.4025274515151978,
+        "mean": -0.07420283555984497,
+        "minimum": -1.7754088640213013,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.7293196320533752
+      },
+      "vpt_reference": {
+        "maximum": 1.4025274515151978,
+        "mean": -0.08863446116447449,
+        "minimum": -1.7754088640213013,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.7592878341674805
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.12508012354373932,
+        "minimum": -0.9372549057006836,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.23767758905887604
+      },
+      "class_id": 5,
+      "dataset": "clevr_count",
+      "index": 0,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.12508012354373932,
+        "minimum": -0.9372549057006836,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.23767758905887604
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 0.2580067217350006,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.5537257194519043,
+        "mean_absolute": 0.42908594012260437,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/clevr/images/train800_000000.png",
+      "raw_pil_size": [
+        480,
+        320
+      ],
+      "raw_sha256": "aacf5fa2de9c4f19946612ce8f66a7381a3d298cc6a4b1b814f1b7e58e7b2824",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -0.049277130514383316,
+        "minimum": -1.9809060096740723,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5356758832931519
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -0.21112176775932312,
+        "minimum": -1.9809060096740723,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.6171162724494934
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.545098066329956,
+        "mean": -0.06700538098812103,
+        "minimum": -0.9215686321258545,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.17401966452598572
+      },
+      "class_id": 2,
+      "dataset": "clevr_count",
+      "index": 1,
+      "ours": {
+        "maximum": 0.545098066329956,
+        "mean": -0.06700538098812103,
+        "minimum": -0.9215686321258545,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.17401966452598572
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.025087833404541,
+        "mean_absolute": 0.22997164726257324,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 2.0705013275146484,
+        "mean_absolute": 0.28834202885627747,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/clevr/images/train800_000001.png",
+      "raw_pil_size": [
+        480,
+        320
+      ],
+      "raw_sha256": "07c7844b9b23c0ff4b6ac67452b310208167c0535a9ef90516d8f169dec7f3b1",
+      "vpetl_baseline_reference": {
+        "maximum": 1.2456645965576172,
+        "mean": 0.07924985885620117,
+        "minimum": -1.9466564655303955,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4034813940525055
+      },
+      "vpt_reference": {
+        "maximum": 1.7685405015945435,
+        "mean": 0.021645165979862213,
+        "minimum": -1.9637812376022339,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4575178325176239
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.8039215803146362,
+        "mean": -0.0457262359559536,
+        "minimum": -0.9372549057006836,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.12069401890039444
+      },
+      "class_id": 0,
+      "dataset": "clevr_count",
+      "index": 2,
+      "ours": {
+        "maximum": 0.8039215803146362,
+        "mean": -0.0457262359559536,
+        "minimum": -0.9372549057006836,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.12069401890039444
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 0.8394554853439331,
+        "mean_absolute": 0.21533571183681488,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.4526363611221313,
+        "mean_absolute": 0.2628364861011505,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/clevr/images/train800_000002.png",
+      "raw_pil_size": [
+        480,
+        320
+      ],
+      "raw_sha256": "1e8b5a385038a0f11f133913b8894128aa5aa662b0b86d40218f8263f55a9087",
+      "vpetl_baseline_reference": {
+        "maximum": 1.4269200563430786,
+        "mean": 0.126321941614151,
+        "minimum": -1.668067216873169,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.2945915758609772
+      },
+      "vpt_reference": {
+        "maximum": 0.7227888703346252,
+        "mean": 0.14964839816093445,
+        "minimum": -1.1072766780853271,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.28338634967803955
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.10488651692867279,
+        "minimum": -0.9921568632125854,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.23982945084571838
+      },
+      "class_id": 7,
+      "dataset": "clevr_count",
+      "index": 3,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.10488651692867279,
+        "minimum": -0.9921568632125854,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.23982945084571838
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 0.27333691716194153,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.3184313774108887,
+        "mean_absolute": 0.4332094192504883,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/clevr/images/train800_000003.png",
+      "raw_pil_size": [
+        480,
+        320
+      ],
+      "raw_sha256": "ffd880e94bae06a9a02be1dc7ae452a4d3bcb85cd1ef309b877d814106703cfd",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -0.004045337438583374,
+        "minimum": -2.0494048595428467,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5486843585968018
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -0.05624087154865265,
+        "minimum": -2.0494048595428467,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.6084370017051697
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.9137254953384399,
+        "mean": -0.08906038850545883,
+        "minimum": -0.9843137264251709,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.20561109483242035
+      },
+      "class_id": 4,
+      "dataset": "clevr_count",
+      "index": 4,
+      "ours": {
+        "maximum": 0.9137254953384399,
+        "mean": -0.08906038850545883,
+        "minimum": -0.9843137264251709,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.20561109483242035
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 0.9970587491989136,
+        "mean_absolute": 0.24470408260822296,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 2.214292049407959,
+        "mean_absolute": 0.35833680629730225,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/clevr/images/train800_000004.png",
+      "raw_pil_size": [
+        480,
+        320
+      ],
+      "raw_sha256": "28efa5c96ecbb57bc49a19f50342f0fcffdfa9ed3da933d53680eb0a0341aef6",
+      "vpetl_baseline_reference": {
+        "maximum": 1.7180408239364624,
+        "mean": 0.030005766078829765,
+        "minimum": -1.9656862020492554,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4595819115638733
+      },
+      "vpt_reference": {
+        "maximum": 2.1484594345092773,
+        "mean": -0.04462471604347229,
+        "minimum": -1.9124069213867188,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5307486057281494
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.11068128794431686,
+        "minimum": -0.9921568632125854,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.1950448751449585
+      },
+      "class_id": 6,
+      "dataset": "clevr_count",
+      "index": 5,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.11068128794431686,
+        "minimum": -0.9921568632125854,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.1950448751449585
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.5877127647399902,
+        "mean_absolute": 0.2210804969072342,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.051764726638794,
+        "mean_absolute": 0.31204232573509216,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/clevr/images/train800_000005.png",
+      "raw_pil_size": [
+        480,
+        320
+      ],
+      "raw_sha256": "fbecaa9e5ec427b054d37c0d0655562ff9c1d900233ba4846aa231928f826b8e",
+      "vpetl_baseline_reference": {
+        "maximum": 2.5877127647399902,
+        "mean": -0.01746971160173416,
+        "minimum": -1.998030662536621,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4391840398311615
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -0.0592663548886776,
+        "minimum": -2.015155553817749,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4557950496673584
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.8509804010391235,
+        "mean": -0.06699781864881516,
+        "minimum": -0.9058823585510254,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.1544765830039978
+      },
+      "class_id": 0,
+      "dataset": "clevr_count",
+      "index": 6,
+      "ours": {
+        "maximum": 0.8509804010391235,
+        "mean": -0.06699781864881516,
+        "minimum": -0.9058823585510254,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.1544765830039978
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.1694118976593018,
+        "mean_absolute": 0.22849829494953156,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 2.577690839767456,
+        "mean_absolute": 0.3059079051017761,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/clevr/images/train800_000006.png",
+      "raw_pil_size": [
+        480,
+        320
+      ],
+      "raw_sha256": "2f59c161161b79896053e58e79a33345aab7fd32bbe0d4035b38bec655274d28",
+      "vpetl_baseline_reference": {
+        "maximum": 2.0125491619110107,
+        "mean": 0.07964494824409485,
+        "minimum": -1.8610327243804932,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.37980473041534424
+      },
+      "vpt_reference": {
+        "maximum": 2.4482791423797607,
+        "mean": 0.03296069800853729,
+        "minimum": -1.8952821493148804,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.44418635964393616
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.08812502026557922,
+        "minimum": -0.9450980424880981,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.2119111716747284
+      },
+      "class_id": 4,
+      "dataset": "clevr_count",
+      "index": 7,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.08812502026557922,
+        "minimum": -0.9450980424880981,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.2119111716747284
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6225709915161133,
+        "mean_absolute": 0.24668526649475098,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 2.871372699737549,
+        "mean_absolute": 0.3645103871822357,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/clevr/images/train800_000007.png",
+      "raw_pil_size": [
+        480,
+        320
+      ],
+      "raw_sha256": "d3d1f0410ef9899886a843dedc2dd3b3be6f2a0d4ff5bec752822c68783517c9",
+      "vpetl_baseline_reference": {
+        "maximum": 2.6225709915161133,
+        "mean": 0.032575927674770355,
+        "minimum": -1.9809060096740723,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.48308706283569336
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -0.04881732910871506,
+        "minimum": -1.998030662536621,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5168443322181702
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.8588235378265381,
+        "mean": -0.06607078015804291,
+        "minimum": -0.9372549057006836,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.15443339943885803
+      },
+      "class_id": 2,
+      "dataset": "clevr_count",
+      "index": 8,
+      "ours": {
+        "maximum": 0.8588235378265381,
+        "mean": -0.06607078015804291,
+        "minimum": -0.9372549057006836,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.15443339943885803
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.1057953834533691,
+        "mean_absolute": 0.2217339724302292,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 2.8161063194274902,
+        "mean_absolute": 0.2956444323062897,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/clevr/images/train800_000008.png",
+      "raw_pil_size": [
+        480,
+        320
+      ],
+      "raw_sha256": "fea93c80dd85523ffb7f5b8d1e4831ba752e23ae87ea5a49c4e93fd63a83ee2b",
+      "vpetl_baseline_reference": {
+        "maximum": 1.9254032373428345,
+        "mean": 0.08134278655052185,
+        "minimum": -1.8952821493148804,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.35889774560928345
+      },
+      "vpt_reference": {
+        "maximum": 2.271008253097534,
+        "mean": 0.05699547007679939,
+        "minimum": -1.9124069213867188,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.42254987359046936
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.08033736795186996,
+        "minimum": -0.9686274528503418,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.16726912558078766
+      },
+      "class_id": 4,
+      "dataset": "clevr_count",
+      "index": 9,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.08033736795186996,
+        "minimum": -0.9686274528503418,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.16726912558078766
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 0.22307544946670532,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.2870588302612305,
+        "mean_absolute": 0.3215217590332031,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/clevr/images/train800_000009.png",
+      "raw_pil_size": [
+        480,
+        320
+      ],
+      "raw_sha256": "b16e71b435134851430081eea16b9486115f3378bd70a407093994d24d02e7fe",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": 0.049975015223026276,
+        "minimum": -2.032280206680298,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3991350829601288
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": 0.033225759863853455,
+        "minimum": -2.032280206680298,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.46343711018562317
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.9545007944107056,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.28772619366645813
+      },
+      "class_id": 0,
+      "dataset": "dsprites_loc",
+      "index": 0,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.9545007944107056,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.28772619366645813
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 0.9893916249275208,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.640000104904175,
+        "mean_absolute": 1.0177929401397705,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/dsprites/images/train800_000000.png",
+      "raw_pil_size": [
+        64,
+        64
+      ],
+      "raw_sha256": "e4471185cbb6a8a4a11b5346e1221d6067ebeb6d260f6cacc76c5dfd47ed8b86",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.885532259941101,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.6457602381706238
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.8547894954681396,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.7309139966964722
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.9296401739120483,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3571883738040924
+      },
+      "class_id": 0,
+      "dataset": "dsprites_loc",
+      "index": 1,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.9296401739120483,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3571883738040924
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 0.9927460551261902,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.640000104904175,
+        "mean_absolute": 1.0376203060150146,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/dsprites/images/train800_000001.png",
+      "raw_pil_size": [
+        64,
+        64
+      ],
+      "raw_sha256": "7d8b68778487e740af30867b6ba9d60890f38e350349c13339bf9c902f0c590a",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.8304264545440674,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.7969061732292175
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.7828238010406494,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.9016823172569275
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.8197750449180603,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.562424898147583
+      },
+      "class_id": 7,
+      "dataset": "dsprites_loc",
+      "index": 2,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.8197750449180603,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.562424898147583
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 1.0142658948898315,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.640000104904175,
+        "mean_absolute": 1.0742846727371216,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/dsprites/images/train800_000002.png",
+      "raw_pil_size": [
+        64,
+        64
+      ],
+      "raw_sha256": "c584d3b14f52454122dba34963576ccb684d59a9f92655570fdaf1d05b6c92cf",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.5873404741287231,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 1.2484848499298096
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.4653284549713135,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 1.4017653465270996
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.8598122000694275,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5005446672439575
+      },
+      "class_id": 6,
+      "dataset": "dsprites_loc",
+      "index": 3,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.8598122000694275,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5005446672439575
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 1.0065475702285767,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.640000104904175,
+        "mean_absolute": 1.058398962020874,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/dsprites/images/train800_000003.png",
+      "raw_pil_size": [
+        64,
+        64
+      ],
+      "raw_sha256": "81cd5348eccae22d0f76f3cfc68d6e9c3f4dc0239bca481fd61e1e0b6dcedba2",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.6759268045425415,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 1.1120363473892212
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.5810378789901733,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 1.2528355121612549
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.9296473264694214,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3584862947463989
+      },
+      "class_id": 7,
+      "dataset": "dsprites_loc",
+      "index": 4,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.9296473264694214,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3584862947463989
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 0.993843138217926,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.640000104904175,
+        "mean_absolute": 1.027216911315918,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/dsprites/images/train800_000004.png",
+      "raw_pil_size": [
+        64,
+        64
+      ],
+      "raw_sha256": "0fe3f5b4ee4ec6ad7bbcaf721b3855be971acb68d9104679a814adca16b3f01c",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.8304351568222046,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.8003883361816406
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.7828238010406494,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.9058284163475037
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.9106081128120422,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.40207991003990173
+      },
+      "class_id": 11,
+      "dataset": "dsprites_loc",
+      "index": 5,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.9106081128120422,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.40207991003990173
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 0.9961847066879272,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.640000104904175,
+        "mean_absolute": 1.036054015159607,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/dsprites/images/train800_000005.png",
+      "raw_pil_size": [
+        64,
+        64
+      ],
+      "raw_sha256": "f485e66aac8ffb12991d943658d2da24326dc9131a9d3fdbc416ae1dfea5d5d6",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.788295030593872,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.8954575061798096
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.727791428565979,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 1.012330412864685
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.8568844795227051,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5052784085273743
+      },
+      "class_id": 7,
+      "dataset": "dsprites_loc",
+      "index": 6,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.8568844795227051,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5052784085273743
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 1.0068540573120117,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.640000104904175,
+        "mean_absolute": 1.0712976455688477,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/dsprites/images/train800_000006.png",
+      "raw_pil_size": [
+        64,
+        64
+      ],
+      "raw_sha256": "12240a161215bf437e449d187198ae26c0f86c470acf14003307c83fe094c4d5",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.6694481372833252,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 1.1222119331359863
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.5725711584091187,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 1.2640007734298706
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.9081567525863647,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4085255265235901
+      },
+      "class_id": 5,
+      "dataset": "dsprites_loc",
+      "index": 7,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.9081567525863647,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4085255265235901
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 0.9975219368934631,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.640000104904175,
+        "mean_absolute": 1.036057710647583,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/dsprites/images/train800_000007.png",
+      "raw_pil_size": [
+        64,
+        64
+      ],
+      "raw_sha256": "9c0348bc92c420506f39f586dcab9799b529f59b14ac8c123054a4dd735862ed",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.7828917503356934,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.909889817237854
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.720736026763916,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 1.0286238193511963
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.884669840335846,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4552137553691864
+      },
+      "class_id": 6,
+      "dataset": "dsprites_loc",
+      "index": 8,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.884669840335846,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4552137553691864
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 1.0008189678192139,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.640000104904175,
+        "mean_absolute": 1.0397961139678955,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/dsprites/images/train800_000008.png",
+      "raw_pil_size": [
+        64,
+        64
+      ],
+      "raw_sha256": "addd821ceb6d06d3e04a1aea176665f848d09907387b252d396035821a13fb64",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.7310340404510498,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 1.0115563869476318
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.6530035734176636,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 1.1417163610458374
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": -0.930129885673523,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.35627222061157227
+      },
+      "class_id": 14,
+      "dataset": "dsprites_loc",
+      "index": 9,
+      "ours": {
+        "maximum": 1.0,
+        "mean": -0.930129885673523,
+        "minimum": -1.0,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.35627222061157227
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6400001049041748,
+        "mean_absolute": 0.9929649829864502,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 3.640000104904175,
+        "mean_absolute": 1.0290946960449219,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/dsprites/images/train800_000009.png",
+      "raw_pil_size": [
+        64,
+        64
+      ],
+      "raw_sha256": "7b41ca8e686b48a85708c4831afce8a3de1feb6be52e6492f02a47d37f0d5d79",
+      "vpetl_baseline_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.8315104246139526,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.7951065301895142
+      },
+      "vpt_reference": {
+        "maximum": 2.640000104904175,
+        "mean": -1.7842351198196411,
+        "minimum": -2.1179039478302,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.8997259736061096
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.16862750053405762,
+        "mean": -0.038459088653326035,
+        "minimum": -0.9137254953384399,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.15631623566150665
+      },
+      "class_id": 8,
+      "dataset": "smallnorb_ele",
+      "index": 0,
+      "ours": {
+        "maximum": 0.16862750053405762,
+        "mean": -0.038459088653326035,
+        "minimum": -0.9137254953384399,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.15631623566150665
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 0.9522733688354492,
+        "mean_absolute": 0.24998831748962402,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.7380256652832031,
+        "mean_absolute": 0.2727437913417816,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/smallnorb/images/train800_000000.png",
+      "raw_pil_size": [
+        96,
+        96
+      ],
+      "raw_sha256": "71a202609cfd29b8a147b38e0fcc3aa115a05c29866d709df3e5b6b8cb4f9aa8",
+      "vpetl_baseline_reference": {
+        "maximum": 0.7053596377372742,
+        "mean": 0.1415168046951294,
+        "minimum": -1.8267831802368164,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3703460693359375
+      },
+      "vpt_reference": {
+        "maximum": 0.7053596377372742,
+        "mean": 0.0963539183139801,
+        "minimum": -1.8439079523086548,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.40417566895484924
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.7960784435272217,
+        "mean": 0.659558892250061,
+        "minimum": -0.8039215803146362,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.24087561666965485
+      },
+      "class_id": 6,
+      "dataset": "smallnorb_ele",
+      "index": 1,
+      "ours": {
+        "maximum": 0.7960784435272217,
+        "mean": 0.659558892250061,
+        "minimum": -0.8039215803146362,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.24087561666965485
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.3410893678665161,
+        "mean_absolute": 1.0380895137786865,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.9885950088500977,
+        "mean_absolute": 1.0163686275482178,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/smallnorb/images/train800_000001.png",
+      "raw_pil_size": [
+        96,
+        96
+      ],
+      "raw_sha256": "11c45a08117d36ad06cdc30a6fe294e6385bc37036c680961cc2674db7c62c6b",
+      "vpetl_baseline_reference": {
+        "maximum": 2.082265853881836,
+        "mean": 1.6859344244003296,
+        "minimum": -1.5870366096496582,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5489321947097778
+      },
+      "vpt_reference": {
+        "maximum": 2.082265853881836,
+        "mean": 1.628178596496582,
+        "minimum": -1.5356624126434326,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.6092332005500793
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.9529411792755127,
+        "mean": 0.8377065062522888,
+        "minimum": -0.9058823585510254,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.22168970108032227
+      },
+      "class_id": 3,
+      "dataset": "smallnorb_ele",
+      "index": 2,
+      "ours": {
+        "maximum": 0.9529411792755127,
+        "mean": 0.8377065062522888,
+        "minimum": -0.9058823585510254,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.22168970108032227
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.5633115768432617,
+        "mean_absolute": 1.248560905456543,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 2.341525077819824,
+        "mean_absolute": 1.1943717002868652,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/smallnorb/images/train800_000002.png",
+      "raw_pil_size": [
+        96,
+        96
+      ],
+      "raw_sha256": "87b214ce787af45c14f40806bd23aa1df452eff0665183f27933bf6420976679",
+      "vpetl_baseline_reference": {
+        "maximum": 2.5005664825439453,
+        "mean": 2.0800464153289795,
+        "minimum": -1.689785122871399,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5090125799179077
+      },
+      "vpt_reference": {
+        "maximum": 2.5005664825439453,
+        "mean": 2.0129618644714355,
+        "minimum": -1.7069098949432373,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5571209788322449
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.8196078538894653,
+        "mean": 0.709202229976654,
+        "minimum": -0.3176470398902893,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.18422263860702515
+      },
+      "class_id": 4,
+      "dataset": "smallnorb_ele",
+      "index": 3,
+      "ours": {
+        "maximum": 0.8196078538894653,
+        "mean": 0.709202229976654,
+        "minimum": -0.3176470398902893,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.18422263860702515
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.3794337511062622,
+        "mean_absolute": 1.086851716041565,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 2.2386929988861084,
+        "mean_absolute": 1.0485663414001465,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/smallnorb/images/train800_000003.png",
+      "raw_pil_size": [
+        96,
+        96
+      ],
+      "raw_sha256": "1654b3ef6ae3330ca326e9152da36870c1086233ed4c4441437c900f798c4714",
+      "vpetl_baseline_reference": {
+        "maximum": 2.1519827842712402,
+        "mean": 1.7956103086471558,
+        "minimum": -0.5595513582229614,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.43146225810050964
+      },
+      "vpt_reference": {
+        "maximum": 2.1519827842712402,
+        "mean": 1.748748540878296,
+        "minimum": -0.4910523295402527,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.47451111674308777
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.9843137264251709,
+        "mean": 0.8801736831665039,
+        "minimum": -0.6549019813537598,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.22425809502601624
+      },
+      "class_id": 0,
+      "dataset": "smallnorb_ele",
+      "index": 4,
+      "ours": {
+        "maximum": 0.9843137264251709,
+        "mean": 0.8801736831665039,
+        "minimum": -0.6549019813537598,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.22425809502601624
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6016557216644287,
+        "mean_absolute": 1.2967101335525513,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.7071025371551514,
+        "mean_absolute": 1.2510772943496704,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/smallnorb/images/train800_000004.png",
+      "raw_pil_size": [
+        96,
+        96
+      ],
+      "raw_sha256": "eaf67633223dfc117ce6f8aec32aeb3e3742981a4be52321629a72f9ff09757c",
+      "vpetl_baseline_reference": {
+        "maximum": 2.5702831745147705,
+        "mean": 2.1739776134490967,
+        "minimum": -1.3301653861999512,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5173853039741516
+      },
+      "vpt_reference": {
+        "maximum": 2.5702831745147705,
+        "mean": 2.114647626876831,
+        "minimum": -1.3301653861999512,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5709885954856873
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.6313725709915161,
+        "mean": 0.5348923802375793,
+        "minimum": -0.7411764860153198,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.20141823589801788
+      },
+      "class_id": 5,
+      "dataset": "smallnorb_ele",
+      "index": 5,
+      "ours": {
+        "maximum": 0.6313725709915161,
+        "mean": 0.5348923802375793,
+        "minimum": -0.7411764860153198,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.20141823589801788
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.158954381942749,
+        "mean_absolute": 0.8865569233894348,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.6129848957061768,
+        "mean_absolute": 0.8660069108009338,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/smallnorb/images/train800_000005.png",
+      "raw_pil_size": [
+        96,
+        96
+      ],
+      "raw_sha256": "b4b877c6b0ea53424fa074234034a753a2b2185e7e0a1bec611a89bcba845670",
+      "vpetl_baseline_reference": {
+        "maximum": 1.7511112689971924,
+        "mean": 1.410037875175476,
+        "minimum": -1.4842880964279175,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.4684372544288635
+      },
+      "vpt_reference": {
+        "maximum": 1.7511112689971924,
+        "mean": 1.366278052330017,
+        "minimum": -1.4842880964279175,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5201361179351807
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.15294122695922852,
+        "mean": -0.06756968051195145,
+        "minimum": -0.7098039388656616,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.12902790307998657
+      },
+      "class_id": 5,
+      "dataset": "smallnorb_ele",
+      "index": 6,
+      "ours": {
+        "maximum": 0.15294122695922852,
+        "mean": -0.06756968051195145,
+        "minimum": -0.7098039388656616,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.12902790307998657
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 0.7187944650650024,
+        "mean_absolute": 0.2069491446018219,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.1172189712524414,
+        "mean_absolute": 0.22812525928020477,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/smallnorb/images/train800_000006.png",
+      "raw_pil_size": [
+        96,
+        96
+      ],
+      "raw_sha256": "2f159bc137a10ff142b20c552db8788ee4f650f4e849fcf23475007044b1b6ff",
+      "vpetl_baseline_reference": {
+        "maximum": 0.6879304647445679,
+        "mean": 0.07705752551555634,
+        "minimum": -1.3815395832061768,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3174937665462494
+      },
+      "vpt_reference": {
+        "maximum": 0.7053596377372742,
+        "mean": 0.04239450395107269,
+        "minimum": -1.3815395832061768,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.3462737202644348
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 1.0,
+        "mean": 0.7867082953453064,
+        "minimum": -0.8274509906768799,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.33811047673225403
+      },
+      "class_id": 2,
+      "dataset": "smallnorb_ele",
+      "index": 7,
+      "ours": {
+        "maximum": 1.0,
+        "mean": 0.7867082953453064,
+        "minimum": -0.8274509906768799,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.33811047673225403
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.6112421751022339,
+        "mean_absolute": 1.1848978996276855,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 2.2770371437072754,
+        "mean_absolute": 1.0868797302246094,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/smallnorb/images/train800_000007.png",
+      "raw_pil_size": [
+        96,
+        96
+      ],
+      "raw_sha256": "93aea76fa359b2846f44261e20c10fa30c2dcd40797d6991300b2d55b1d7caea",
+      "vpetl_baseline_reference": {
+        "maximum": 2.5877127647399902,
+        "mean": 1.9672003984451294,
+        "minimum": -1.6384109258651733,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.7619590759277344
+      },
+      "vpt_reference": {
+        "maximum": 2.5877127647399902,
+        "mean": 1.8408690690994263,
+        "minimum": -1.6041613817214966,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.8251011371612549
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.6313725709915161,
+        "mean": 0.5112274289131165,
+        "minimum": -0.9529411792755127,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.24340148270130157
+      },
+      "class_id": 2,
+      "dataset": "smallnorb_ele",
+      "index": 8,
+      "ours": {
+        "maximum": 0.6313725709915161,
+        "mean": 0.5112274289131165,
+        "minimum": -0.9529411792755127,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.24340148270130157
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 1.158954381942749,
+        "mean_absolute": 0.8751658797264099,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.7968628406524658,
+        "mean_absolute": 0.8522718548774719,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/smallnorb/images/train800_000008.png",
+      "raw_pil_size": [
+        96,
+        96
+      ],
+      "raw_sha256": "c824cff25082adc9e3876972e061e1fe18b805796b8c1fe872a3658ea159c77d",
+      "vpetl_baseline_reference": {
+        "maximum": 1.7511112689971924,
+        "mean": 1.357684850692749,
+        "minimum": -1.9124069213867188,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.5527855753898621
+      },
+      "vpt_reference": {
+        "maximum": 1.7511112689971924,
+        "mean": 1.2979072332382202,
+        "minimum": -1.9124069213867188,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.61299067735672
+      }
+    },
+    {
+      "aoft_released_reference": {
+        "maximum": 0.4745098352432251,
+        "mean": 0.3278370201587677,
+        "minimum": -0.3333333134651184,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.07859914004802704
+      },
+      "class_id": 6,
+      "dataset": "smallnorb_ele",
+      "index": 9,
+      "ours": {
+        "maximum": 0.4745098352432251,
+        "mean": 0.3278370201587677,
+        "minimum": -0.3333333134651184,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.07859914004802704
+      },
+      "ours_vs_aoft_released": {
+        "maximum_absolute": 0.0,
+        "mean_absolute": 0.0,
+        "nonzero_elements": 0
+      },
+      "ours_vs_vpetl_baseline": {
+        "maximum_absolute": 0.9881483316421509,
+        "mean_absolute": 0.6245523691177368,
+        "nonzero_elements": 150528
+      },
+      "ours_vs_vpt": {
+        "maximum_absolute": 1.4517648220062256,
+        "mean_absolute": 0.6096151471138,
+        "nonzero_elements": 150528
+      },
+      "path": "../_shared/smallnorb/images/train800_000009.png",
+      "raw_pil_size": [
+        96,
+        96
+      ],
+      "raw_sha256": "b96150714d586e2f536de5871038d487ef66a6a66ab6735005a0eb24dc9e07b6",
+      "vpetl_baseline_reference": {
+        "maximum": 1.4548150300979614,
+        "mean": 0.9519321322441101,
+        "minimum": -0.5766761302947998,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.22733356058597565
+      },
+      "vpt_reference": {
+        "maximum": 1.4373857975006104,
+        "mean": 0.9346964359283447,
+        "minimum": -0.5938008427619934,
+        "shape": [
+          3,
+          224,
+          224
+        ],
+        "std": 0.24011874198913574
+      }
+    }
+  ],
+  "status": "PASS",
+  "timestamp": "2026-08-30T18:24:38Z",
+  "vpetl_baseline_pipeline": "Resize((224,224), torchvision default bilinear), ToTensor, ImageNet Normalize",
+  "vpetl_different_examples": 40,
+  "vpt_different_examples": 40,
+  "vpt_pipeline": "Resize short side to 256, CenterCrop(224), ToTensor, ImageNet Normalize",
+  "summary": {
+    "ours_vs_released_aoft": "40/40 exact; maximum absolute difference 0.0",
+    "ours_vs_vpetl_baseline": {
+      "examples_with_nonzero_difference": 40,
+      "maximum_absolute_difference": 1.6400001049041748,
+      "maximum_mean_absolute_difference": 1.2967101335525513
+    },
+    "ours_vs_vpt": {
+      "examples_with_nonzero_difference": 40,
+      "maximum_absolute_difference": 3.640000104904175,
+      "maximum_mean_absolute_difference": 1.2510772943496704
+    }
+  }
+}

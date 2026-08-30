@@ -1,0 +1,39 @@
+{
+  "configuration_hash": "e0ab446a7b15c8ea9faff0c4e83e3ae996cdbdd24df06e5f2ea359a26f147113",
+  "dataset": "eurosat",
+  "final_test_accuracy": 96.0925925925926,
+  "matching_test_accesses": 1,
+  "method": "lora_aoft",
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/lora_aoft/job-1795264_33",
+  "status": "PASS",
+  "test_examples": 5400,
+  "timestamp": "2026-08-27T08:14:28Z",
+  "training_validation": {
+    "best_validation_accuracy": null,
+    "checkpoint_sha256": "0220b429871595b377f290be46f66119e8169285dd348a83855c6e35cf8409fc",
+    "configuration_hash": "e0ab446a7b15c8ea9faff0c4e83e3ae996cdbdd24df06e5f2ea359a26f147113",
+    "dataset": "eurosat",
+    "epochs": 100,
+    "method": "lora_aoft",
+    "metric_rows": 100,
+    "peak_gpu_memory_bytes": 3625248256,
+    "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/lora_aoft/job-1795264_33",
+    "runtime_seconds": 474.771719659213,
+    "stage": "final_train",
+    "status": "PASS",
+    "test_accessed": false,
+    "timestamp": "2026-08-27T08:14:28Z",
+    "training_curve_stability": {
+      "catastrophic_training_collapse": false,
+      "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+      "final_train_accuracy_percent": 100.0,
+      "final_train_loss": 0.007557828903198242,
+      "final_train_loss_limit": 1.0,
+      "minimum_train_loss": 0.007480317115783691,
+      "peak_train_accuracy_percent": 100.0,
+      "status": "PASS",
+      "train_accuracy_drop_points": 0.0,
+      "uses_validation_or_test_metrics": false
+    }
+  }
+}

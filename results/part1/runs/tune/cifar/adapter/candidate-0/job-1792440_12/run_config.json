@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "4f4f9b2b0610d61b33cd1aa76f2f87ea487daa30f36ff13a11093dd9fede1502",
+  "dataset": "cifar",
+  "drop_path": 0.5,
+  "epochs": 100,
+  "learning_rate": 0.01,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/cifar/adapter/candidate-0/job-1792440_12",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.5,
+    "index": 0,
+    "label": "author_start",
+    "learning_rate": 0.01,
+    "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+    "weight_decay": 0.5
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 0.5
+}

@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 90.0,
+  "configuration_hash": "4f4f9b2b0610d61b33cd1aa76f2f87ea487daa30f36ff13a11093dd9fede1502",
+  "dataset": "cifar",
+  "drop_path": 0.5,
+  "epochs": 100,
+  "learning_rate": 0.01,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/cifar/adapter/job-1792780_6",
+  "seed": 42,
+  "selected_candidate_index": 0,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/cifar/adapter.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.5
+}

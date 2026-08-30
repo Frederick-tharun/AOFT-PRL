@@ -1,0 +1,39 @@
+{
+  "configuration_hash": "8e8790ccf0474eef400500065200a501c350938d8c2eda2d68d0ec059552d751",
+  "dataset": "oxford_flowers102",
+  "final_test_accuracy": 99.2031224589364,
+  "matching_test_accesses": 1,
+  "method": "lora",
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/lora/job-1792827_12",
+  "status": "PASS",
+  "test_examples": 6149,
+  "timestamp": "2026-08-27T06:54:48Z",
+  "training_validation": {
+    "best_validation_accuracy": null,
+    "checkpoint_sha256": "619fb4ec92a4fb609d5464c16ed6298541f42203ca678b80ba424a39668508a9",
+    "configuration_hash": "8e8790ccf0474eef400500065200a501c350938d8c2eda2d68d0ec059552d751",
+    "dataset": "oxford_flowers102",
+    "epochs": 100,
+    "method": "lora",
+    "metric_rows": 100,
+    "peak_gpu_memory_bytes": 3628677120,
+    "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/lora/job-1792827_12",
+    "runtime_seconds": 447.7755464287475,
+    "stage": "final_train",
+    "status": "PASS",
+    "test_accessed": false,
+    "timestamp": "2026-08-27T06:54:48Z",
+    "training_curve_stability": {
+      "catastrophic_training_collapse": false,
+      "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+      "final_train_accuracy_percent": 100.0,
+      "final_train_loss": 0.0015503621101379394,
+      "final_train_loss_limit": 1.0,
+      "minimum_train_loss": 0.0015146555900573731,
+      "peak_train_accuracy_percent": 100.0,
+      "status": "PASS",
+      "train_accuracy_drop_points": 0.0,
+      "uses_validation_or_test_metrics": false
+    }
+  }
+}

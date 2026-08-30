@@ -1,0 +1,15 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "134d6ebb961feb2bafe5310e1c1b2d0eca81697fab4c8bffff5f01a8cf1f1e96",
+  "dataset": "smallnorb_azi",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.0001,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/smallnorb_azi/lora/candidate-4/job-1796271_34",
+  "seed": 42,
+  "stage": "tune",
+  "warmup_epochs": 10,
+  "weight_decay": 0.01
+}

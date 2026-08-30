@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "961df6e26a91c2d45ca3e1552fbbb53955233e3f13389825c39f401642b53662",
+  "dataset": "kitti",
+  "drop_path": 0.2,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/adapter_aoft_star/candidate-1/job-1792739_103",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.2,
+    "index": 1,
+    "label": "neighboring_historical_grid",
+    "learning_rate": 0.005,
+    "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+    "weight_decay": 0.0
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 0.0
+}

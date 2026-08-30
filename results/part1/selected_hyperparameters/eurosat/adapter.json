@@ -1,0 +1,106 @@
+{
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "configuration_hash": "38a84af885ce7dd925968f0aa76a1551415a1250d5583e8786571b3de0ce2b67",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "38a84af885ce7dd925968f0aa76a1551415a1250d5583e8786571b3de0ce2b67",
+        "dataset": "eurosat",
+        "drop_path": 0.1,
+        "epochs": 100,
+        "learning_rate": 0.0003,
+        "method": "adapter",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter/candidate-0/job-1792440_68",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.1,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.0003,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.005
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.005
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter/candidate-0/job-1792440_68",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 98.5
+    },
+    {
+      "candidate_index": 1,
+      "configuration_hash": "b10ec54895660801dea2584e6bf6f34e6d42d907e47e5e6d499fdaaf3c614015",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "b10ec54895660801dea2584e6bf6f34e6d42d907e47e5e6d499fdaaf3c614015",
+        "dataset": "eurosat",
+        "drop_path": 0.1,
+        "epochs": 100,
+        "learning_rate": 0.0001,
+        "method": "adapter",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter/candidate-1/job-1792440_69",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.1,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.0001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.001
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.001
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter/candidate-1/job-1792440_69",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 95.5
+    }
+  ],
+  "dataset": "eurosat",
+  "method": "adapter",
+  "selected_candidate_index": 0,
+  "selected_configuration_hash": "38a84af885ce7dd925968f0aa76a1551415a1250d5583e8786571b3de0ce2b67",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "38a84af885ce7dd925968f0aa76a1551415a1250d5583e8786571b3de0ce2b67",
+    "dataset": "eurosat",
+    "drop_path": 0.1,
+    "epochs": 100,
+    "learning_rate": 0.0003,
+    "method": "adapter",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter/candidate-0/job-1792440_68",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.1,
+      "index": 0,
+      "label": "author_start",
+      "learning_rate": 0.0003,
+      "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+      "weight_decay": 0.005
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.005
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter/candidate-0/job-1792440_68",
+  "selected_validation_accuracy_percent": 98.5,
+  "selection_metric": "best validation accuracy among training-stable candidates",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-27T06:53:58Z",
+  "training_stability_rejections": [],
+  "validation_only_ranking": [
+    0,
+    1
+  ]
+}

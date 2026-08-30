@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 82.5,
+  "configuration_hash": "a27c41601771c3a8181bd5c5400b4e5c8209c0b41ace0511d54c2fedc4ae4782",
+  "dataset": "kitti",
+  "drop_path": 0.2,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/kitti/adapter/job-1792997_50",
+  "seed": 42,
+  "selected_candidate_index": 1,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/kitti/adapter.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0
+}

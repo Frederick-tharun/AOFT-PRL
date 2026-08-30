@@ -1,0 +1,8 @@
+{
+  "error": "non-finite trainable gradients",
+  "error_type": "FloatingPointError",
+  "exit_code": 1,
+  "status": "FAIL",
+  "timestamp": "2026-08-24T20:39:03Z",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py\", line 402, in main\n    result = train(args.config)\n             ^^^^^^^^^^^^^^^^^^\n  File \"/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py\", line 317, in train\n    training = _train_epoch(\n               ^^^^^^^^^^^^^\n  File \"/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py\", line 179, in _train_epoch\n    _assert_gradient_safety(\n  File \"/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py\", line 246, in _assert_gradient_safety\n    raise FloatingPointError(\"non-finite trainable gradients\")\nFloatingPointError: non-finite trainable gradients\n"
+}

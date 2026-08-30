@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "4e06f5ef67af35fddcb04426d4b1a9e4cb94e6a6238b4ba9803979d700308095",
+  "dataset": "patch_camelyon",
+  "drop_path": 0.3,
+  "epochs": 100,
+  "learning_rate": 0.0001,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/patch_camelyon/adapter/candidate-0/job-1792440_60",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.3,
+    "index": 0,
+    "label": "author_start",
+    "learning_rate": 0.0001,
+    "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+    "weight_decay": 0.0005
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 0.0005
+}

@@ -1,0 +1,101 @@
+{
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "configuration_hash": "28026615a7b19e74c535d1fb4f04e4ba9327deee00281344e7cc1e67da9d5495",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "28026615a7b19e74c535d1fb4f04e4ba9327deee00281344e7cc1e67da9d5495",
+        "dataset": "caltech101",
+        "drop_path": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.003,
+        "method": "lora",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/caltech101/lora/candidate-0/job-1792440_0",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.3,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.003,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 5e-05
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 5e-05
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/caltech101/lora/candidate-0/job-1792440_0",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 97.5
+    },
+    {
+      "candidate_index": 1,
+      "configuration_hash": "e80f88f4fd2e73c937972d4dd4a27595a911970814fcb7091dc1690394eaac7b",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "e80f88f4fd2e73c937972d4dd4a27595a911970814fcb7091dc1690394eaac7b",
+        "dataset": "caltech101",
+        "drop_path": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.001,
+        "method": "lora",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/caltech101/lora/candidate-1/job-1792440_1",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.3,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.0
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/caltech101/lora/candidate-1/job-1792440_1",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 98.0
+    }
+  ],
+  "dataset": "caltech101",
+  "method": "lora",
+  "selected_candidate_index": 1,
+  "selected_configuration_hash": "e80f88f4fd2e73c937972d4dd4a27595a911970814fcb7091dc1690394eaac7b",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "e80f88f4fd2e73c937972d4dd4a27595a911970814fcb7091dc1690394eaac7b",
+    "dataset": "caltech101",
+    "drop_path": 0.3,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "method": "lora",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/caltech101/lora/candidate-1/job-1792440_1",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.3,
+      "index": 1,
+      "label": "neighboring_historical_grid",
+      "learning_rate": 0.001,
+      "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+      "weight_decay": 0.0
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.0
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/caltech101/lora/candidate-1/job-1792440_1",
+  "selected_validation_accuracy_percent": 98.0,
+  "selection_metric": "best validation accuracy on val200.txt",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-24T20:18:35Z"
+}

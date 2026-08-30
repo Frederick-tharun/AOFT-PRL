@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import io
 import tempfile
 import unittest
 from pathlib import Path
@@ -10,8 +11,19 @@ import numpy as np
 from PIL import Image
 
 from scripts.prepare_vtab_data import (
-    _is_complete, _label, _native_identity, _preprocess_image)
-from scripts.validate_vtab_data import MANIFEST_NAME, PROVENANCE_NAME, validate_dataset
+    _configured_exclusion, _historical_vpt_label, _is_complete, _label,
+    _native_identity,
+    _preprocess_image, _sun_archive_without_configured_sources,
+    _validated_source_record)
+from scripts.part1_config import VERIFIED_SOURCE_FALLBACKS
+from scripts.run_part1 import _archive_verification_matches
+from scripts.validate_vtab_data import (
+    BUILDER_EXCLUSION_SPLITS,
+    LOGICAL_EXCLUSION_SPLITS,
+    MANIFEST_NAME,
+    PROVENANCE_NAME,
+    validate_dataset,
+)
 from scripts.vtab_tasks import (
     TASKS,
     get_task,
@@ -51,6 +63,8 @@ class VtabRegistryTests(unittest.TestCase):
         }
         self.assertEqual(_label(clevr, "clevr_count"), 4)
         self.assertEqual(_label(clevr, "clevr_dist"), 2)
+        self.assertEqual(_historical_vpt_label(clevr, "clevr_count"), 4)
+        self.assertEqual(_historical_vpt_label(clevr, "clevr_dist"), 2)
         kitti = {
             "objects": {
                 "type": np.asarray([0, 3]),
@@ -60,6 +74,15 @@ class VtabRegistryTests(unittest.TestCase):
         self.assertEqual(_label(kitti, "kitti_closest_vehicle_distance"), 1)
         self.assertEqual(_label({"label_x_position": 31}, "dsprites_location"), 15)
         self.assertEqual(_label({"label_orientation": 39}, "dsprites_orientation"), 15)
+        self.assertEqual(
+            _historical_vpt_label({"label_x_position": 31}, "dsprites_location"), 15
+        )
+        self.assertEqual(
+            _historical_vpt_label({"label_orientation": 39}, "dsprites_orientation"), 15
+        )
+        self.assertEqual(
+            _historical_vpt_label({"label_elevation": 8}, "smallnorb_elevation"), 8
+        )
 
 
     def test_dsprites_uint8_binary_pixels_match_vpt(self) -> None:
@@ -86,6 +109,98 @@ class VtabRegistryTests(unittest.TestCase):
             _native_identity({"image/file_name": b"image_0001.jpg"}),
             ("image/file_name", "image_0001.jpg"),
         )
+    def test_sun397_exclusion_matches_only_the_exact_configured_source(self) -> None:
+        spec = get_task("sun397")
+        excluded = "t/track/outdoor/sun_aophkoiosslinihb.jpg"
+        self.assertEqual(spec.excluded_sources, (excluded,))
+        self.assertEqual(
+            _configured_exclusion({"file_name": ("/" + excluded).encode()}, spec),
+            excluded,
+        )
+        self.assertIsNone(
+            _configured_exclusion(
+                {"file_name": b"/t/track/outdoor/sun_aophkoiosslinihc.jpg"},
+                spec,
+            )
+        )
+        archive = iter(
+            [
+                ("SUN397/" + excluded, io.BytesIO(b"corrupt")),
+                (
+                    "SUN397/t/track/outdoor/sun_aophkoiosslinihc.jpg",
+                    io.BytesIO(b"neighbor"),
+                ),
+            ]
+        )
+        retained = list(
+            _sun_archive_without_configured_sources(
+                archive, spec.excluded_sources
+            )
+        )
+        self.assertEqual(
+            [path for path, _ in retained],
+            ["SUN397/t/track/outdoor/sun_aophkoiosslinihc.jpg"],
+        )
+        self.assertEqual(retained[0][1].read(), b"neighbor")
+        self.assertIn("builder_train", BUILDER_EXCLUSION_SPLITS)
+        self.assertNotIn("builder_train", LOGICAL_EXCLUSION_SPLITS)
+
+    def test_verified_fallbacks_are_immutable_and_checksum_pinned(self) -> None:
+        self.assertEqual(set(VERIFIED_SOURCE_FALLBACKS), {"eurosat", "sun397"})
+        for record in VERIFIED_SOURCE_FALLBACKS.values():
+            self.assertEqual(
+                record["classification"],
+                "CHECKSUM_VERIFIED_IMMUTABLE_MIRROR",
+            )
+            self.assertEqual(len(record["sha256"]), 64)
+            self.assertGreater(record["size_bytes"], 0)
+            self.assertIn("/resolve/", record["url"])
+
+    def test_verified_archive_requires_matching_stat_bound_sidecar(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            archive = Path(temporary) / "fixture.zip"
+            archive.write_bytes(b"exact archive bytes")
+            archive = archive.resolve()
+            stat = archive.stat()
+            expected = {
+                "filename": archive.name,
+                "url": "https://example.invalid/resolve/immutable/fixture.zip",
+                "sha256": "a" * 64,
+                "size_bytes": stat.st_size,
+                "classification": "CHECKSUM_VERIFIED_IMMUTABLE_MIRROR",
+            }
+            record = {
+                "status": "VERIFIED",
+                "dataset": "eurosat",
+                "archive_path": str(archive),
+                "source_url": expected["url"],
+                "source_classification": expected["classification"],
+                "expected_sha256": expected["sha256"],
+                "observed_sha256": expected["sha256"],
+                "expected_size_bytes": stat.st_size,
+                "observed_size_bytes": stat.st_size,
+                "archive_mtime_ns": stat.st_mtime_ns,
+            }
+            self.assertTrue(
+                _archive_verification_matches(archive, record, expected)
+            )
+            sidecar = archive.with_name(archive.name + ".verification.json")
+            sidecar.write_text(json.dumps(record), encoding="utf-8")
+            with mock.patch.dict(
+                "scripts.prepare_vtab_data.VERIFIED_SOURCE_FALLBACKS",
+                {"eurosat": expected},
+                clear=True,
+            ):
+                validated = _validated_source_record(
+                    get_task("eurosat"), archive
+                )
+            self.assertEqual(validated["mode"], "VERIFIED_LOCAL_ARCHIVE")
+            archive.write_bytes(b"changed")
+            self.assertFalse(
+                _archive_verification_matches(archive, record, expected)
+            )
+
+
 
 
 class VtabValidatorTests(unittest.TestCase):

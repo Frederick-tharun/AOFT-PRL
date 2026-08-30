@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "1a39a7820dff1093757140789539b5c2f25cf6c4f4711751716af203ccc5cbe7",
+  "dataset": "sun397",
+  "drop_path": 0.3,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/sun397/lora/candidate-0/job-1792803_48",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.3,
+    "index": 0,
+    "label": "author_start",
+    "learning_rate": 0.005,
+    "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+    "weight_decay": 5e-05
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 5e-05
+}

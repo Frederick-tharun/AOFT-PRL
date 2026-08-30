@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 53.0,
+  "configuration_hash": "af6bd5b0876c0da60446fe08c86603ade850b8ae94cfd9a38ddd7ce8fe8540e8",
+  "dataset": "sun397",
+  "drop_path": 0.3,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/adapter/job-1792956_26",
+  "seed": 42,
+  "selected_candidate_index": 0,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/sun397/adapter.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 5e-05
+}

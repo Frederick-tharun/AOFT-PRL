@@ -1,0 +1,30 @@
+{
+  "best_validation_accuracy": 92.0,
+  "checkpoint_sha256": "6c648c998c2233dcab52b1a6fe1c6a1f55c4edc4560b6c0cfda3dcbf4086d952",
+  "configuration_hash": "25082a0651ef52e11d29af512eef66db0a02524d0c75cc58b85d51823c0a38e6",
+  "dataset": "oxford_iiit_pet",
+  "epochs": 100,
+  "final_validation_accuracy": 91.5,
+  "final_validation_loss": 0.38836639404296874,
+  "method": "lora",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3627874304,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora/candidate-1/job-1792440_33",
+  "runtime_seconds": 437.1326924562454,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-28T15:19:43Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 98.875,
+    "final_train_loss": 0.3817071533203125,
+    "final_train_loss_limit": 1.1381991577148438,
+    "minimum_train_loss": 0.37939971923828125,
+    "peak_train_accuracy_percent": 99.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.125,
+    "uses_validation_or_test_metrics": false
+  }
+}

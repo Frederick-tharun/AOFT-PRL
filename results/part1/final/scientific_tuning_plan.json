@@ -1,0 +1,68 @@
+{
+  "candidate_count": 44,
+  "csv": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/scientific_tuning_plan.csv",
+  "csv_sha256": "b180e4ba837b0f2a161162c7286dc6b38413414c93de0a2348d0d839ea640eb5",
+  "grid_policy": "Four candidates per negative-gap pair, all LR/WD/drop-path/batch values drawn from the historical grid in the correction brief; batch 32 fixed to isolate LR/WD/drop and remain within single-GPU resources.",
+  "pair_count": 11,
+  "pairs": [
+    {
+      "dataset": "kitti",
+      "method": "lora",
+      "reason": "kitti_method_specific_late_validation_collapse"
+    },
+    {
+      "dataset": "clevr_count",
+      "method": "lora",
+      "reason": "clevr_count_shared_negative_gap"
+    },
+    {
+      "dataset": "clevr_count",
+      "method": "lora_aoft",
+      "reason": "clevr_count_shared_negative_gap"
+    },
+    {
+      "dataset": "clevr_count",
+      "method": "adapter",
+      "reason": "clevr_count_shared_negative_gap"
+    },
+    {
+      "dataset": "clevr_count",
+      "method": "adapter_aoft_star",
+      "reason": "clevr_count_shared_negative_gap"
+    },
+    {
+      "dataset": "clevr_dist",
+      "method": "lora",
+      "reason": "clevr_distance_negative_gap"
+    },
+    {
+      "dataset": "clevr_dist",
+      "method": "adapter",
+      "reason": "clevr_distance_negative_gap"
+    },
+    {
+      "dataset": "clevr_dist",
+      "method": "adapter_aoft_star",
+      "reason": "clevr_distance_negative_gap"
+    },
+    {
+      "dataset": "smallnorb_azi",
+      "method": "lora",
+      "reason": "smallnorb_azimuth_low_validation"
+    },
+    {
+      "dataset": "smallnorb_azi",
+      "method": "adapter",
+      "reason": "smallnorb_azimuth_low_validation"
+    },
+    {
+      "dataset": "smallnorb_azi",
+      "method": "adapter_aoft_star",
+      "reason": "smallnorb_azimuth_low_validation"
+    }
+  ],
+  "ranking": "epoch-100 validation accuracy only; deterministic lower candidate index tie break",
+  "status": "FROZEN_BEFORE_SUBMISSION",
+  "test_data_used": false,
+  "timestamp": "2026-08-28T07:44:22Z"
+}

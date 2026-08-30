@@ -1,0 +1,30 @@
+{
+  "best_validation_accuracy": 84.5,
+  "checkpoint_sha256": "1f038006f8954b895e12c9662290b4abf5f678cc3ca8fae6df309c50b565e5ba",
+  "configuration_hash": "edd072759a071c0c665d86a3f59babde3009dcb400ebb508ff7c9e3c087f2cb0",
+  "dataset": "kitti",
+  "epochs": 100,
+  "final_validation_accuracy": 81.0,
+  "final_validation_loss": 1.2896652221679688,
+  "method": "lora",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3530055680,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora/candidate-3/job-1796271_1",
+  "runtime_seconds": 661.34449838195,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-28T15:19:42Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 100.0,
+    "final_train_loss": 0.0005509783327579498,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.00048703566193580627,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}

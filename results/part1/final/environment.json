@@ -1,0 +1,21 @@
+{
+  "aggregation_python": "3.12.3",
+  "aggregation_timestamp": "2026-08-28T16:12:48Z",
+  "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/checkpoints/imagenet21k/ViT-B_16.npz",
+  "checkpoint_sha256": "ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d",
+  "data_root": "/home/woody/rlvl/rlvl177v/datasets/vtab",
+  "git_branch": "reproduction",
+  "git_commit": "9535247438238fcd36c5e18c65c01618a2da1ff9",
+  "hostname": "tinyx",
+  "legacy_environment": "/home/woody/rlvl/rlvl177v/envs/vtab-legacy",
+  "legacy_opencv": "4.5.5",
+  "legacy_python": "3.7.12",
+  "legacy_tensorflow": "2.7.4",
+  "legacy_tensorflow_datasets": "4.4.0+nightly",
+  "pytorch": "2.6.0+cu124",
+  "pytorch_environment": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv",
+  "slurm_job_id": null,
+  "slurm_node": null,
+  "source_root": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources",
+  "timestamp": "2026-08-24T18:19:59Z"
+}

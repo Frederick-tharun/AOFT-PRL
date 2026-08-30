@@ -1,0 +1,213 @@
+{
+  "datasets": [
+    {
+      "blocker": null,
+      "category": "natural",
+      "dataset": "cifar",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/cifar",
+      "status": "READY",
+      "validation_evidence": null
+    },
+    {
+      "blocker": null,
+      "category": "natural",
+      "dataset": "caltech101",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/caltech101",
+      "status": "READY",
+      "validation_evidence": null
+    },
+    {
+      "blocker": null,
+      "category": "natural",
+      "dataset": "dtd",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/dtd",
+      "status": "READY",
+      "validation_evidence": null
+    },
+    {
+      "blocker": null,
+      "category": "natural",
+      "dataset": "oxford_flowers102",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/oxford_flowers102",
+      "status": "READY",
+      "validation_evidence": null
+    },
+    {
+      "blocker": null,
+      "category": "natural",
+      "dataset": "oxford_iiit_pet",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/oxford_iiit_pet",
+      "status": "READY",
+      "validation_evidence": null
+    },
+    {
+      "blocker": null,
+      "category": "natural",
+      "dataset": "svhn",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/svhn",
+      "status": "READY",
+      "validation_evidence": null
+    },
+    {
+      "blocker": null,
+      "category": "natural",
+      "dataset": "sun397",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/sun397",
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/sun397.json"
+    },
+    {
+      "blocker": null,
+      "category": "specialized",
+      "dataset": "patch_camelyon",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/patch_camelyon",
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/patch_camelyon.json"
+    },
+    {
+      "blocker": null,
+      "category": "specialized",
+      "dataset": "eurosat",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/eurosat",
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/eurosat.json"
+    },
+    {
+      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "category": "specialized",
+      "dataset": "resisc45",
+      "manual": true,
+      "missing_files": [
+        "train800.txt",
+        "val200.txt",
+        "train800val200.txt",
+        "test.txt",
+        "preparation_manifest.json"
+      ],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/resisc45",
+      "status": "BLOCKED_EXTERNAL_INPUT",
+      "validation_evidence": null
+    },
+    {
+      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "category": "specialized",
+      "dataset": "diabetic_retinopathy",
+      "manual": true,
+      "missing_files": [
+        "train800.txt",
+        "val200.txt",
+        "train800val200.txt",
+        "test.txt",
+        "preparation_manifest.json"
+      ],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/diabetic_retinopathy",
+      "status": "BLOCKED_EXTERNAL_INPUT",
+      "validation_evidence": null
+    },
+    {
+      "blocker": null,
+      "category": "structured",
+      "dataset": "clevr_count",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/clevr_count",
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/clevr_count.json"
+    },
+    {
+      "blocker": null,
+      "category": "structured",
+      "dataset": "clevr_dist",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/clevr_dist",
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/clevr_dist.json"
+    },
+    {
+      "blocker": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
+      "category": "structured",
+      "dataset": "dmlab",
+      "manual": false,
+      "missing_files": [
+        "train800.txt",
+        "val200.txt",
+        "train800val200.txt",
+        "test.txt",
+        "preparation_manifest.json"
+      ],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/dmlab",
+      "status": "BLOCKED_EXTERNAL_INPUT",
+      "validation_evidence": null
+    },
+    {
+      "blocker": null,
+      "category": "structured",
+      "dataset": "kitti",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/kitti",
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/kitti.json"
+    },
+    {
+      "blocker": null,
+      "category": "structured",
+      "dataset": "dsprites_loc",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/dsprites_loc",
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/dsprites_loc.json"
+    },
+    {
+      "blocker": null,
+      "category": "structured",
+      "dataset": "dsprites_ori",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/dsprites_ori",
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/dsprites_ori.json"
+    },
+    {
+      "blocker": null,
+      "category": "structured",
+      "dataset": "smallnorb_azi",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/smallnorb_azi",
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/smallnorb_azi.json"
+    },
+    {
+      "blocker": null,
+      "category": "structured",
+      "dataset": "smallnorb_ele",
+      "manual": false,
+      "missing_files": [],
+      "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/smallnorb_ele",
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/smallnorb_ele.json"
+    }
+  ],
+  "timestamp": "2026-08-28T16:12:47Z"
+}

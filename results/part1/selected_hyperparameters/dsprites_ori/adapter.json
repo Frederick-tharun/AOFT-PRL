@@ -1,0 +1,106 @@
+{
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "configuration_hash": "0ad06884a1d74087394124ae475d779b48697a2caa035b57e6f77e81820749ba",
+      "run_config": {
+        "batch_size": 16,
+        "configuration_hash": "0ad06884a1d74087394124ae475d779b48697a2caa035b57e6f77e81820749ba",
+        "dataset": "dsprites_ori",
+        "drop_path": 0.1,
+        "epochs": 100,
+        "learning_rate": 0.003,
+        "method": "adapter",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dsprites_ori/adapter/candidate-0/job-1792739_116",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 16,
+          "drop_path": 0.1,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.003,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.0005
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0005
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dsprites_ori/adapter/candidate-0/job-1792739_116",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 58.5
+    },
+    {
+      "candidate_index": 1,
+      "configuration_hash": "a52d353ac03e083aa883b9ebe5b7fe72328dface0b95df1a8b668d4c49e13c06",
+      "run_config": {
+        "batch_size": 16,
+        "configuration_hash": "a52d353ac03e083aa883b9ebe5b7fe72328dface0b95df1a8b668d4c49e13c06",
+        "dataset": "dsprites_ori",
+        "drop_path": 0.1,
+        "epochs": 100,
+        "learning_rate": 0.001,
+        "method": "adapter",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dsprites_ori/adapter/candidate-1/job-1792739_117",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 16,
+          "drop_path": 0.1,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.0
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dsprites_ori/adapter/candidate-1/job-1792739_117",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 61.0
+    }
+  ],
+  "dataset": "dsprites_ori",
+  "method": "adapter",
+  "selected_candidate_index": 1,
+  "selected_configuration_hash": "a52d353ac03e083aa883b9ebe5b7fe72328dface0b95df1a8b668d4c49e13c06",
+  "selected_run_config": {
+    "batch_size": 16,
+    "configuration_hash": "a52d353ac03e083aa883b9ebe5b7fe72328dface0b95df1a8b668d4c49e13c06",
+    "dataset": "dsprites_ori",
+    "drop_path": 0.1,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "method": "adapter",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dsprites_ori/adapter/candidate-1/job-1792739_117",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 16,
+      "drop_path": 0.1,
+      "index": 1,
+      "label": "neighboring_historical_grid",
+      "learning_rate": 0.001,
+      "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+      "weight_decay": 0.0
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.0
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dsprites_ori/adapter/candidate-1/job-1792739_117",
+  "selected_validation_accuracy_percent": 61.0,
+  "selection_metric": "best validation accuracy among training-stable candidates",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-27T06:54:01Z",
+  "training_stability_rejections": [],
+  "validation_only_ranking": [
+    1,
+    0
+  ]
+}

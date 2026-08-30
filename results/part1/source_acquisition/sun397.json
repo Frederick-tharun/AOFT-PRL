@@ -1,0 +1,16 @@
+{
+  "archive_mtime_ns": 1787600389123909399,
+  "archive_path": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/SUN397.tar.gz",
+  "dataset": "sun397",
+  "expected_sha256": "f404130965a7ad77bed5ececc71e720ab50f3cc1e1bb257257610d38f3b928ec",
+  "expected_size_bytes": 39077296924,
+  "observed_sha256": "f404130965a7ad77bed5ececc71e720ab50f3cc1e1bb257257610d38f3b928ec",
+  "observed_size_bytes": 39077296924,
+  "original_source_failure": "Official Princeton SUN397.tar.gz and Partitions.zip now redirect to official paths returning HTTP 404.",
+  "reuse_status": "VERIFIED_REUSED",
+  "source_classification": "CHECKSUM_VERIFIED_IMMUTABLE_MIRROR",
+  "source_url": "https://huggingface.co/datasets/Veiiaj3dad/CLIP-Prompt-learning-sun397/resolve/d459eb43d8525c240a1142d83938eee51a86e215/SUN397.tar.gz?download=true",
+  "status": "VERIFIED",
+  "timestamp": "2026-08-24T20:22:01Z",
+  "verified_at": "2026-08-24T19:41:38Z"
+}

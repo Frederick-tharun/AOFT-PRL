@@ -1,0 +1,101 @@
+{
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "configuration_hash": "08a404013ad631bbc41a65f0cea583b8ebe29268fe66c0b5f5742f72b5566269",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "08a404013ad631bbc41a65f0cea583b8ebe29268fe66c0b5f5742f72b5566269",
+        "dataset": "oxford_flowers102",
+        "drop_path": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.005,
+        "method": "adapter_aoft_star",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_flowers102/adapter_aoft_star/candidate-0/job-1792440_30",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.3,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.005,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.05
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.05
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_flowers102/adapter_aoft_star/candidate-0/job-1792440_30",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 100.0
+    },
+    {
+      "candidate_index": 1,
+      "configuration_hash": "c52f3434798679a421e0e35d470e0ec94b1c869dcee33798526807c842ae16da",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "c52f3434798679a421e0e35d470e0ec94b1c869dcee33798526807c842ae16da",
+        "dataset": "oxford_flowers102",
+        "drop_path": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.001,
+        "method": "adapter_aoft_star",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_flowers102/adapter_aoft_star/candidate-1/job-1792440_31",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.3,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.01
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.01
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_flowers102/adapter_aoft_star/candidate-1/job-1792440_31",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 99.5
+    }
+  ],
+  "dataset": "oxford_flowers102",
+  "method": "adapter_aoft_star",
+  "selected_candidate_index": 0,
+  "selected_configuration_hash": "08a404013ad631bbc41a65f0cea583b8ebe29268fe66c0b5f5742f72b5566269",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "08a404013ad631bbc41a65f0cea583b8ebe29268fe66c0b5f5742f72b5566269",
+    "dataset": "oxford_flowers102",
+    "drop_path": 0.3,
+    "epochs": 100,
+    "learning_rate": 0.005,
+    "method": "adapter_aoft_star",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_flowers102/adapter_aoft_star/candidate-0/job-1792440_30",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.3,
+      "index": 0,
+      "label": "author_start",
+      "learning_rate": 0.005,
+      "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+      "weight_decay": 0.05
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.05
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_flowers102/adapter_aoft_star/candidate-0/job-1792440_30",
+  "selected_validation_accuracy_percent": 100.0,
+  "selection_metric": "best validation accuracy on val200.txt",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-24T22:42:39Z"
+}

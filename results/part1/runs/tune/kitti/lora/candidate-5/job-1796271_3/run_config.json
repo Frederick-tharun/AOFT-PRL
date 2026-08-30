@@ -1,0 +1,15 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "f0e695d8b7089a028c6cb35947430f81c314342fe84091b6134a43f9f2df3978",
+  "dataset": "kitti",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora/candidate-5/job-1796271_3",
+  "seed": 42,
+  "stage": "tune",
+  "warmup_epochs": 10,
+  "weight_decay": 0.005
+}

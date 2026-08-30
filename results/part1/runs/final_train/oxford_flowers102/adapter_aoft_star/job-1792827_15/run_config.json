@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 100.0,
+  "configuration_hash": "08a404013ad631bbc41a65f0cea583b8ebe29268fe66c0b5f5742f72b5566269",
+  "dataset": "oxford_flowers102",
+  "drop_path": 0.3,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/adapter_aoft_star/job-1792827_15",
+  "seed": 42,
+  "selected_candidate_index": 0,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/oxford_flowers102/adapter_aoft_star.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.05
+}

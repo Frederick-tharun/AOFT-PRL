@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "f75239285899da2968141ba5632df34e420c821aa4cd0bb20b647b522e910336",
+  "dataset": "eurosat",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.0003,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter_aoft_star/candidate-0/job-1792440_70",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.1,
+    "index": 0,
+    "label": "author_start",
+    "learning_rate": 0.0003,
+    "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+    "weight_decay": 0.005
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 0.005
+}

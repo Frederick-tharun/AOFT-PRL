@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "c52f3434798679a421e0e35d470e0ec94b1c869dcee33798526807c842ae16da",
+  "dataset": "oxford_flowers102",
+  "drop_path": 0.3,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_flowers102/adapter_aoft_star/candidate-1/job-1792440_31",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.3,
+    "index": 1,
+    "label": "neighboring_historical_grid",
+    "learning_rate": 0.001,
+    "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+    "weight_decay": 0.01
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 0.01
+}

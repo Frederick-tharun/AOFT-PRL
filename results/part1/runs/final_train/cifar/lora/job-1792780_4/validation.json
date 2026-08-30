@@ -1,0 +1,28 @@
+{
+  "best_validation_accuracy": null,
+  "checkpoint_sha256": "d83e5f8ed3640726cb6df49a63bb8303a653597ba061c27a3348a7259d6f04fb",
+  "configuration_hash": "d4cca43f210ccb2484c5ae4db2269aeb67fe8b1b94a822592e694d17c89a0a8a",
+  "dataset": "cifar",
+  "epochs": 100,
+  "method": "lora",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3628652544,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/cifar/lora/job-1792780_4",
+  "runtime_seconds": 874.6752516967244,
+  "stage": "final_train",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-27T06:54:45Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 100.0,
+    "final_train_loss": 0.02832054138183594,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.027538381576538085,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}

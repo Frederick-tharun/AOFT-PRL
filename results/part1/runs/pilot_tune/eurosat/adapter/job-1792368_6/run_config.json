@@ -1,0 +1,15 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "d749d14387208e2c215731cd25042c089b5e73293d2c7bd055a8d928138f009e",
+  "dataset": "eurosat",
+  "drop_path": 0.1,
+  "epochs": 2,
+  "learning_rate": 0.0003,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/eurosat/adapter/job-1792368_6",
+  "seed": 42,
+  "stage": "pilot_tune",
+  "warmup_epochs": 1,
+  "weight_decay": 0.005
+}

@@ -1,0 +1,106 @@
+{
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "configuration_hash": "f75239285899da2968141ba5632df34e420c821aa4cd0bb20b647b522e910336",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "f75239285899da2968141ba5632df34e420c821aa4cd0bb20b647b522e910336",
+        "dataset": "eurosat",
+        "drop_path": 0.1,
+        "epochs": 100,
+        "learning_rate": 0.0003,
+        "method": "adapter_aoft_star",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter_aoft_star/candidate-0/job-1792440_70",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.1,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.0003,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.005
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.005
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter_aoft_star/candidate-0/job-1792440_70",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 96.5
+    },
+    {
+      "candidate_index": 1,
+      "configuration_hash": "d87c9bae0d8131edfa254d9f19455ee321502cd5240e534244e600bbccf04786",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "d87c9bae0d8131edfa254d9f19455ee321502cd5240e534244e600bbccf04786",
+        "dataset": "eurosat",
+        "drop_path": 0.1,
+        "epochs": 100,
+        "learning_rate": 0.0001,
+        "method": "adapter_aoft_star",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter_aoft_star/candidate-1/job-1792440_71",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.1,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.0001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.001
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.001
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter_aoft_star/candidate-1/job-1792440_71",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 93.0
+    }
+  ],
+  "dataset": "eurosat",
+  "method": "adapter_aoft_star",
+  "selected_candidate_index": 0,
+  "selected_configuration_hash": "f75239285899da2968141ba5632df34e420c821aa4cd0bb20b647b522e910336",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "f75239285899da2968141ba5632df34e420c821aa4cd0bb20b647b522e910336",
+    "dataset": "eurosat",
+    "drop_path": 0.1,
+    "epochs": 100,
+    "learning_rate": 0.0003,
+    "method": "adapter_aoft_star",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter_aoft_star/candidate-0/job-1792440_70",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.1,
+      "index": 0,
+      "label": "author_start",
+      "learning_rate": 0.0003,
+      "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+      "weight_decay": 0.005
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.005
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/adapter_aoft_star/candidate-0/job-1792440_70",
+  "selected_validation_accuracy_percent": 96.5,
+  "selection_metric": "best validation accuracy among training-stable candidates",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-27T06:53:59Z",
+  "training_stability_rejections": [],
+  "validation_only_ranking": [
+    0,
+    1
+  ]
+}

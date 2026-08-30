@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "1139894d9d317cbba82e26fac5144821a0cee0fc8e076efd8e5a1899e01f5712",
+  "dataset": "kitti",
+  "drop_path": 0.2,
+  "epochs": 100,
+  "learning_rate": 0.01,
+  "method": "lora_aoft",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora_aoft/candidate-0/job-1792739_98",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.2,
+    "index": 0,
+    "label": "author_start",
+    "learning_rate": 0.01,
+    "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+    "weight_decay": 0.0005
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 0.0005
+}

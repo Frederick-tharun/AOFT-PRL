@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "3546adcd525976f17db75408955629b57640ec2532d6515f48408e7b27ace9bd",
+  "dataset": "caltech101",
+  "drop_path": 0.3,
+  "epochs": 100,
+  "learning_rate": 0.003,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/caltech101/adapter_aoft_star/candidate-0/job-1792440_6",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.3,
+    "index": 0,
+    "label": "author_start",
+    "learning_rate": 0.003,
+    "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+    "weight_decay": 5e-05
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 5e-05
+}

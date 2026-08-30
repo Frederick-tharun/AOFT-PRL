@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 100.0,
+  "configuration_hash": "8e8790ccf0474eef400500065200a501c350938d8c2eda2d68d0ec059552d751",
+  "dataset": "oxford_flowers102",
+  "drop_path": 0.3,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_flowers102/lora/job-1792827_12",
+  "seed": 42,
+  "selected_candidate_index": 0,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/oxford_flowers102/lora.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.05
+}

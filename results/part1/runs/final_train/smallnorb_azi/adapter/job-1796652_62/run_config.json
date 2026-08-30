@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 21.0,
+  "configuration_hash": "e6386d2bf425bf9115187efc6d570be02e14275c5de2365c70b99fb31eb5920e",
+  "dataset": "smallnorb_azi",
+  "drop_path": 0.0,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/adapter/job-1796652_62",
+  "seed": 42,
+  "selected_candidate_index": 3,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/smallnorb_azi/adapter.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0
+}

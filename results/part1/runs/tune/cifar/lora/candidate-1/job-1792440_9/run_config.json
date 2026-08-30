@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "055629e5eb5307778f6fae238834081967003e0a36c52ccdbe558ac9c863356c",
+  "dataset": "cifar",
+  "drop_path": 0.5,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/cifar/lora/candidate-1/job-1792440_9",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.5,
+    "index": 1,
+    "label": "neighboring_historical_grid",
+    "learning_rate": 0.005,
+    "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+    "weight_decay": 0.05
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 0.05
+}

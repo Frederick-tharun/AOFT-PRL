@@ -1,0 +1,2715 @@
+{
+  "records": [
+    {
+      "job": {
+        "job_id": "1792330",
+        "purpose": "vtab-batch2-prepare-validate",
+        "script": "scripts/run_part1_data.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T18:43:03Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-data-1792330.err",
+          "size_bytes": 7793
+        },
+        {
+          "path": "logs/part1/aoft-p1-data-1792330.out",
+          "size_bytes": 3673
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792331",
+        "purpose": "vtab-batch3-prepare-validate",
+        "script": "scripts/run_part1_data.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T18:43:10Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-data-1792331.err",
+          "size_bytes": 12696592
+        },
+        {
+          "path": "logs/part1/aoft-p1-data-1792331.out",
+          "size_bytes": 40459
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792332",
+        "purpose": "vtab-batch4-prepare-validate",
+        "script": "scripts/run_part1_data.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T18:43:17Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-data-1792332.err",
+          "size_bytes": 7945
+        },
+        {
+          "path": "logs/part1/aoft-p1-data-1792332.out",
+          "size_bytes": 3671
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792356",
+        "purpose": "Part 1 automatic data Batch 2 retry 1: checksum-verified EuroSAT source plus patch_camelyon/dmlab",
+        "script": "scripts/run_part1_data.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T19:10:48Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-data-1792356.err",
+          "size_bytes": 6226
+        },
+        {
+          "path": "logs/part1/aoft-p1-data-1792356.out",
+          "size_bytes": 4131
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792357",
+        "purpose": "Part 1 automatic data Batch 4 retry 1: checksum-verified SUN397 source",
+        "script": "scripts/run_part1_data.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T19:10:48Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-data-1792357.err",
+          "size_bytes": 7708
+        },
+        {
+          "path": "logs/part1/aoft-p1-data-1792357.out",
+          "size_bytes": 4158
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792361",
+        "purpose": "Part 1 automatic data Batch 2 retry 2: legacy TFDS local extraction correction",
+        "script": "scripts/run_part1_data.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T19:15:54Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-data-1792361.err",
+          "size_bytes": 3394320
+        },
+        {
+          "path": "logs/part1/aoft-p1-data-1792361.out",
+          "size_bytes": 15153
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792364",
+        "purpose": "Part 1 DTD pilot tune array tasks 0-3, four primary methods, two epochs, concurrency one",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T19:18:23Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792364_0.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792364_0.out",
+          "size_bytes": 5184
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792364_1.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792364_1.out",
+          "size_bytes": 5218
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792364_2.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792364_2.out",
+          "size_bytes": 5206
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792364_3.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792364_3.out",
+          "size_bytes": 5274
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792368",
+        "purpose": "Part 1 EuroSAT pilot tune array tasks 4-7, four primary methods, two epochs, concurrency two",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T19:22:36Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792368_4.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792368_4.out",
+          "size_bytes": 5900
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792368_5.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792368_5.out",
+          "size_bytes": 5860
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792368_6.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792368_6.out",
+          "size_bytes": 5842
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792368_7.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792368_7.out",
+          "size_bytes": 5930
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792393",
+        "purpose": "sun397_cv2_dependency_and_legacy_preflight",
+        "script": "sbatch_wrap",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T19:45:30Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-cv2-1792393.err",
+          "size_bytes": 82
+        },
+        {
+          "path": "logs/part1/aoft-p1-cv2-1792393.out",
+          "size_bytes": 2954
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792395",
+        "purpose": "sun397_cv2_dependency_and_legacy_preflight_retry1",
+        "script": "scripts/run_part1_legacy_preflight.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T19:48:22Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-cv2-1792395.err",
+          "size_bytes": 941
+        },
+        {
+          "path": "logs/part1/aoft-p1-cv2-1792395.out",
+          "size_bytes": 9721
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792398",
+        "purpose": "Part 1 CLEVR-count pilot tune array tasks 8-11, four primary methods, two epochs, concurrency two",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T19:50:18Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792398_10.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792398_10.out",
+          "size_bytes": 5894
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792398_11.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792398_11.out",
+          "size_bytes": 5978
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792398_8.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792398_8.out",
+          "size_bytes": 5862
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792398_9.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792398_9.out",
+          "size_bytes": 5905
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792432",
+        "purpose": "Part 1 automatic data Batch 4 retry 2: SUN397 after cv2 dependency validation",
+        "script": "scripts/run_part1_data.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T19:50:52Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-data-1792432.err",
+          "size_bytes": 818495
+        },
+        {
+          "path": "logs/part1/aoft-p1-data-1792432.out",
+          "size_bytes": 3778
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792440",
+        "purpose": "Part 1 validation-only reduced tuning for 10 strictly ready datasets: task ranges 0-47,56-87, concurrency four",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T19:55:09Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_0.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_0.out",
+          "size_bytes": 6114
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_1.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_1.out",
+          "size_bytes": 6182
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_10.err",
+          "size_bytes": 826
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_10.out",
+          "size_bytes": 4084
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_11.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_11.out",
+          "size_bytes": 6175
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_12.err",
+          "size_bytes": 826
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_12.out",
+          "size_bytes": 4078
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_13.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_13.out",
+          "size_bytes": 6161
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_14.err",
+          "size_bytes": 854
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_14.out",
+          "size_bytes": 4106
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_15.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_15.out",
+          "size_bytes": 6249
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_16.err",
+          "size_bytes": 1186
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_16.out",
+          "size_bytes": 4055
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_17.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_17.out",
+          "size_bytes": 6124
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_18.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_18.out",
+          "size_bytes": 6096
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_19.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_19.out",
+          "size_bytes": 6168
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_2.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_2.out",
+          "size_bytes": 6160
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_20.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_20.out",
+          "size_bytes": 6081
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_21.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_21.out",
+          "size_bytes": 6152
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_22.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_22.out",
+          "size_bytes": 6169
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_23.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_23.out",
+          "size_bytes": 6242
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_24.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_24.out",
+          "size_bytes": 6177
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_25.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_25.out",
+          "size_bytes": 6252
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_26.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_26.out",
+          "size_bytes": 6222
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_27.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_27.out",
+          "size_bytes": 6293
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_28.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_28.out",
+          "size_bytes": 6199
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_29.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_29.out",
+          "size_bytes": 6279
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_3.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_3.out",
+          "size_bytes": 6223
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_30.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_30.out",
+          "size_bytes": 6290
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_31.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_31.out",
+          "size_bytes": 6365
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_32.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_32.out",
+          "size_bytes": 6159
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_33.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_33.out",
+          "size_bytes": 6232
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_34.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_34.out",
+          "size_bytes": 6200
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_35.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_35.out",
+          "size_bytes": 6277
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_36.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_36.out",
+          "size_bytes": 6184
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_37.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_37.out",
+          "size_bytes": 6261
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_38.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_38.out",
+          "size_bytes": 6272
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_39.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_39.out",
+          "size_bytes": 6349
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_4.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_4.out",
+          "size_bytes": 6136
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_40.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_40.out",
+          "size_bytes": 6047
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_41.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_41.out",
+          "size_bytes": 6130
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_42.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_42.out",
+          "size_bytes": 6098
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_43.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_43.out",
+          "size_bytes": 6173
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_44.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_44.out",
+          "size_bytes": 6084
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_45.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_45.out",
+          "size_bytes": 6157
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_46.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_46.out",
+          "size_bytes": 6172
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_47.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_47.out",
+          "size_bytes": 6245
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_5.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_5.out",
+          "size_bytes": 6209
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_56.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_56.out",
+          "size_bytes": 6151
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_57.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_57.out",
+          "size_bytes": 6220
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_58.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_58.out",
+          "size_bytes": 6194
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_59.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_59.out",
+          "size_bytes": 6263
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_6.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_6.out",
+          "size_bytes": 6223
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_60.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_60.out",
+          "size_bytes": 6178
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_61.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_61.out",
+          "size_bytes": 6746
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_62.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_62.out",
+          "size_bytes": 6758
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_63.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_63.out",
+          "size_bytes": 6834
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_64.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_64.out",
+          "size_bytes": 6582
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_65.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_65.out",
+          "size_bytes": 6661
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_66.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_66.out",
+          "size_bytes": 6625
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_67.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_67.out",
+          "size_bytes": 6703
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_68.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_68.out",
+          "size_bytes": 6617
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_69.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_69.out",
+          "size_bytes": 6689
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_7.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_7.out",
+          "size_bytes": 6302
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_70.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_70.out",
+          "size_bytes": 6696
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_71.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_71.out",
+          "size_bytes": 6784
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_72.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_72.out",
+          "size_bytes": 6616
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_73.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_73.out",
+          "size_bytes": 6716
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_74.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_74.out",
+          "size_bytes": 6659
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_75.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_75.out",
+          "size_bytes": 6751
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_76.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_76.out",
+          "size_bytes": 6648
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_77.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_77.out",
+          "size_bytes": 6744
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_78.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_78.out",
+          "size_bytes": 6733
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_79.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_79.out",
+          "size_bytes": 6825
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_8.err",
+          "size_bytes": 826
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_8.out",
+          "size_bytes": 4063
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_80.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_80.out",
+          "size_bytes": 6611
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_81.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_81.out",
+          "size_bytes": 6691
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_82.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_82.out",
+          "size_bytes": 6654
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_83.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_83.out",
+          "size_bytes": 6732
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_84.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_84.out",
+          "size_bytes": 6634
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_85.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_85.out",
+          "size_bytes": 6717
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_86.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_86.out",
+          "size_bytes": 6723
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_87.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_87.out",
+          "size_bytes": 6812
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_9.err",
+          "size_bytes": 826
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792440_9.out",
+          "size_bytes": 4144
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792672",
+        "purpose": "Part 1 automatic data Batch 4 retry 3: exact corrupt SUN member filtered before historical decoder",
+        "script": "scripts/run_part1_data.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T20:17:19Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-data-1792672.err",
+          "size_bytes": 3145
+        },
+        {
+          "path": "logs/part1/aoft-p1-data-1792672.out",
+          "size_bytes": 3920
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792680",
+        "purpose": "Part 1 automatic data Batch 4 retry 4: authoritative builder-train exact exclusion with historical cardinality",
+        "script": "scripts/run_part1_data.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T20:21:18Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-data-1792680.err",
+          "size_bytes": 2218619
+        },
+        {
+          "path": "logs/part1/aoft-p1-data-1792680.out",
+          "size_bytes": 9900
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792716",
+        "purpose": "Retry CIFAR tuning indices 8-10,12 after correcting late finite zero-gradient diagnostic; validation-only, no test access",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T20:36:07Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792716_10.err",
+          "size_bytes": 954
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792716_10.out",
+          "size_bytes": 4073
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792716_8.err",
+          "size_bytes": 954
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792716_8.out",
+          "size_bytes": 4063
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792716_9.err",
+          "size_bytes": 954
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792716_9.out",
+          "size_bytes": 4144
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792726",
+        "purpose": "Caltech101 final training for four primary methods; selected hyperparameters frozen from val200; one-time guarded test evaluation",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T20:38:47Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792726_0.err",
+          "size_bytes": 683
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792726_0.out",
+          "size_bytes": 6956
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792726_1.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792726_1.out",
+          "size_bytes": 8243
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792726_2.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792726_2.out",
+          "size_bytes": 8225
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792726_3.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792726_3.out",
+          "size_bytes": 8372
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792734",
+        "purpose": "CIFAR tuning indices 8-10,12,14 under tested standard GradScaler overflow recovery; validation-only and serial",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T20:43:20Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792734_10.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792734_10.out",
+          "size_bytes": 6106
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792734_12.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792734_12.out",
+          "size_bytes": 6087
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792734_14.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792734_14.out",
+          "size_bytes": 6178
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792734_8.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792734_8.out",
+          "size_bytes": 6059
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792734_9.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792734_9.out",
+          "size_bytes": 6139
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792736",
+        "purpose": "Held retry of DTD tuning task 16 under tested GradScaler recovery; release after CIFAR retry lane",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T20:44:13Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792736_16.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792736_16.out",
+          "size_bytes": 6054
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792739",
+        "purpose": "Held supplemental tuning for ready KITTI, dSprites and SmallNORB tasks 96-135; release under global training cap",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T20:46:30Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_100.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_100.out",
+          "size_bytes": 6097
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_101.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_101.out",
+          "size_bytes": 6169
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_102.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_102.out",
+          "size_bytes": 6184
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_103.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_103.out",
+          "size_bytes": 6259
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_104.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_104.out",
+          "size_bytes": 6127
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_105.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_105.out",
+          "size_bytes": 6708
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_106.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_106.out",
+          "size_bytes": 6678
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_107.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_107.out",
+          "size_bytes": 6748
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_108.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_108.out",
+          "size_bytes": 6665
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_109.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_109.out",
+          "size_bytes": 6733
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_110.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_110.out",
+          "size_bytes": 6749
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_111.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_111.out",
+          "size_bytes": 6822
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_112.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_112.out",
+          "size_bytes": 6643
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_113.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_113.out",
+          "size_bytes": 6714
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_114.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_114.out",
+          "size_bytes": 6685
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_115.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_115.out",
+          "size_bytes": 6754
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_116.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_116.out",
+          "size_bytes": 6671
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_117.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_117.out",
+          "size_bytes": 6738
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_118.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_118.out",
+          "size_bytes": 6753
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_119.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_119.out",
+          "size_bytes": 6836
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_120.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_120.out",
+          "size_bytes": 6656
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_121.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_121.out",
+          "size_bytes": 6724
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_122.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_122.out",
+          "size_bytes": 6701
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_123.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_123.out",
+          "size_bytes": 6780
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_124.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_124.out",
+          "size_bytes": 6685
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_125.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_125.out",
+          "size_bytes": 6758
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_126.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_126.out",
+          "size_bytes": 6772
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_127.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_127.out",
+          "size_bytes": 6852
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_128.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_128.out",
+          "size_bytes": 6653
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_129.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_129.out",
+          "size_bytes": 6723
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_130.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_130.out",
+          "size_bytes": 6696
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_131.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_131.out",
+          "size_bytes": 6757
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_132.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_132.out",
+          "size_bytes": 6678
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_133.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_133.out",
+          "size_bytes": 6747
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_134.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_134.out",
+          "size_bytes": 6767
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_135.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_135.out",
+          "size_bytes": 6852
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_96.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_96.out",
+          "size_bytes": 6065
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_97.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_97.out",
+          "size_bytes": 6139
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_98.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_98.out",
+          "size_bytes": 6109
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_99.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792739_99.out",
+          "size_bytes": 6182
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792780",
+        "purpose": "CIFAR final training for four primary methods; all val200 selections frozen; one-time guarded test evaluation",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T21:55:35Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792780_4.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792780_4.out",
+          "size_bytes": 8077
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792780_5.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792780_5.out",
+          "size_bytes": 8154
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792780_6.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792780_6.out",
+          "size_bytes": 8115
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792780_7.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792780_7.out",
+          "size_bytes": 8271
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792790",
+        "purpose": "DTD final training for four primary methods; all val200 selections frozen; one-time guarded test evaluation",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T22:05:24Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792790_10.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792790_10.out",
+          "size_bytes": 8128
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792790_11.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792790_11.out",
+          "size_bytes": 8277
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792790_8.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792790_8.out",
+          "size_bytes": 8078
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792790_9.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792790_9.out",
+          "size_bytes": 8147
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792803",
+        "purpose": "SUN397 validation-only tuning tasks 48-55; submitted held pending training capacity",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T22:21:36Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_48.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_48.out",
+          "size_bytes": 6077
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_49.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_49.out",
+          "size_bytes": 6152
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_50.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_50.out",
+          "size_bytes": 6121
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_51.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_51.out",
+          "size_bytes": 6196
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_52.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_52.out",
+          "size_bytes": 6106
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_53.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_53.out",
+          "size_bytes": 6179
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_54.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_54.out",
+          "size_bytes": 6191
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_55.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792803_55.out",
+          "size_bytes": 6268
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792827",
+        "purpose": "Oxford Flowers 102 final training/evaluation tasks 12-15; held pending training capacity",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T22:43:02Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792827_12.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792827_12.out",
+          "size_bytes": 8292
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792827_13.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792827_13.out",
+          "size_bytes": 8365
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792827_14.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792827_14.out",
+          "size_bytes": 8339
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792827_15.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792827_15.out",
+          "size_bytes": 8482
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792947",
+        "purpose": "Oxford-IIIT Pet final training/evaluation tasks 16-19; held pending task 40 completion",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T23:33:29Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792947_16.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792947_16.out",
+          "size_bytes": 8267
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792947_17.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792947_17.out",
+          "size_bytes": 8334
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792947_18.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792947_18.out",
+          "size_bytes": 8300
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792947_19.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792947_19.out",
+          "size_bytes": 8453
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792956",
+        "purpose": "SUN397 final training/evaluation tasks 24-27; held before capacity release",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-24T23:36:35Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792956_24.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792956_24.out",
+          "size_bytes": 8130
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792956_25.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792956_25.out",
+          "size_bytes": 8203
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792956_26.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792956_26.out",
+          "size_bytes": 8180
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792956_27.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792956_27.out",
+          "size_bytes": 8322
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792992",
+        "purpose": "SVHN final training/evaluation tasks 20-23; validation selections frozen",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-25T00:21:10Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792992_20.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792992_20.out",
+          "size_bytes": 8097
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792992_21.err",
+          "size_bytes": 120
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792992_21.out",
+          "size_bytes": 4023
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1792997",
+        "purpose": "Kitti final training/evaluation tasks 48-51; held pending training capacity",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-25T00:23:28Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1792997_48.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792997_48.out",
+          "size_bytes": 9140
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792997_49.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792997_49.out",
+          "size_bytes": 9230
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792997_50.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792997_50.out",
+          "size_bytes": 9170
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792997_51.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1792997_51.out",
+          "size_bytes": 9344
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1793022",
+        "purpose": "SVHN final retry array tasks 20-23: LoRA candidate 1 after explicit train-only collapse rejection; all methods guarded by pre-test stability gate; concurrency one",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-25T00:50:21Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1793022_20.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793022_20.out",
+          "size_bytes": 9116
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793022_21.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793022_21.out",
+          "size_bytes": 9194
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793022_22.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793022_22.out",
+          "size_bytes": 9163
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793022_23.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793022_23.out",
+          "size_bytes": 9309
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1793025",
+        "purpose": "Patch Camelyon final tasks 28-31; four val200-frozen methods; serial after SVHN final lane; pre-test training-stability gate active",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-25T00:51:03Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1793025_28.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793025_28.out",
+          "size_bytes": 9294
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793025_29.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793025_29.out",
+          "size_bytes": 9366
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793025_30.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793025_30.out",
+          "size_bytes": 9310
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793025_31.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1793025_31.out",
+          "size_bytes": 9449
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1793029",
+        "purpose": "Complete CPU-only unit suite, Python allowlist, and git diff check on compute node after tinyx process termination",
+        "script": "sbatch_wrap",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-25T00:57:07Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/cpu-tests-1793029.err",
+          "size_bytes": 6467
+        },
+        {
+          "path": "logs/part1/cpu-tests-1793029.out",
+          "size_bytes": 3039
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1795264",
+        "purpose": "28 remaining final_train tasks: array indices 32-43,52-67 with concurrency 4",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-27T07:02:35Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_32.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_32.out",
+          "size_bytes": 9178
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_33.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_33.out",
+          "size_bytes": 9314
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_34.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_34.out",
+          "size_bytes": 9212
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_35.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_35.out",
+          "size_bytes": 9464
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_36.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_36.out",
+          "size_bytes": 9198
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_37.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_37.out",
+          "size_bytes": 9260
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_38.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_38.out",
+          "size_bytes": 9310
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_39.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_39.out",
+          "size_bytes": 9379
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_40.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_40.out",
+          "size_bytes": 9213
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_41.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_41.out",
+          "size_bytes": 9298
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_42.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_42.out",
+          "size_bytes": 9272
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_43.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_43.out",
+          "size_bytes": 9424
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_52.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_52.out",
+          "size_bytes": 9254
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_53.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_53.out",
+          "size_bytes": 9353
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_54.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_54.out",
+          "size_bytes": 9322
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_55.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_55.out",
+          "size_bytes": 9425
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_56.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_56.out",
+          "size_bytes": 9262
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_57.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_57.out",
+          "size_bytes": 9343
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_58.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_58.out",
+          "size_bytes": 9317
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_59.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_59.out",
+          "size_bytes": 9477
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_60.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_60.out",
+          "size_bytes": 9305
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_61.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_61.out",
+          "size_bytes": 9371
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_62.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_62.out",
+          "size_bytes": 9351
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_63.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_63.out",
+          "size_bytes": 9445
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_64.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_64.out",
+          "size_bytes": 9294
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_65.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_65.out",
+          "size_bytes": 9350
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_66.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_66.out",
+          "size_bytes": 9335
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_67.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1795264_67.out",
+          "size_bytes": 9471
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1796271",
+        "purpose": "scientific_validation_only_tuning_44_candidates",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-28T07:52:07Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_0.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_0.out",
+          "size_bytes": 6417
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_1.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_1.out",
+          "size_bytes": 6416
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_10.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_10.out",
+          "size_bytes": 6522
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_11.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_11.out",
+          "size_bytes": 6533
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_12.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_12.out",
+          "size_bytes": 6510
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_13.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_13.out",
+          "size_bytes": 6501
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_14.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_14.out",
+          "size_bytes": 6509
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_15.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_15.out",
+          "size_bytes": 6518
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_16.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_16.out",
+          "size_bytes": 6594
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_17.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_17.out",
+          "size_bytes": 6593
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_18.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_18.out",
+          "size_bytes": 6590
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_19.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_19.out",
+          "size_bytes": 6607
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_2.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_2.out",
+          "size_bytes": 6420
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_20.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_20.out",
+          "size_bytes": 6471
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_21.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_21.out",
+          "size_bytes": 6470
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_22.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_22.out",
+          "size_bytes": 6463
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_23.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_23.out",
+          "size_bytes": 6481
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_24.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_24.out",
+          "size_bytes": 6500
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_25.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_25.out",
+          "size_bytes": 6498
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_26.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_26.out",
+          "size_bytes": 6505
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_27.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_27.out",
+          "size_bytes": 6508
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_28.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_28.out",
+          "size_bytes": 6585
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_29.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_29.out",
+          "size_bytes": 6583
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_3.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_3.out",
+          "size_bytes": 6413
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_30.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_30.out",
+          "size_bytes": 6587
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_31.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_31.out",
+          "size_bytes": 6593
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_32.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_32.out",
+          "size_bytes": 6496
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_33.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_33.out",
+          "size_bytes": 6494
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_34.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_34.out",
+          "size_bytes": 6501
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_35.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_35.out",
+          "size_bytes": 6500
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_36.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_36.out",
+          "size_bytes": 6522
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_37.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_37.out",
+          "size_bytes": 6522
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_38.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_38.out",
+          "size_bytes": 6533
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_39.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_39.out",
+          "size_bytes": 6527
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_4.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_4.out",
+          "size_bytes": 6474
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_40.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_40.out",
+          "size_bytes": 6612
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_41.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_41.out",
+          "size_bytes": 6614
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_42.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_42.out",
+          "size_bytes": 6619
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_43.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_43.out",
+          "size_bytes": 6612
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_5.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_5.out",
+          "size_bytes": 6472
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_6.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_6.out",
+          "size_bytes": 6474
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_7.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_7.out",
+          "size_bytes": 6469
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_8.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_8.out",
+          "size_bytes": 6508
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_9.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796271_9.out",
+          "size_bytes": 6518
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1796652",
+        "purpose": "scientific-correction-final-reruns-21",
+        "script": "scripts/run_part1_training.sbatch",
+        "status": "SUBMITTED",
+        "timestamp": "2026-08-28T15:20:38Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_12.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_12.out",
+          "size_bytes": 9456
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_16.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_16.out",
+          "size_bytes": 9442
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_19.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_19.out",
+          "size_bytes": 9669
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_25.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_25.out",
+          "size_bytes": 9360
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_33.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_33.out",
+          "size_bytes": 9404
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_36.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_36.out",
+          "size_bytes": 9369
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_37.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_37.out",
+          "size_bytes": 9467
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_38.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_38.out",
+          "size_bytes": 9437
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_39.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_39.out",
+          "size_bytes": 9584
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_40.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_40.out",
+          "size_bytes": 9357
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_42.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_42.out",
+          "size_bytes": 9421
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_43.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_43.out",
+          "size_bytes": 9575
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_48.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_48.out",
+          "size_bytes": 9271
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_5.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_5.out",
+          "size_bytes": 9310
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_54.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_54.out",
+          "size_bytes": 9425
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_55.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_55.out",
+          "size_bytes": 9564
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_59.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_59.out",
+          "size_bytes": 9597
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_60.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_60.out",
+          "size_bytes": 9404
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_62.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_62.out",
+          "size_bytes": 9486
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_63.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_63.out",
+          "size_bytes": 9593
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_66.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1796652_66.out",
+          "size_bytes": 9475
+        }
+      ]
+    }
+  ],
+  "timestamp": "2026-08-28T16:12:48Z"
+}

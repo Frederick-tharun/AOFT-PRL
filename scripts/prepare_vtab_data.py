@@ -4,16 +4,19 @@
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import json
 import os
+import types
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, Optional
 
 import numpy as np
 from PIL import Image
 
 try:
+    from .part1_config import VERIFIED_SOURCE_FALLBACKS
     from .validate_vtab_data import validate_dataset
     from .vtab_tasks import (
         TASKS,
@@ -28,6 +31,7 @@ try:
         split_expressions,
     )
 except ImportError:  # Direct script execution.
+    from part1_config import VERIFIED_SOURCE_FALLBACKS
     from validate_vtab_data import validate_dataset
     from vtab_tasks import (
         TASKS,
@@ -74,6 +78,160 @@ def _label(example: dict[str, Any], kind: str) -> int:
     if kind == "smallnorb_elevation":
         return int(example["label_elevation"])
     raise ValueError(f"unsupported label transform: {kind}")
+
+
+def _historical_vpt_label(example: dict[str, Any], kind: str) -> int:
+    """Independently evaluate the pinned VPT target transformation."""
+    if kind == "clevr_count":
+        return int(np.size(np.asarray(example["objects"]["size"])) - 3)
+    if kind == "clevr_dist":
+        distance = float(np.min(np.asarray(example["objects"]["pixel_coords"])[:, 2]))
+        thresholds = np.asarray([0.0, 8.0, 8.5, 9.0, 9.5, 10.0, 100.0])
+        return int(np.max(np.where((thresholds - distance) < 0)[0]))
+    if kind == "dsprites_location":
+        return int(np.floor(float(example["label_x_position"]) / (32.0 / 16.0)))
+    if kind == "dsprites_orientation":
+        return int(np.floor(float(example["label_orientation"]) / (40.0 / 16.0)))
+    if kind == "smallnorb_elevation":
+        return int(example["label_elevation"])
+    raise ValueError(f"unsupported structured VPT audit target: {kind}")
+
+
+def _raw_target(example: dict[str, Any], kind: str) -> dict[str, Any]:
+    """Return the source fields from which the VPT class is derived."""
+    if kind == "clevr_count":
+        return {"object_count": int(np.size(np.asarray(example["objects"]["size"])))}
+    if kind == "clevr_dist":
+        coordinates = np.asarray(example["objects"]["pixel_coords"])
+        return {"minimum_pixel_coord_z": float(np.min(coordinates[:, 2]))}
+    if kind == "dsprites_location":
+        return {"label_x_position": int(example["label_x_position"]),
+                "original_classes": 32, "requested_classes": 16,
+                "division_factor": 2.0}
+    if kind == "dsprites_orientation":
+        return {"label_orientation": int(example["label_orientation"]),
+                "original_classes": 40, "requested_classes": 16,
+                "division_factor": 2.5}
+    if kind == "smallnorb_elevation":
+        return {"label_elevation": int(example["label_elevation"])}
+    raise ValueError(f"unsupported structured raw target: {kind}")
+
+
+def audit_structured_semantics(
+    data_root: Path, source_root: Path, spec: TaskSpec, output: Path, *, examples: int,
+) -> dict[str, Any]:
+    """Audit raw TFDS targets against VPT formulas and exported class IDs."""
+    supported = {"clevr_count", "clevr_dist", "dsprites_location",
+                 "dsprites_orientation", "smallnorb_elevation"}
+    if spec.label_kind not in supported:
+        raise ValueError(f"{spec.name} is not an affected structured audit task")
+    if examples < 50:
+        raise ValueError("structured audit requires at least 50 examples")
+
+    os.environ.setdefault("CUDA_VISIBLE_DEVICES", "-1")
+    import tensorflow_datasets as tfds
+
+    task_dir = data_root.resolve() / spec.name
+    with (task_dir / MANIFEST_NAME).open("r", encoding="utf-8") as handle:
+        manifest = json.load(handle)
+    with (task_dir / PROVENANCE_NAME).open("r", encoding="utf-8") as handle:
+        provenance = json.load(handle)["splits"]
+
+    builder = tfds.builder(spec.tfds_builder,
+                           data_dir=str(source_root.resolve() / "tfds"))
+    actual_version = str(builder.info.version)
+    expected_version = spec.tfds_builder.rsplit(":", 1)[1]
+    if actual_version != expected_version:
+        raise RuntimeError(f"TFDS version mismatch for {spec.name}: "
+                           f"expected {expected_version}, loaded {actual_version}")
+
+    source_records = provenance["train800"][:examples]
+    desired_native = {
+        (item["native_key"], item["native_value"]): (index, item)
+        for index, item in enumerate(source_records)
+        if item.get("native_key") is not None
+    }
+    use_native_join = len(desired_native) == examples
+    split = "train" if use_native_join else f"train[:{examples}]"
+    raw_dataset = builder.as_dataset(split=split, shuffle_files=False)
+    records_by_index = {}
+    errors = []
+    raw_records_scanned = 0
+
+    def _record(index: int, example: dict[str, Any], exported: dict[str, Any]) -> None:
+        vpt_target = _historical_vpt_label(example, spec.label_kind)
+        our_target = _label(example, spec.label_kind)
+        final_class_id = int(exported["label"])
+        exact = vpt_target == our_target == final_class_id
+        native = _native_identity(example)
+        record = {
+            "index": index,
+            "source_example": {"source_id": exported["source_id"],
+                               "source_position": exported["source_position"],
+                               "exported_path": exported["path"],
+                               "raw_native_key": native[0] if native else None,
+                               "raw_native_value": native[1] if native else None},
+            "raw_target": _raw_target(example, spec.label_kind),
+            "vpt_transformed_target": vpt_target,
+            "our_transformed_target": our_target,
+            "class_id": final_class_id,
+            "exact_match": exact,
+        }
+        records_by_index[index] = record
+        if not exact:
+            errors.append(record)
+
+    for raw_index, example in enumerate(tfds.as_numpy(raw_dataset)):
+        raw_records_scanned += 1
+        if use_native_join:
+            native = _native_identity(example)
+            desired = desired_native.get(native)
+            if desired is None:
+                continue
+            index, exported = desired
+            _record(index, example, exported)
+            if len(records_by_index) == examples:
+                break
+        else:
+            _record(raw_index, example, source_records[raw_index])
+
+    records = [records_by_index[index] for index in sorted(records_by_index)]
+    if len(records) != examples:
+        missing = sorted(set(range(examples)) - set(records_by_index))
+        raise RuntimeError(f"{spec.name} matched {len(records)} audit examples, "
+                           f"expected {examples}; missing exported indices {missing}")
+
+    distributions = {}
+    for split_name in ("train800", "val200", "train800val200", "test"):
+        counts = Counter(int(item["label"]) for item in provenance[split_name])
+        distributions[split_name] = {
+            "total": len(provenance[split_name]),
+            "class_counts": {str(class_id): counts.get(class_id, 0)
+                             for class_id in range(spec.num_classes)},
+        }
+
+    result = {
+        "status": "PASS" if not errors else "FAIL",
+        "dataset": spec.name,
+        "tfds_builder": spec.tfds_builder,
+        "tfds_version": actual_version,
+        "vpt_commit": VPT_COMMIT,
+        "task_adaptation_commit": TASK_ADAPTATION_COMMIT,
+        "raw_join_strategy": "native_identity" if use_native_join else "source_position",
+        "raw_records_scanned": raw_records_scanned,
+        "label_kind": spec.label_kind,
+        "examples_required": examples,
+        "examples_checked": len(records),
+        "exact_matches": sum(int(item["exact_match"]) for item in records),
+        "split_expressions": manifest["split_expressions"],
+        "class_distributions": distributions,
+        "representative_examples": records,
+        "errors": errors,
+        "created_utc": datetime.now(timezone.utc).isoformat(),
+    }
+    _atomic_text(output, json.dumps(result, indent=2, sort_keys=True) + "\n")
+    return result
+
 
 
 def _rgb_uint8(image: Any) -> np.ndarray:
@@ -155,6 +313,25 @@ def _native_identity(example: dict[str, Any]) -> tuple[str, str] | None:
     return None
 
 
+def _configured_exclusion(example: dict[str, Any], spec: TaskSpec) -> str | None:
+    """Return the exact configured source path matched by this example, if any."""
+
+    native = _native_identity(example)
+    filename_keys = ("filename", "file_name", "image/file_name", "image/filename")
+    if native is None or native[0] not in filename_keys:
+        return None
+    normalized = native[1].replace("\\", "/").lstrip("/")
+    matches = [
+        value for value in spec.excluded_sources
+        if normalized == value.replace("\\", "/").lstrip("/")
+    ]
+    if len(matches) > 1:
+        raise RuntimeError(f"ambiguous configured exclusions for {normalized!r}")
+    return matches[0] if matches else None
+
+
+
+
 def _is_complete(data_root: Path, spec: TaskSpec) -> bool:
     task_dir = data_root / spec.name
     manifest_path = task_dir / MANIFEST_NAME
@@ -182,18 +359,190 @@ def _is_complete(data_root: Path, spec: TaskSpec) -> bool:
     return validate_dataset(data_root, spec.name)["status"] == "PASS"
 
 
+def _validated_source_record(
+    spec: TaskSpec, archive: Optional[Path]
+) -> Optional[dict[str, Any]]:
+    expected = VERIFIED_SOURCE_FALLBACKS.get(spec.name)
+    if archive is None:
+        return None
+    if expected is None:
+        raise RuntimeError(
+            f"{spec.name} has no registered verified-source archive"
+        )
+    archive = archive.resolve()
+    sidecar = archive.with_name(archive.name + ".verification.json")
+    if archive.name != expected["filename"] or not sidecar.is_file():
+        raise RuntimeError("verified-source archive or verification sidecar is invalid")
+    try:
+        record = json.loads(sidecar.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as error:
+        raise RuntimeError(f"cannot read verified-source sidecar: {error}")
+    stat = archive.stat()
+    required = {
+        "status": "VERIFIED",
+        "dataset": spec.name,
+        "archive_path": str(archive),
+        "source_url": expected["url"],
+        "source_classification": expected["classification"],
+        "expected_sha256": expected["sha256"],
+        "observed_sha256": expected["sha256"],
+        "expected_size_bytes": expected["size_bytes"],
+        "observed_size_bytes": stat.st_size,
+        "archive_mtime_ns": stat.st_mtime_ns,
+    }
+    mismatches = {
+        key: {"expected": value, "observed": record.get(key)}
+        for key, value in required.items()
+        if record.get(key) != value
+    }
+    if stat.st_size != expected["size_bytes"]:
+        mismatches["filesystem_size_bytes"] = {
+            "expected": expected["size_bytes"], "observed": stat.st_size,
+        }
+    if mismatches:
+        raise RuntimeError(
+            "verified-source sidecar mismatch: "
+            + json.dumps(mismatches, sort_keys=True)
+        )
+    return dict(record, mode="VERIFIED_LOCAL_ARCHIVE")
+
+
+def _sun_archive_source_name(filepath: str) -> str:
+    normalized = filepath.replace("\\", "/").lstrip("/")
+    prefix = "SUN397/"
+    return normalized[len(prefix):] if normalized.startswith(prefix) else normalized
+
+
+def _sun_archive_without_configured_sources(
+    archive: Any, excluded_sources: tuple[str, ...]
+) -> Any:
+    """Filter only configured SUN members before the historical decoder runs."""
+    excluded = {
+        value.replace("\\", "/").lstrip("/") for value in excluded_sources
+    }
+    for filepath, file_object in archive:
+        if _sun_archive_source_name(filepath) in excluded:
+            # TAR_GZ_STREAM members are streaming objects.  Drain the one
+            # excluded member so advancing the archive remains deterministic.
+            file_object.read()
+            continue
+        yield filepath, file_object
+
+
+def _install_local_source(builder: Any, spec: TaskSpec, archive: Path, tfds: Any) -> None:
+    if spec.name == "eurosat":
+        def _eurosat_local_split_generators(
+            self: Any, dl_manager: Any
+        ) -> list[Any]:
+            resource = tfds.download.Resource(
+                path=str(archive),
+                extract_method=tfds.download.ExtractMethod.ZIP,
+            )
+            extracted = dl_manager.extract(resource)
+            path = os.path.join(str(extracted), self.builder_config.subdir)
+            return [
+                tfds.core.SplitGenerator(
+                    name=tfds.Split.TRAIN,
+                    gen_kwargs={
+                        "path": path,
+                        "selection": self.builder_config.selection,
+                    },
+                )
+            ]
+
+        builder._split_generators = types.MethodType(
+            _eurosat_local_split_generators, builder
+        )
+        return
+    if spec.name != "sun397" or builder.builder_config.name != "tfds":
+        raise RuntimeError(
+            f"no exact local-source hook for {spec.tfds_builder}"
+        )
+
+    def _sun_local_split_generators(self: Any, dl_manager: Any) -> list[Any]:
+        images = tfds.download.Resource(
+            path=str(archive),
+            extract_method=tfds.download.ExtractMethod.TAR_GZ_STREAM,
+        )
+        subset_images = self._get_tfds_subsets_images()
+        builder_split_for_source = {}
+        for configured_source in spec.excluded_sources:
+            native = "/" + configured_source.replace("\\", "/").lstrip("/")
+            matches = [
+                name
+                for name, values in subset_images.items()
+                if native in values
+            ]
+            if matches != ["tr"]:
+                raise RuntimeError(
+                    "SUN configured exclusion must resolve exactly to the "
+                    "historical train subset: {} -> {}".format(
+                        configured_source, matches
+                    )
+                )
+            builder_split_for_source[configured_source] = "train"
+        self._aoft_upstream_exclusions = [
+            {
+                "configured_source": configured_source,
+                "native_value": configured_source,
+                "split": "builder_train",
+                "builder_split": builder_split_for_source[configured_source],
+                "source_position": "train:UPSTREAM_EXCLUDED_BEFORE_DECODE",
+                "action": "EXCLUDED_EXACT_SOURCE",
+            }
+            for configured_source in spec.excluded_sources
+        ]
+        return [
+            tfds.core.SplitGenerator(
+                name=tfds.Split.TRAIN,
+                gen_kwargs={
+                    "archive": _sun_archive_without_configured_sources(
+                        dl_manager.iter_archive(images), spec.excluded_sources
+                    ),
+                    "subset_images": subset_images["tr"],
+                },
+            ),
+            tfds.core.SplitGenerator(
+                name=tfds.Split.TEST,
+                gen_kwargs={
+                    "archive": _sun_archive_without_configured_sources(
+                        dl_manager.iter_archive(images), spec.excluded_sources
+                    ),
+                    "subset_images": subset_images["te"],
+                },
+            ),
+            tfds.core.SplitGenerator(
+                name=tfds.Split.VALIDATION,
+                gen_kwargs={
+                    "archive": _sun_archive_without_configured_sources(
+                        dl_manager.iter_archive(images), spec.excluded_sources
+                    ),
+                    "subset_images": subset_images["va"],
+                },
+            ),
+        ]
+
+    builder._split_generators = types.MethodType(
+        _sun_local_split_generators, builder
+    )
+
+
 def prepare_dataset(
     data_root: Path,
     source_root: Path,
     spec: TaskSpec,
     *,
     force: bool,
+    verified_source_archive: Optional[Path] = None,
 ) -> dict[str, Any]:
     """Download/prepare one pinned task and export its four lists."""
 
     data_root = data_root.resolve()
     source_root = source_root.resolve()
     task_dir = data_root / spec.name
+    source_acquisition = _validated_source_record(
+        spec, verified_source_archive
+    )
     if spec.manual:
         raise RuntimeError(f"{spec.name} requires manual acquisition: {spec.notes}")
     if _is_complete(data_root, spec) and not force:
@@ -212,6 +561,10 @@ def prepare_dataset(
     tfds_root = source_root / "tfds"
     tfds_root.mkdir(parents=True, exist_ok=True)
     builder = tfds.builder(spec.tfds_builder, data_dir=str(tfds_root))
+    if source_acquisition is not None:
+        _install_local_source(
+            builder, spec, Path(source_acquisition["archive_path"]), tfds
+        )
     builder.download_and_prepare()
     actual_version = str(builder.info.version)
     expected_version = spec.tfds_builder.rsplit(":", 1)[1]
@@ -220,25 +573,53 @@ def prepare_dataset(
             f"TFDS version mismatch for {spec.name}: expected {expected_version}, "
             f"loaded {actual_version}"
         )
-    split_counts = {
+    prepared_split_counts = {
         name: int(info.num_examples) for name, info in builder.info.splits.items()
     }
+    upstream_exclusions = list(
+        getattr(builder, "_aoft_upstream_exclusions", ())
+    )
+    split_counts = dict(prepared_split_counts)
+    for exclusion in upstream_exclusions:
+        builder_split = exclusion["builder_split"]
+        split_counts[builder_split] += 1
     expressions = split_expressions(spec, split_counts)
     protocol = protocol_record(spec, split_counts)
     physical_images, relative_prefix = image_store(data_root, spec)
 
     exported: dict[str, list[tuple[str, int]]] = {}
     provenance: dict[str, list[dict[str, Any]]] = {}
+    exclusion_log: list[dict[str, Any]] = [
+        {
+            key: value
+            for key, value in exclusion.items()
+            if key != "builder_split"
+        }
+        for exclusion in upstream_exclusions
+    ]
     for split_name in ("train800", "val200", "test"):
         expression = expressions[split_name]
         dataset = builder.as_dataset(split=expression, shuffle_files=False)
         entries: list[tuple[str, int]] = []
         source_entries: list[dict[str, Any]] = []
-        positions = iter(source_positions(expression, split_counts))
-        for index, example in enumerate(tfds.as_numpy(dataset)):
-            relative = f"{relative_prefix}/{split_name}_{index:06d}.png"
+        positions = iter(source_positions(expression, prepared_split_counts))
+        for example in tfds.as_numpy(dataset):
             base_split, source_index = next(positions)
-            target = physical_images / f"{split_name}_{index:06d}.png"
+            excluded = _configured_exclusion(example, spec)
+            if excluded is not None:
+                exclusion_log.append(
+                    {
+                        "configured_source": excluded,
+                        "native_value": _native_identity(example)[1],
+                        "split": split_name,
+                        "source_position": f"{base_split}:{source_index}",
+                        "action": "EXCLUDED_EXACT_SOURCE",
+                    }
+                )
+                continue
+            export_index = len(entries)
+            relative = f"{relative_prefix}/{split_name}_{export_index:06d}.png"
+            target = physical_images / f"{split_name}_{export_index:06d}.png"
             _atomic_image(
                 target,
                 example["image"],
@@ -284,6 +665,14 @@ def prepare_dataset(
             )
         exported[split_name] = entries
         provenance[split_name] = source_entries
+    observed_exclusions = [item["configured_source"] for item in exclusion_log]
+    if sorted(observed_exclusions) != sorted(spec.excluded_sources):
+        raise RuntimeError(
+            "configured source exclusion mismatch: expected {}, observed {}".format(
+                list(spec.excluded_sources), observed_exclusions
+            )
+        )
+
 
     exported["train800val200"] = exported["train800"] + exported["val200"]
     provenance["train800val200"] = (
@@ -303,6 +692,7 @@ def prepare_dataset(
         "tfds_builder": spec.tfds_builder,
         "tfds_version": actual_version,
         "tfds_split_counts": split_counts,
+        "prepared_tfds_split_counts": prepared_split_counts,
         "vpt_commit": VPT_COMMIT,
         "task_adaptation_commit": TASK_ADAPTATION_COMMIT,
         "split_expressions": expressions,
@@ -310,6 +700,10 @@ def prepare_dataset(
         "provenance_file": PROVENANCE_NAME,
         "protocol": protocol,
         "protocol_fingerprint": protocol_fingerprint(protocol),
+        "exclusion_log": exclusion_log,
+        "source_acquisition": source_acquisition or {
+            "mode": "TFDS_PINNED_BUILDER_SOURCE"
+        },
         "created_utc": datetime.now(timezone.utc).isoformat(),
     }
     _atomic_text(task_dir / MANIFEST_NAME, json.dumps(manifest, indent=2) + "\n")
@@ -326,14 +720,24 @@ def _parser() -> argparse.ArgumentParser:
     parser.add_argument("--dataset", required=True, choices=tuple(TASKS))
     parser.add_argument("--data-root", required=True, type=Path)
     parser.add_argument("--source-root", required=True, type=Path)
+    parser.add_argument("--verified-source-archive", type=Path)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--force", action="store_true")
+    parser.add_argument("--audit-structured-output", type=Path)
+    parser.add_argument("--audit-examples", type=int, default=50)
     return parser
 
 
 def main() -> int:
     args = _parser().parse_args()
     spec = get_task(args.dataset)
+    if args.audit_structured_output is not None:
+        result = audit_structured_semantics(
+            args.data_root, args.source_root, spec,
+            args.audit_structured_output, examples=args.audit_examples,
+        )
+        print(f"{result['status']} {spec.name}: {result['exact_matches']}/{result['examples_checked']}")
+        return 0 if result["status"] == "PASS" else 1
     if args.dry_run:
         physical, relative = image_store(args.data_root, spec)
         print(f"DRY RUN dataset={spec.name}")
@@ -349,6 +753,7 @@ def main() -> int:
             args.source_root,
             spec,
             force=args.force,
+            verified_source_archive=args.verified_source_archive,
         )
     except (RuntimeError, ValueError) as error:
         print(f"FAIL {spec.name}: {error}")

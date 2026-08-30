@@ -1,0 +1,30 @@
+{
+  "best_validation_accuracy": 56.0,
+  "checkpoint_sha256": "da8275cf1e1672e140f992257315f6f7febc202a5df68277cb6d12e34e674efa",
+  "configuration_hash": "35a73c80248b716b7888091a916cf7d4503a1f82ac364cbcadaaefe8c9c63b4c",
+  "dataset": "clevr_dist",
+  "epochs": 100,
+  "final_validation_accuracy": 53.0,
+  "final_validation_loss": 1.995840196609497,
+  "method": "lora",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3626999808,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/clevr_dist/lora/candidate-4/job-1796271_22",
+  "runtime_seconds": 474.37707658298314,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-28T15:19:41Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 93.25,
+    "final_train_loss": 0.2183466511964798,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.2183466511964798,
+    "peak_train_accuracy_percent": 93.25,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}

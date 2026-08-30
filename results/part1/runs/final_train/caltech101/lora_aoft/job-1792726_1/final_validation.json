@@ -1,0 +1,39 @@
+{
+  "configuration_hash": "9158fff51a5ad3015205228c022df4271f76b78633949ebb140bfae7d58ea7f2",
+  "dataset": "caltech101",
+  "final_test_accuracy": 93.47468770545693,
+  "matching_test_accesses": 1,
+  "method": "lora_aoft",
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/caltech101/lora_aoft/job-1792726_1",
+  "status": "PASS",
+  "test_examples": 6084,
+  "timestamp": "2026-08-27T06:54:45Z",
+  "training_validation": {
+    "best_validation_accuracy": null,
+    "checkpoint_sha256": "91185c8083e63ad9bbb71709b1dcea26bdb126fe62f1c7b5fbc0966fa796b1f1",
+    "configuration_hash": "9158fff51a5ad3015205228c022df4271f76b78633949ebb140bfae7d58ea7f2",
+    "dataset": "caltech101",
+    "epochs": 100,
+    "method": "lora_aoft",
+    "metric_rows": 100,
+    "peak_gpu_memory_bytes": 3626384384,
+    "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/caltech101/lora_aoft/job-1792726_1",
+    "runtime_seconds": 673.0220037191175,
+    "stage": "final_train",
+    "status": "PASS",
+    "test_accessed": false,
+    "timestamp": "2026-08-27T06:54:45Z",
+    "training_curve_stability": {
+      "catastrophic_training_collapse": false,
+      "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+      "final_train_accuracy_percent": 100.0,
+      "final_train_loss": 0.0015952305793762206,
+      "final_train_loss_limit": 1.0,
+      "minimum_train_loss": 0.0015216319561004638,
+      "peak_train_accuracy_percent": 100.0,
+      "status": "PASS",
+      "train_accuracy_drop_points": 0.0,
+      "uses_validation_or_test_metrics": false
+    }
+  }
+}

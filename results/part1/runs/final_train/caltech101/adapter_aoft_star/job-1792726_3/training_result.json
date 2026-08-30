@@ -1,0 +1,32 @@
+{
+  "best_epoch": null,
+  "best_validation_accuracy": null,
+  "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/caltech101/adapter_aoft_star/job-1792726_3/trainable_checkpoint.pt",
+  "configuration_hash": "3546adcd525976f17db75408955629b57640ec2532d6515f48408e7b27ace9bd",
+  "dataset": "caltech101",
+  "epochs": 100,
+  "final_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77",
+  "final_trainable_digest": "376331cca3f4ebfeb1ab43c620367b56c21179b181f4e39b571fa8b218d7136e",
+  "gpu_type": "NVIDIA GeForce RTX 3080",
+  "head_parameters": 78438,
+  "initial_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77",
+  "initial_trainable_digest": "5df2edd028be88090d7be73ca160c0a2d13a2aace08fa94efd50c8e7a134ead8",
+  "method": "adapter_aoft_star",
+  "peak_gpu_memory_bytes": 3314724864,
+  "runtime_seconds": 955.2523016068153,
+  "stage": "final_train",
+  "status": "PASS",
+  "step_diagnostic": {
+    "finite_forward": true,
+    "finite_gradients": true,
+    "first_step_nonzero_gradient_parameters": 2,
+    "head_changed": true,
+    "head_changed_after_first_step": true,
+    "peft_changed": true,
+    "peft_changed_after_first_step": false,
+    "steps_until_peft_change": 2
+  },
+  "timestamp": "2026-08-24T21:35:06Z",
+  "total_trainable_parameters": 96966,
+  "trainable_peft_parameters": 18528
+}

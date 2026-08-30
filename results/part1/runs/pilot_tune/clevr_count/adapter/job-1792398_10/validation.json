@@ -1,0 +1,16 @@
+{
+  "best_validation_accuracy": 30.0,
+  "checkpoint_sha256": "19af85850a86bb76004226f80757b586e2ba7ba7103e73dc1904ffc4561559b4",
+  "configuration_hash": "f456525f81a231af91f9a69b207ff7bef286273de8b67e78f9a879e2af277f57",
+  "dataset": "clevr_count",
+  "epochs": 2,
+  "method": "adapter",
+  "metric_rows": 2,
+  "peak_gpu_memory_bytes": 1915793920,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/clevr_count/adapter/job-1792398_10",
+  "runtime_seconds": 11.531493404880166,
+  "stage": "pilot_tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-24T19:51:38Z"
+}

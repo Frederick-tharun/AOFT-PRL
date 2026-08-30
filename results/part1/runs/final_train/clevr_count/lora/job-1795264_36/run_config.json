@@ -1,0 +1,18 @@
+{
+  "batch_size": 16,
+  "best_validation_accuracy": 77.5,
+  "configuration_hash": "8ba1feca512d025189fb48cb325af5029dd7b3629b861556400ef54d483f6d08",
+  "dataset": "clevr_count",
+  "drop_path": 0.5,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/lora/job-1795264_36",
+  "seed": 42,
+  "selected_candidate_index": 0,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/clevr_count/lora.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0005
+}

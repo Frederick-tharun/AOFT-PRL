@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 53.5,
+  "configuration_hash": "1a39a7820dff1093757140789539b5c2f25cf6c4f4711751716af203ccc5cbe7",
+  "dataset": "sun397",
+  "drop_path": 0.3,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/lora/job-1792956_24",
+  "seed": 42,
+  "selected_candidate_index": 0,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/sun397/lora.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 5e-05
+}

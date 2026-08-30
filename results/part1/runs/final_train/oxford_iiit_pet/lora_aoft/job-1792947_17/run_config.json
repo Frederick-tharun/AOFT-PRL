@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 94.0,
+  "configuration_hash": "d466e0b6a74661d5cfe9d68547a865d22ce745e6039c833c7843a519462e2a1f",
+  "dataset": "oxford_iiit_pet",
+  "drop_path": 0.3,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "lora_aoft",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_iiit_pet/lora_aoft/job-1792947_17",
+  "seed": 42,
+  "selected_candidate_index": 0,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/oxford_iiit_pet/lora_aoft.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 5e-05
+}

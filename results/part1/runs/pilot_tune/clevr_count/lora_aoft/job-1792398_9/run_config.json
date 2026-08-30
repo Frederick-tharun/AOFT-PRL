@@ -1,0 +1,15 @@
+{
+  "batch_size": 16,
+  "configuration_hash": "2817ced337deda47c206ba548447ffec54dcfac0ab33a11799e11bc3ce75d457",
+  "dataset": "clevr_count",
+  "drop_path": 0.5,
+  "epochs": 2,
+  "learning_rate": 0.001,
+  "method": "lora_aoft",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/clevr_count/lora_aoft/job-1792398_9",
+  "seed": 42,
+  "stage": "pilot_tune",
+  "warmup_epochs": 1,
+  "weight_decay": 0.0005
+}

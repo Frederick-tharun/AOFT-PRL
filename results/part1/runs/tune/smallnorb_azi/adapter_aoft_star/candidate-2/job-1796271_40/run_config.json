@@ -1,0 +1,15 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "0ca4c0ecdc60b1938560eed6cdd204075fe33bd9556500b99f620d9dbe766a65",
+  "dataset": "smallnorb_azi",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/smallnorb_azi/adapter_aoft_star/candidate-2/job-1796271_40",
+  "seed": 42,
+  "stage": "tune",
+  "warmup_epochs": 10,
+  "weight_decay": 0.01
+}

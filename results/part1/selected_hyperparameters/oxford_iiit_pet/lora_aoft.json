@@ -1,0 +1,101 @@
+{
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "configuration_hash": "d466e0b6a74661d5cfe9d68547a865d22ce745e6039c833c7843a519462e2a1f",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "d466e0b6a74661d5cfe9d68547a865d22ce745e6039c833c7843a519462e2a1f",
+        "dataset": "oxford_iiit_pet",
+        "drop_path": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.001,
+        "method": "lora_aoft",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora_aoft/candidate-0/job-1792440_34",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.3,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.001,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 5e-05
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 5e-05
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora_aoft/candidate-0/job-1792440_34",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 94.0
+    },
+    {
+      "candidate_index": 1,
+      "configuration_hash": "ce9f4a0c715cef50c333a396fa4cd77060de59b969d1bcb9afb71e259101ce1a",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "ce9f4a0c715cef50c333a396fa4cd77060de59b969d1bcb9afb71e259101ce1a",
+        "dataset": "oxford_iiit_pet",
+        "drop_path": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.0001,
+        "method": "lora_aoft",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora_aoft/candidate-1/job-1792440_35",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.3,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.0001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.0
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora_aoft/candidate-1/job-1792440_35",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 92.5
+    }
+  ],
+  "dataset": "oxford_iiit_pet",
+  "method": "lora_aoft",
+  "selected_candidate_index": 0,
+  "selected_configuration_hash": "d466e0b6a74661d5cfe9d68547a865d22ce745e6039c833c7843a519462e2a1f",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "d466e0b6a74661d5cfe9d68547a865d22ce745e6039c833c7843a519462e2a1f",
+    "dataset": "oxford_iiit_pet",
+    "drop_path": 0.3,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "method": "lora_aoft",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora_aoft/candidate-0/job-1792440_34",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.3,
+      "index": 0,
+      "label": "author_start",
+      "learning_rate": 0.001,
+      "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+      "weight_decay": 5e-05
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 5e-05
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora_aoft/candidate-0/job-1792440_34",
+  "selected_validation_accuracy_percent": 94.0,
+  "selection_metric": "best validation accuracy on val200.txt",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-24T23:01:27Z"
+}

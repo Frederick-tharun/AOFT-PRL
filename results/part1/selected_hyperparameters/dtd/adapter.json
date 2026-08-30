@@ -1,0 +1,101 @@
+{
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "configuration_hash": "7e1d823564ce9494ef3b1bddb5aa69303ad3a8b00f4bdc88f7467bd63a46198d",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "7e1d823564ce9494ef3b1bddb5aa69303ad3a8b00f4bdc88f7467bd63a46198d",
+        "dataset": "dtd",
+        "drop_path": 0.2,
+        "epochs": 100,
+        "learning_rate": 0.003,
+        "method": "adapter",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dtd/adapter/candidate-0/job-1792440_20",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.2,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.003,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.0005
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0005
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dtd/adapter/candidate-0/job-1792440_20",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 67.5
+    },
+    {
+      "candidate_index": 1,
+      "configuration_hash": "fa293e73a4002ad02ff100406554b119a1e76749ef3d1000610ea5f2804a5ded",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "fa293e73a4002ad02ff100406554b119a1e76749ef3d1000610ea5f2804a5ded",
+        "dataset": "dtd",
+        "drop_path": 0.2,
+        "epochs": 100,
+        "learning_rate": 0.001,
+        "method": "adapter",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dtd/adapter/candidate-1/job-1792440_21",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.2,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.0
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dtd/adapter/candidate-1/job-1792440_21",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 66.5
+    }
+  ],
+  "dataset": "dtd",
+  "method": "adapter",
+  "selected_candidate_index": 0,
+  "selected_configuration_hash": "7e1d823564ce9494ef3b1bddb5aa69303ad3a8b00f4bdc88f7467bd63a46198d",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "7e1d823564ce9494ef3b1bddb5aa69303ad3a8b00f4bdc88f7467bd63a46198d",
+    "dataset": "dtd",
+    "drop_path": 0.2,
+    "epochs": 100,
+    "learning_rate": 0.003,
+    "method": "adapter",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dtd/adapter/candidate-0/job-1792440_20",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.2,
+      "index": 0,
+      "label": "author_start",
+      "learning_rate": 0.003,
+      "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+      "weight_decay": 0.0005
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.0005
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dtd/adapter/candidate-0/job-1792440_20",
+  "selected_validation_accuracy_percent": 67.5,
+  "selection_metric": "best validation accuracy on val200.txt",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-24T21:33:06Z"
+}

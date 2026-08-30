@@ -1,0 +1,30 @@
+{
+  "best_validation_accuracy": 86.0,
+  "checkpoint_sha256": "d0110690dc954165bad8abdde8c051d4ee05467c4a8e5491cfb7331367afe3f5",
+  "configuration_hash": "652ff4d4cf8343990aeff077ed4c85c046558e262e49a002544493a18bf17da6",
+  "dataset": "svhn",
+  "epochs": 100,
+  "final_validation_accuracy": 83.5,
+  "final_validation_loss": 1.0345029139518738,
+  "method": "adapter",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3300043264,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/svhn/adapter/candidate-0/job-1792440_44",
+  "runtime_seconds": 332.8170938049443,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-28T15:19:44Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 100.0,
+    "final_train_loss": 0.0002955925464630127,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.00024871498346328735,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}

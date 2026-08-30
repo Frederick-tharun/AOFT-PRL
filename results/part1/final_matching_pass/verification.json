@@ -1,0 +1,35 @@
+{
+  "aoft_pixel_examples_exact": "40/40",
+  "artifact_sha256": {
+    "author_config_audit.md": "a3c9d50c652d372271c9900d8c7f3d198e8f0fb1e0a889a57f162b5ec95a4594",
+    "gap_after.csv": "396d48060ba672a8b2153b048ff8d753786631b439dc28cc862c5a23dd6db06b",
+    "gap_before.csv": "396d48060ba672a8b2153b048ff8d753786631b439dc28cc862c5a23dd6db06b",
+    "preprocessing_audit.json": "404d6c07e6a8c891bc3bedbf28761aec18a965fe3e46453129adb689d6cf8029",
+    "rerun_plan.json": "e9a2972b9c2859ae08a8b67b1706d8af8760981734b5a3303ea60a2292d877ee",
+    "root_cause_audit.json": "da8cb3d0c16f5fe9fd43c85deadfa3b99a2fdf7ec2a73cddea8a03c5db632183",
+    "root_cause_audit.md": "3558791afb0f80f093a5089851cd58ab79f8d4cb374aa94bbc6885dfb8d242ba",
+    "structured_semantics_audit.json": "83b9dcdae9d8a56bfc91a9e593295de0fcc478d8aae59d052fd35aedfc81e58e"
+  },
+  "branch": "reproduction",
+  "canonical_final_validation": "PASS_WITH_EXTERNAL_BLOCKERS (unchanged; not regenerated because no corrected final run exists)",
+  "cpu_tests": "44/44 PASS",
+  "created_utc": "2026-08-30T18:36:47Z",
+  "failing_cells_classified": 13,
+  "gap_before_equals_after": true,
+  "gap_rows": 64,
+  "git_diff_check": "PASS",
+  "head": "9535247438238fcd36c5e18c65c01618a2da1ff9",
+  "new_slurm_ids": [],
+  "new_test_accesses": 0,
+  "python_allowlist": "PASS",
+  "required_artifacts_present": true,
+  "status": "PASS_WITH_SCIENTIFIC_IDENTIFIABILITY_BLOCKERS",
+  "structured_examples_exact": "250/250",
+  "test_access": {
+    "num_access_records": 86,
+    "num_validated_final_runs": 64,
+    "status": "PASS",
+    "tuning_test_access_detected": false
+  },
+  "vtab_legacy_tests": "16/16 PASS"
+}

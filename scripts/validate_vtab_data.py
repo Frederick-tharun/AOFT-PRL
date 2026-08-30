@@ -18,6 +18,7 @@ try:
         get_task,
         protocol_fingerprint,
         protocol_record,
+        source_positions,
     )
 except ImportError:  # Direct script execution.
     from vtab_tasks import (
@@ -26,6 +27,7 @@ except ImportError:  # Direct script execution.
         get_task,
         protocol_fingerprint,
         protocol_record,
+        source_positions,
     )
 
 
@@ -36,6 +38,13 @@ EXPECTED_COUNTS = {
     "val200.txt": 200,
     "train800val200.txt": 1000,
 }
+LOGICAL_EXCLUSION_SPLITS = ("train800", "val200", "test")
+BUILDER_EXCLUSION_SPLITS = (
+    "builder_train",
+    "builder_validation",
+    "builder_test",
+)
+VALID_EXCLUSION_SPLITS = LOGICAL_EXCLUSION_SPLITS + BUILDER_EXCLUSION_SPLITS
 
 
 def _parse_list(
@@ -255,6 +264,47 @@ def validate_dataset(data_root: Path, dataset: str) -> dict[str, Any]:
                     != expected_protocol["split_expressions"]
                 ):
                     errors.append("manifest split expressions do not match protocol")
+                exclusion_log = manifest.get("exclusion_log", [])
+                if not isinstance(exclusion_log, list):
+                    errors.append("manifest exclusion_log must be a list")
+                    exclusion_log = []
+                configured = []
+                exclusions_by_split = Counter()
+                for record in exclusion_log:
+                    if not isinstance(record, dict):
+                        errors.append("manifest exclusion_log entries must be objects")
+                        continue
+                    source = record.get("configured_source")
+                    split = record.get("split")
+                    native = record.get("native_value")
+                    if record.get("action") != "EXCLUDED_EXACT_SOURCE":
+                        errors.append("manifest exclusion_log has invalid action")
+                    if not isinstance(source, str) or not isinstance(native, str):
+                        errors.append("manifest exclusion_log source values must be strings")
+                        continue
+                    normalized_native = native.replace("\\", "/").lstrip("/")
+                    normalized_source = source.replace("\\", "/").lstrip("/")
+                    if normalized_native != normalized_source:
+                        errors.append("manifest exclusion_log native/configured source mismatch")
+                    if split not in VALID_EXCLUSION_SPLITS:
+                        errors.append("manifest exclusion_log has invalid split")
+                    elif split in LOGICAL_EXCLUSION_SPLITS:
+                        exclusions_by_split[split] += 1
+                    configured.append(source)
+                if sorted(configured) != sorted(spec.excluded_sources):
+                    errors.append("manifest exclusion_log does not exactly match task protocol")
+                if spec.excluded_sources and isinstance(manifest.get("counts"), dict):
+                    for logical_name in ("train800", "val200", "test"):
+                        expression = expected_protocol["split_expressions"][logical_name]
+                        raw_count = sum(
+                            1 for _ in source_positions(expression, split_counts)
+                        )
+                        expected_count = raw_count - exclusions_by_split[logical_name]
+                        if manifest["counts"].get(logical_name) != expected_count:
+                            errors.append(
+                                f"manifest {logical_name} count does not equal "
+                                "pinned split minus exact exclusions"
+                            )
         manifest_counts = manifest.get("counts")
         if not isinstance(manifest_counts, dict):
             errors.append("manifest counts must be an object")

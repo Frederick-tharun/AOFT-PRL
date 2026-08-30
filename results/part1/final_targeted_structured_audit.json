@@ -1,0 +1,5012 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-08-30T18:23:05.736914+00:00",
+  "audit_definition": "For each affected structured task, join 50 exported train800 examples back to raw legacy TFDS; independently compute the historical VPT target; compare raw target, VPT target, current exporter target, and exported class ID; also count all exported split labels.",
+  "examples_required_per_dataset": 50,
+  "dataset_count": 5,
+  "total_examples_checked": 250,
+  "total_exact_matches": 250,
+  "all_exact": true,
+  "datasets": [
+    {
+      "class_distributions": {
+        "test": {
+          "class_counts": {
+            "0": 1898,
+            "1": 1925,
+            "2": 1843,
+            "3": 1852,
+            "4": 1808,
+            "5": 1941,
+            "6": 1877,
+            "7": 1856
+          },
+          "total": 15000
+        },
+        "train800": {
+          "class_counts": {
+            "0": 106,
+            "1": 107,
+            "2": 91,
+            "3": 93,
+            "4": 108,
+            "5": 108,
+            "6": 95,
+            "7": 92
+          },
+          "total": 800
+        },
+        "train800val200": {
+          "class_counts": {
+            "0": 138,
+            "1": 136,
+            "2": 113,
+            "3": 120,
+            "4": 129,
+            "5": 136,
+            "6": 117,
+            "7": 111
+          },
+          "total": 1000
+        },
+        "val200": {
+          "class_counts": {
+            "0": 32,
+            "1": 29,
+            "2": 22,
+            "3": 27,
+            "4": 21,
+            "5": 28,
+            "6": 22,
+            "7": 19
+          },
+          "total": 200
+        }
+      },
+      "created_utc": "2026-08-30T18:22:42.630441+00:00",
+      "dataset": "clevr_count",
+      "errors": [],
+      "exact_matches": 50,
+      "examples_checked": 50,
+      "examples_required": 50,
+      "label_kind": "clevr_count",
+      "raw_join_strategy": "native_identity",
+      "raw_records_scanned": 274,
+      "representative_examples": [
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 0,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "object_count": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000000.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_043876.png",
+            "source_id": "clevr:file_name:CLEVR_train_043876.png",
+            "source_position": "train:0"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 1,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "object_count": 5
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000001.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_033421.png",
+            "source_id": "clevr:file_name:CLEVR_train_033421.png",
+            "source_position": "train:1"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 2,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "object_count": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000002.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_062025.png",
+            "source_id": "clevr:file_name:CLEVR_train_062025.png",
+            "source_position": "train:2"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 3,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "object_count": 10
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000003.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_021419.png",
+            "source_id": "clevr:file_name:CLEVR_train_021419.png",
+            "source_position": "train:3"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 4,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "object_count": 7
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000004.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_004851.png",
+            "source_id": "clevr:file_name:CLEVR_train_004851.png",
+            "source_position": "train:4"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 5,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "object_count": 9
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000005.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_007959.png",
+            "source_id": "clevr:file_name:CLEVR_train_007959.png",
+            "source_position": "train:5"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 6,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "object_count": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000006.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_056424.png",
+            "source_id": "clevr:file_name:CLEVR_train_056424.png",
+            "source_position": "train:6"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 7,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "object_count": 7
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000007.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_026783.png",
+            "source_id": "clevr:file_name:CLEVR_train_026783.png",
+            "source_position": "train:7"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 8,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "object_count": 5
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000008.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_010058.png",
+            "source_id": "clevr:file_name:CLEVR_train_010058.png",
+            "source_position": "train:8"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 9,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "object_count": 7
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000009.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_009187.png",
+            "source_id": "clevr:file_name:CLEVR_train_009187.png",
+            "source_position": "train:9"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 10,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "object_count": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000010.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_008641.png",
+            "source_id": "clevr:file_name:CLEVR_train_008641.png",
+            "source_position": "train:10"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 11,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "object_count": 5
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000011.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_029107.png",
+            "source_id": "clevr:file_name:CLEVR_train_029107.png",
+            "source_position": "train:11"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 12,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "object_count": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000012.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_008046.png",
+            "source_id": "clevr:file_name:CLEVR_train_008046.png",
+            "source_position": "train:12"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 13,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "object_count": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000013.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_063573.png",
+            "source_id": "clevr:file_name:CLEVR_train_063573.png",
+            "source_position": "train:13"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 14,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "object_count": 5
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000014.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_040343.png",
+            "source_id": "clevr:file_name:CLEVR_train_040343.png",
+            "source_position": "train:14"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 15,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "object_count": 10
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000015.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_063101.png",
+            "source_id": "clevr:file_name:CLEVR_train_063101.png",
+            "source_position": "train:15"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 16,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "object_count": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000016.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_052671.png",
+            "source_id": "clevr:file_name:CLEVR_train_052671.png",
+            "source_position": "train:16"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 17,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "object_count": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000017.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_054691.png",
+            "source_id": "clevr:file_name:CLEVR_train_054691.png",
+            "source_position": "train:17"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 18,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "object_count": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000018.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_041239.png",
+            "source_id": "clevr:file_name:CLEVR_train_041239.png",
+            "source_position": "train:18"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 19,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "object_count": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000019.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_027532.png",
+            "source_id": "clevr:file_name:CLEVR_train_027532.png",
+            "source_position": "train:19"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 20,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "object_count": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000020.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_068945.png",
+            "source_id": "clevr:file_name:CLEVR_train_068945.png",
+            "source_position": "train:20"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 21,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "object_count": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000021.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_064709.png",
+            "source_id": "clevr:file_name:CLEVR_train_064709.png",
+            "source_position": "train:21"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 22,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "object_count": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000022.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_013163.png",
+            "source_id": "clevr:file_name:CLEVR_train_013163.png",
+            "source_position": "train:22"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 23,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "object_count": 7
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000023.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_066304.png",
+            "source_id": "clevr:file_name:CLEVR_train_066304.png",
+            "source_position": "train:23"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 24,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "object_count": 10
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000024.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_068800.png",
+            "source_id": "clevr:file_name:CLEVR_train_068800.png",
+            "source_position": "train:24"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 25,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "object_count": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000025.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_049741.png",
+            "source_id": "clevr:file_name:CLEVR_train_049741.png",
+            "source_position": "train:25"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 26,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "object_count": 7
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000026.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_027623.png",
+            "source_id": "clevr:file_name:CLEVR_train_027623.png",
+            "source_position": "train:26"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 27,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "object_count": 9
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000027.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_005164.png",
+            "source_id": "clevr:file_name:CLEVR_train_005164.png",
+            "source_position": "train:27"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 28,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "object_count": 4
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000028.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_029385.png",
+            "source_id": "clevr:file_name:CLEVR_train_029385.png",
+            "source_position": "train:28"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 29,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "object_count": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000029.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_025648.png",
+            "source_id": "clevr:file_name:CLEVR_train_025648.png",
+            "source_position": "train:29"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 30,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "object_count": 10
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000030.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_063298.png",
+            "source_id": "clevr:file_name:CLEVR_train_063298.png",
+            "source_position": "train:30"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 31,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "object_count": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000031.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_065958.png",
+            "source_id": "clevr:file_name:CLEVR_train_065958.png",
+            "source_position": "train:31"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 32,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "object_count": 10
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000032.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_065919.png",
+            "source_id": "clevr:file_name:CLEVR_train_065919.png",
+            "source_position": "train:32"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 33,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "object_count": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000033.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_013287.png",
+            "source_id": "clevr:file_name:CLEVR_train_013287.png",
+            "source_position": "train:33"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 34,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "object_count": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000034.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_045993.png",
+            "source_id": "clevr:file_name:CLEVR_train_045993.png",
+            "source_position": "train:34"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 35,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "object_count": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000035.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_053889.png",
+            "source_id": "clevr:file_name:CLEVR_train_053889.png",
+            "source_position": "train:35"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 36,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "object_count": 4
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000036.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_015001.png",
+            "source_id": "clevr:file_name:CLEVR_train_015001.png",
+            "source_position": "train:36"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 37,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "object_count": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000037.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_027364.png",
+            "source_id": "clevr:file_name:CLEVR_train_027364.png",
+            "source_position": "train:37"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 38,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "object_count": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000038.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_002993.png",
+            "source_id": "clevr:file_name:CLEVR_train_002993.png",
+            "source_position": "train:38"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 39,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "object_count": 4
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000039.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_043150.png",
+            "source_id": "clevr:file_name:CLEVR_train_043150.png",
+            "source_position": "train:39"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 40,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "object_count": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000040.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_069020.png",
+            "source_id": "clevr:file_name:CLEVR_train_069020.png",
+            "source_position": "train:40"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 41,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "object_count": 9
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000041.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_042472.png",
+            "source_id": "clevr:file_name:CLEVR_train_042472.png",
+            "source_position": "train:41"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 42,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "object_count": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000042.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_019323.png",
+            "source_id": "clevr:file_name:CLEVR_train_019323.png",
+            "source_position": "train:42"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 43,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "object_count": 5
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000043.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_007438.png",
+            "source_id": "clevr:file_name:CLEVR_train_007438.png",
+            "source_position": "train:43"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 44,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "object_count": 5
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000044.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_009950.png",
+            "source_id": "clevr:file_name:CLEVR_train_009950.png",
+            "source_position": "train:44"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 45,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "object_count": 10
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000045.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_065933.png",
+            "source_id": "clevr:file_name:CLEVR_train_065933.png",
+            "source_position": "train:45"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 46,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "object_count": 5
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000046.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_037581.png",
+            "source_id": "clevr:file_name:CLEVR_train_037581.png",
+            "source_position": "train:46"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 47,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "object_count": 5
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000047.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_014629.png",
+            "source_id": "clevr:file_name:CLEVR_train_014629.png",
+            "source_position": "train:47"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 48,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "object_count": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000048.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_017621.png",
+            "source_id": "clevr:file_name:CLEVR_train_017621.png",
+            "source_position": "train:48"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 49,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "object_count": 10
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000049.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_017583.png",
+            "source_id": "clevr:file_name:CLEVR_train_017583.png",
+            "source_position": "train:49"
+          },
+          "vpt_transformed_target": 7
+        }
+      ],
+      "split_expressions": {
+        "test": "validation",
+        "train800": "train[:800]",
+        "train800val200": "train[:800]+train[63000:63200]",
+        "val200": "train[63000:63200]"
+      },
+      "status": "PASS",
+      "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+      "tfds_builder": "clevr:3.1.0",
+      "tfds_version": "3.1.0",
+      "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567"
+    },
+    {
+      "class_distributions": {
+        "test": {
+          "class_counts": {
+            "0": 2996,
+            "1": 3676,
+            "2": 3381,
+            "3": 2370,
+            "4": 1357,
+            "5": 1220
+          },
+          "total": 15000
+        },
+        "train800": {
+          "class_counts": {
+            "0": 180,
+            "1": 188,
+            "2": 159,
+            "3": 119,
+            "4": 82,
+            "5": 72
+          },
+          "total": 800
+        },
+        "train800val200": {
+          "class_counts": {
+            "0": 228,
+            "1": 232,
+            "2": 203,
+            "3": 138,
+            "4": 106,
+            "5": 93
+          },
+          "total": 1000
+        },
+        "val200": {
+          "class_counts": {
+            "0": 48,
+            "1": 44,
+            "2": 44,
+            "3": 19,
+            "4": 24,
+            "5": 21
+          },
+          "total": 200
+        }
+      },
+      "created_utc": "2026-08-30T18:22:48.779574+00:00",
+      "dataset": "clevr_dist",
+      "errors": [],
+      "exact_matches": 50,
+      "examples_checked": 50,
+      "examples_required": 50,
+      "label_kind": "clevr_dist",
+      "raw_join_strategy": "native_identity",
+      "raw_records_scanned": 274,
+      "representative_examples": [
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 0,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.071313858032227
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000000.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_043876.png",
+            "source_id": "clevr:file_name:CLEVR_train_043876.png",
+            "source_position": "train:0"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 1,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.815217971801758
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000001.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_033421.png",
+            "source_id": "clevr:file_name:CLEVR_train_033421.png",
+            "source_position": "train:1"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 2,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "minimum_pixel_coord_z": 10.220898628234863
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000002.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_062025.png",
+            "source_id": "clevr:file_name:CLEVR_train_062025.png",
+            "source_position": "train:2"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 3,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "minimum_pixel_coord_z": 7.175324440002441
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000003.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_021419.png",
+            "source_id": "clevr:file_name:CLEVR_train_021419.png",
+            "source_position": "train:3"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 4,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "minimum_pixel_coord_z": 7.536379814147949
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000004.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_004851.png",
+            "source_id": "clevr:file_name:CLEVR_train_004851.png",
+            "source_position": "train:4"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 5,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.641311645507812
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000005.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_007959.png",
+            "source_id": "clevr:file_name:CLEVR_train_007959.png",
+            "source_position": "train:5"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 6,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.285294532775879
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000006.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_056424.png",
+            "source_id": "clevr:file_name:CLEVR_train_056424.png",
+            "source_position": "train:6"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 7,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "minimum_pixel_coord_z": 7.531872749328613
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000007.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_026783.png",
+            "source_id": "clevr:file_name:CLEVR_train_026783.png",
+            "source_position": "train:7"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 8,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.483363151550293
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000008.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_010058.png",
+            "source_id": "clevr:file_name:CLEVR_train_010058.png",
+            "source_position": "train:8"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 9,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.14552116394043
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000009.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_009187.png",
+            "source_id": "clevr:file_name:CLEVR_train_009187.png",
+            "source_position": "train:9"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 10,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.548884391784668
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000010.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_008641.png",
+            "source_id": "clevr:file_name:CLEVR_train_008641.png",
+            "source_position": "train:10"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 11,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.879572868347168
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000011.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_029107.png",
+            "source_id": "clevr:file_name:CLEVR_train_029107.png",
+            "source_position": "train:11"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 12,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.798341751098633
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000012.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_008046.png",
+            "source_id": "clevr:file_name:CLEVR_train_008046.png",
+            "source_position": "train:12"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 13,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.063185691833496
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000013.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_063573.png",
+            "source_id": "clevr:file_name:CLEVR_train_063573.png",
+            "source_position": "train:13"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 14,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.446568489074707
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000014.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_040343.png",
+            "source_id": "clevr:file_name:CLEVR_train_040343.png",
+            "source_position": "train:14"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 15,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "minimum_pixel_coord_z": 7.9337944984436035
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000015.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_063101.png",
+            "source_id": "clevr:file_name:CLEVR_train_063101.png",
+            "source_position": "train:15"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 16,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "minimum_pixel_coord_z": 7.959959983825684
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000016.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_052671.png",
+            "source_id": "clevr:file_name:CLEVR_train_052671.png",
+            "source_position": "train:16"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 17,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "minimum_pixel_coord_z": 7.452814102172852
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000017.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_054691.png",
+            "source_id": "clevr:file_name:CLEVR_train_054691.png",
+            "source_position": "train:17"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 18,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.166112899780273
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000018.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_041239.png",
+            "source_id": "clevr:file_name:CLEVR_train_041239.png",
+            "source_position": "train:18"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 19,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.61028003692627
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000019.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_027532.png",
+            "source_id": "clevr:file_name:CLEVR_train_027532.png",
+            "source_position": "train:19"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 20,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.331177711486816
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000020.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_068945.png",
+            "source_id": "clevr:file_name:CLEVR_train_068945.png",
+            "source_position": "train:20"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 21,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.121598243713379
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000021.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_064709.png",
+            "source_id": "clevr:file_name:CLEVR_train_064709.png",
+            "source_position": "train:21"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 22,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "minimum_pixel_coord_z": 7.7651896476745605
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000022.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_013163.png",
+            "source_id": "clevr:file_name:CLEVR_train_013163.png",
+            "source_position": "train:22"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 23,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.228930473327637
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000023.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_066304.png",
+            "source_id": "clevr:file_name:CLEVR_train_066304.png",
+            "source_position": "train:23"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 24,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.119943618774414
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000024.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_068800.png",
+            "source_id": "clevr:file_name:CLEVR_train_068800.png",
+            "source_position": "train:24"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 25,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "minimum_pixel_coord_z": 10.010902404785156
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000025.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_049741.png",
+            "source_id": "clevr:file_name:CLEVR_train_049741.png",
+            "source_position": "train:25"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 26,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "minimum_pixel_coord_z": 7.568722724914551
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000026.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_027623.png",
+            "source_id": "clevr:file_name:CLEVR_train_027623.png",
+            "source_position": "train:26"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 27,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.694514274597168
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000027.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_005164.png",
+            "source_id": "clevr:file_name:CLEVR_train_005164.png",
+            "source_position": "train:27"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 28,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.62391185760498
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000028.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_029385.png",
+            "source_id": "clevr:file_name:CLEVR_train_029385.png",
+            "source_position": "train:28"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 29,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.866556167602539
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000029.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_025648.png",
+            "source_id": "clevr:file_name:CLEVR_train_025648.png",
+            "source_position": "train:29"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 30,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.56152629852295
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000030.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_063298.png",
+            "source_id": "clevr:file_name:CLEVR_train_063298.png",
+            "source_position": "train:30"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 31,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.24348258972168
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000031.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_065958.png",
+            "source_id": "clevr:file_name:CLEVR_train_065958.png",
+            "source_position": "train:31"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 32,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "minimum_pixel_coord_z": 7.8554887771606445
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000032.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_065919.png",
+            "source_id": "clevr:file_name:CLEVR_train_065919.png",
+            "source_position": "train:32"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 33,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.290617942810059
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000033.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_013287.png",
+            "source_id": "clevr:file_name:CLEVR_train_013287.png",
+            "source_position": "train:33"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 34,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.75455093383789
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000034.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_045993.png",
+            "source_id": "clevr:file_name:CLEVR_train_045993.png",
+            "source_position": "train:34"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 35,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "minimum_pixel_coord_z": 12.898761749267578
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000035.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_053889.png",
+            "source_id": "clevr:file_name:CLEVR_train_053889.png",
+            "source_position": "train:35"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 36,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.198481559753418
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000036.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_015001.png",
+            "source_id": "clevr:file_name:CLEVR_train_015001.png",
+            "source_position": "train:36"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 37,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.943070411682129
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000037.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_027364.png",
+            "source_id": "clevr:file_name:CLEVR_train_027364.png",
+            "source_position": "train:37"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 38,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.635398864746094
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000038.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_002993.png",
+            "source_id": "clevr:file_name:CLEVR_train_002993.png",
+            "source_position": "train:38"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 39,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.897481918334961
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000039.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_043150.png",
+            "source_id": "clevr:file_name:CLEVR_train_043150.png",
+            "source_position": "train:39"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 40,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.181516647338867
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000040.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_069020.png",
+            "source_id": "clevr:file_name:CLEVR_train_069020.png",
+            "source_position": "train:40"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 41,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.061936378479004
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000041.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_042472.png",
+            "source_id": "clevr:file_name:CLEVR_train_042472.png",
+            "source_position": "train:41"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 42,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.279269218444824
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000042.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_019323.png",
+            "source_id": "clevr:file_name:CLEVR_train_019323.png",
+            "source_position": "train:42"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 43,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "minimum_pixel_coord_z": 10.277841567993164
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000043.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_007438.png",
+            "source_id": "clevr:file_name:CLEVR_train_007438.png",
+            "source_position": "train:43"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 44,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "minimum_pixel_coord_z": 9.08487319946289
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000044.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_009950.png",
+            "source_id": "clevr:file_name:CLEVR_train_009950.png",
+            "source_position": "train:44"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 45,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "minimum_pixel_coord_z": 7.480874538421631
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000045.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_065933.png",
+            "source_id": "clevr:file_name:CLEVR_train_065933.png",
+            "source_position": "train:45"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 46,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.501199722290039
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000046.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_037581.png",
+            "source_id": "clevr:file_name:CLEVR_train_037581.png",
+            "source_position": "train:46"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 47,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "minimum_pixel_coord_z": 10.751880645751953
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000047.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_014629.png",
+            "source_id": "clevr:file_name:CLEVR_train_014629.png",
+            "source_position": "train:47"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 48,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "minimum_pixel_coord_z": 10.137020111083984
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000048.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_017621.png",
+            "source_id": "clevr:file_name:CLEVR_train_017621.png",
+            "source_position": "train:48"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 49,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "minimum_pixel_coord_z": 8.19992733001709
+          },
+          "source_example": {
+            "exported_path": "../_shared/clevr/images/train800_000049.png",
+            "raw_native_key": "file_name",
+            "raw_native_value": "CLEVR_train_017583.png",
+            "source_id": "clevr:file_name:CLEVR_train_017583.png",
+            "source_position": "train:49"
+          },
+          "vpt_transformed_target": 1
+        }
+      ],
+      "split_expressions": {
+        "test": "validation",
+        "train800": "train[:800]",
+        "train800val200": "train[:800]+train[63000:63200]",
+        "val200": "train[63000:63200]"
+      },
+      "status": "PASS",
+      "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+      "tfds_builder": "clevr:3.1.0",
+      "tfds_version": "3.1.0",
+      "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567"
+    },
+    {
+      "class_distributions": {
+        "test": {
+          "class_counts": {
+            "0": 4683,
+            "1": 4612,
+            "10": 4579,
+            "11": 4656,
+            "12": 4538,
+            "13": 4549,
+            "14": 4597,
+            "15": 4521,
+            "2": 4667,
+            "3": 4629,
+            "4": 4619,
+            "5": 4676,
+            "6": 4615,
+            "7": 4589,
+            "8": 4541,
+            "9": 4657
+          },
+          "total": 73728
+        },
+        "train800": {
+          "class_counts": {
+            "0": 54,
+            "1": 42,
+            "10": 50,
+            "11": 60,
+            "12": 50,
+            "13": 47,
+            "14": 53,
+            "15": 42,
+            "2": 45,
+            "3": 45,
+            "4": 48,
+            "5": 54,
+            "6": 49,
+            "7": 48,
+            "8": 62,
+            "9": 51
+          },
+          "total": 800
+        },
+        "train800val200": {
+          "class_counts": {
+            "0": 68,
+            "1": 53,
+            "10": 63,
+            "11": 68,
+            "12": 66,
+            "13": 60,
+            "14": 69,
+            "15": 61,
+            "2": 57,
+            "3": 54,
+            "4": 60,
+            "5": 62,
+            "6": 62,
+            "7": 63,
+            "8": 69,
+            "9": 65
+          },
+          "total": 1000
+        },
+        "val200": {
+          "class_counts": {
+            "0": 14,
+            "1": 11,
+            "10": 13,
+            "11": 8,
+            "12": 16,
+            "13": 13,
+            "14": 16,
+            "15": 19,
+            "2": 12,
+            "3": 9,
+            "4": 12,
+            "5": 8,
+            "6": 13,
+            "7": 15,
+            "8": 7,
+            "9": 14
+          },
+          "total": 200
+        }
+      },
+      "created_utc": "2026-08-30T18:22:54.222744+00:00",
+      "dataset": "dsprites_loc",
+      "errors": [],
+      "exact_matches": 50,
+      "examples_checked": 50,
+      "examples_required": 50,
+      "label_kind": "dsprites_location",
+      "raw_join_strategy": "source_position",
+      "raw_records_scanned": 50,
+      "representative_examples": [
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 0,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 0,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000000.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:0",
+            "source_position": "train:0"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 1,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 0,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000001.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:1",
+            "source_position": "train:1"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 2,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 14,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000002.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:2",
+            "source_position": "train:2"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 3,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 12,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000003.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:3",
+            "source_position": "train:3"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 4,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 14,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000004.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:4",
+            "source_position": "train:4"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 11,
+          "exact_match": true,
+          "index": 5,
+          "our_transformed_target": 11,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 23,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000005.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:5",
+            "source_position": "train:5"
+          },
+          "vpt_transformed_target": 11
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 6,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 15,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000006.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:6",
+            "source_position": "train:6"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 7,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 11,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000007.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:7",
+            "source_position": "train:7"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 8,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 13,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000008.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:8",
+            "source_position": "train:8"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 14,
+          "exact_match": true,
+          "index": 9,
+          "our_transformed_target": 14,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 28,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000009.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:9",
+            "source_position": "train:9"
+          },
+          "vpt_transformed_target": 14
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 10,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 11,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000010.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:10",
+            "source_position": "train:10"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 11,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 7,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000011.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:11",
+            "source_position": "train:11"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 10,
+          "exact_match": true,
+          "index": 12,
+          "our_transformed_target": 10,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 20,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000012.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:12",
+            "source_position": "train:12"
+          },
+          "vpt_transformed_target": 10
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 13,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 15,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000013.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:13",
+            "source_position": "train:13"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 14,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 5,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000014.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:14",
+            "source_position": "train:14"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 15,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 1,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000015.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:15",
+            "source_position": "train:15"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 16,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 9,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000016.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:16",
+            "source_position": "train:16"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 17,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 10,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000017.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:17",
+            "source_position": "train:17"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 18,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 4,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000018.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:18",
+            "source_position": "train:18"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 19,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 7,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000019.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:19",
+            "source_position": "train:19"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 14,
+          "exact_match": true,
+          "index": 20,
+          "our_transformed_target": 14,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 28,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000020.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:20",
+            "source_position": "train:20"
+          },
+          "vpt_transformed_target": 14
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 21,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 9,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000021.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:21",
+            "source_position": "train:21"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 22,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 12,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000022.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:22",
+            "source_position": "train:22"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 9,
+          "exact_match": true,
+          "index": 23,
+          "our_transformed_target": 9,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 19,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000023.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:23",
+            "source_position": "train:23"
+          },
+          "vpt_transformed_target": 9
+        },
+        {
+          "class_id": 15,
+          "exact_match": true,
+          "index": 24,
+          "our_transformed_target": 15,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 30,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000024.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:24",
+            "source_position": "train:24"
+          },
+          "vpt_transformed_target": 15
+        },
+        {
+          "class_id": 15,
+          "exact_match": true,
+          "index": 25,
+          "our_transformed_target": 15,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 31,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000025.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:25",
+            "source_position": "train:25"
+          },
+          "vpt_transformed_target": 15
+        },
+        {
+          "class_id": 12,
+          "exact_match": true,
+          "index": 26,
+          "our_transformed_target": 12,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 25,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000026.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:26",
+            "source_position": "train:26"
+          },
+          "vpt_transformed_target": 12
+        },
+        {
+          "class_id": 10,
+          "exact_match": true,
+          "index": 27,
+          "our_transformed_target": 10,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 21,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000027.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:27",
+            "source_position": "train:27"
+          },
+          "vpt_transformed_target": 10
+        },
+        {
+          "class_id": 11,
+          "exact_match": true,
+          "index": 28,
+          "our_transformed_target": 11,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 22,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000028.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:28",
+            "source_position": "train:28"
+          },
+          "vpt_transformed_target": 11
+        },
+        {
+          "class_id": 14,
+          "exact_match": true,
+          "index": 29,
+          "our_transformed_target": 14,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 28,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000029.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:29",
+            "source_position": "train:29"
+          },
+          "vpt_transformed_target": 14
+        },
+        {
+          "class_id": 15,
+          "exact_match": true,
+          "index": 30,
+          "our_transformed_target": 15,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 30,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000030.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:30",
+            "source_position": "train:30"
+          },
+          "vpt_transformed_target": 15
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 31,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 13,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000031.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:31",
+            "source_position": "train:31"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 14,
+          "exact_match": true,
+          "index": 32,
+          "our_transformed_target": 14,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 29,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000032.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:32",
+            "source_position": "train:32"
+          },
+          "vpt_transformed_target": 14
+        },
+        {
+          "class_id": 11,
+          "exact_match": true,
+          "index": 33,
+          "our_transformed_target": 11,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 23,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000033.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:33",
+            "source_position": "train:33"
+          },
+          "vpt_transformed_target": 11
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 34,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 10,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000034.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:34",
+            "source_position": "train:34"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 9,
+          "exact_match": true,
+          "index": 35,
+          "our_transformed_target": 9,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 18,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000035.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:35",
+            "source_position": "train:35"
+          },
+          "vpt_transformed_target": 9
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 36,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 7,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000036.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:36",
+            "source_position": "train:36"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 37,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 17,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000037.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:37",
+            "source_position": "train:37"
+          },
+          "vpt_transformed_target": 8
+        },
+        {
+          "class_id": 13,
+          "exact_match": true,
+          "index": 38,
+          "our_transformed_target": 13,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 27,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000038.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:38",
+            "source_position": "train:38"
+          },
+          "vpt_transformed_target": 13
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 39,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 11,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000039.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:39",
+            "source_position": "train:39"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 40,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 1,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000040.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:40",
+            "source_position": "train:40"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 14,
+          "exact_match": true,
+          "index": 41,
+          "our_transformed_target": 14,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 28,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000041.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:41",
+            "source_position": "train:41"
+          },
+          "vpt_transformed_target": 14
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 42,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 4,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000042.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:42",
+            "source_position": "train:42"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 43,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 17,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000043.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:43",
+            "source_position": "train:43"
+          },
+          "vpt_transformed_target": 8
+        },
+        {
+          "class_id": 14,
+          "exact_match": true,
+          "index": 44,
+          "our_transformed_target": 14,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 28,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000044.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:44",
+            "source_position": "train:44"
+          },
+          "vpt_transformed_target": 14
+        },
+        {
+          "class_id": 12,
+          "exact_match": true,
+          "index": 45,
+          "our_transformed_target": 12,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 24,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000045.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:45",
+            "source_position": "train:45"
+          },
+          "vpt_transformed_target": 12
+        },
+        {
+          "class_id": 9,
+          "exact_match": true,
+          "index": 46,
+          "our_transformed_target": 9,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 18,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000046.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:46",
+            "source_position": "train:46"
+          },
+          "vpt_transformed_target": 9
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 47,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 7,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000047.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:47",
+            "source_position": "train:47"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 48,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 0,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000048.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:48",
+            "source_position": "train:48"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 49,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "division_factor": 2.0,
+            "label_x_position": 16,
+            "original_classes": 32,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000049.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:49",
+            "source_position": "train:49"
+          },
+          "vpt_transformed_target": 8
+        }
+      ],
+      "split_expressions": {
+        "test": "train[663552:]",
+        "train800": "train[:800]",
+        "train800val200": "train[:800]+train[589824:590024]",
+        "val200": "train[589824:590024]"
+      },
+      "status": "PASS",
+      "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+      "tfds_builder": "dsprites:2.0.0",
+      "tfds_version": "2.0.0",
+      "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567"
+    },
+    {
+      "class_distributions": {
+        "test": {
+          "class_counts": {
+            "0": 5491,
+            "1": 3700,
+            "10": 5605,
+            "11": 3705,
+            "12": 5501,
+            "13": 3782,
+            "14": 5496,
+            "15": 3593,
+            "2": 5495,
+            "3": 3702,
+            "4": 5528,
+            "5": 3616,
+            "6": 5548,
+            "7": 3647,
+            "8": 5593,
+            "9": 3726
+          },
+          "total": 73728
+        },
+        "train800": {
+          "class_counts": {
+            "0": 59,
+            "1": 43,
+            "10": 52,
+            "11": 42,
+            "12": 56,
+            "13": 35,
+            "14": 57,
+            "15": 41,
+            "2": 67,
+            "3": 50,
+            "4": 53,
+            "5": 45,
+            "6": 58,
+            "7": 43,
+            "8": 61,
+            "9": 38
+          },
+          "total": 800
+        },
+        "train800val200": {
+          "class_counts": {
+            "0": 74,
+            "1": 56,
+            "10": 75,
+            "11": 50,
+            "12": 67,
+            "13": 40,
+            "14": 78,
+            "15": 53,
+            "2": 75,
+            "3": 58,
+            "4": 68,
+            "5": 55,
+            "6": 73,
+            "7": 51,
+            "8": 79,
+            "9": 48
+          },
+          "total": 1000
+        },
+        "val200": {
+          "class_counts": {
+            "0": 15,
+            "1": 13,
+            "10": 23,
+            "11": 8,
+            "12": 11,
+            "13": 5,
+            "14": 21,
+            "15": 12,
+            "2": 8,
+            "3": 8,
+            "4": 15,
+            "5": 10,
+            "6": 15,
+            "7": 8,
+            "8": 18,
+            "9": 10
+          },
+          "total": 200
+        }
+      },
+      "created_utc": "2026-08-30T18:22:59.778878+00:00",
+      "dataset": "dsprites_ori",
+      "errors": [],
+      "exact_matches": 50,
+      "examples_checked": 50,
+      "examples_required": 50,
+      "label_kind": "dsprites_orientation",
+      "raw_join_strategy": "source_position",
+      "raw_records_scanned": 50,
+      "representative_examples": [
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 0,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 16,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000000.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:0",
+            "source_position": "train:0"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 1,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 20,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000001.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:1",
+            "source_position": "train:1"
+          },
+          "vpt_transformed_target": 8
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 2,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 1,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000002.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:2",
+            "source_position": "train:2"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 3,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 19,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000003.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:3",
+            "source_position": "train:3"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 9,
+          "exact_match": true,
+          "index": 4,
+          "our_transformed_target": 9,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 24,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000004.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:4",
+            "source_position": "train:4"
+          },
+          "vpt_transformed_target": 9
+        },
+        {
+          "class_id": 12,
+          "exact_match": true,
+          "index": 5,
+          "our_transformed_target": 12,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 32,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000005.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:5",
+            "source_position": "train:5"
+          },
+          "vpt_transformed_target": 12
+        },
+        {
+          "class_id": 14,
+          "exact_match": true,
+          "index": 6,
+          "our_transformed_target": 14,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 37,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000006.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:6",
+            "source_position": "train:6"
+          },
+          "vpt_transformed_target": 14
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 7,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 3,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000007.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:7",
+            "source_position": "train:7"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 14,
+          "exact_match": true,
+          "index": 8,
+          "our_transformed_target": 14,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 36,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000008.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:8",
+            "source_position": "train:8"
+          },
+          "vpt_transformed_target": 14
+        },
+        {
+          "class_id": 15,
+          "exact_match": true,
+          "index": 9,
+          "our_transformed_target": 15,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 38,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000009.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:9",
+            "source_position": "train:9"
+          },
+          "vpt_transformed_target": 15
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 10,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 9,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000010.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:10",
+            "source_position": "train:10"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 13,
+          "exact_match": true,
+          "index": 11,
+          "our_transformed_target": 13,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 33,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000011.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:11",
+            "source_position": "train:11"
+          },
+          "vpt_transformed_target": 13
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 12,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 1,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000012.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:12",
+            "source_position": "train:12"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 10,
+          "exact_match": true,
+          "index": 13,
+          "our_transformed_target": 10,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 25,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000013.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:13",
+            "source_position": "train:13"
+          },
+          "vpt_transformed_target": 10
+        },
+        {
+          "class_id": 14,
+          "exact_match": true,
+          "index": 14,
+          "our_transformed_target": 14,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 37,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000014.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:14",
+            "source_position": "train:14"
+          },
+          "vpt_transformed_target": 14
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 15,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 4,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000015.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:15",
+            "source_position": "train:15"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 16,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 20,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000016.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:16",
+            "source_position": "train:16"
+          },
+          "vpt_transformed_target": 8
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 17,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 15,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000017.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:17",
+            "source_position": "train:17"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 18,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 18,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000018.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:18",
+            "source_position": "train:18"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 11,
+          "exact_match": true,
+          "index": 19,
+          "our_transformed_target": 11,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 28,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000019.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:19",
+            "source_position": "train:19"
+          },
+          "vpt_transformed_target": 11
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 20,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 15,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000020.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:20",
+            "source_position": "train:20"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 21,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 21,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000021.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:21",
+            "source_position": "train:21"
+          },
+          "vpt_transformed_target": 8
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 22,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 1,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000022.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:22",
+            "source_position": "train:22"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 11,
+          "exact_match": true,
+          "index": 23,
+          "our_transformed_target": 11,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 29,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000023.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:23",
+            "source_position": "train:23"
+          },
+          "vpt_transformed_target": 11
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 24,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 14,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000024.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:24",
+            "source_position": "train:24"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 10,
+          "exact_match": true,
+          "index": 25,
+          "our_transformed_target": 10,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 25,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000025.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:25",
+            "source_position": "train:25"
+          },
+          "vpt_transformed_target": 10
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 26,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 6,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000026.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:26",
+            "source_position": "train:26"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 27,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 22,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000027.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:27",
+            "source_position": "train:27"
+          },
+          "vpt_transformed_target": 8
+        },
+        {
+          "class_id": 12,
+          "exact_match": true,
+          "index": 28,
+          "our_transformed_target": 12,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 32,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000028.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:28",
+            "source_position": "train:28"
+          },
+          "vpt_transformed_target": 12
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 29,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 16,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000029.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:29",
+            "source_position": "train:29"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 30,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 18,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000030.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:30",
+            "source_position": "train:30"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 10,
+          "exact_match": true,
+          "index": 31,
+          "our_transformed_target": 10,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 26,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000031.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:31",
+            "source_position": "train:31"
+          },
+          "vpt_transformed_target": 10
+        },
+        {
+          "class_id": 10,
+          "exact_match": true,
+          "index": 32,
+          "our_transformed_target": 10,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 25,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000032.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:32",
+            "source_position": "train:32"
+          },
+          "vpt_transformed_target": 10
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 33,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 17,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000033.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:33",
+            "source_position": "train:33"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 34,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 10,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000034.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:34",
+            "source_position": "train:34"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 9,
+          "exact_match": true,
+          "index": 35,
+          "our_transformed_target": 9,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 24,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000035.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:35",
+            "source_position": "train:35"
+          },
+          "vpt_transformed_target": 9
+        },
+        {
+          "class_id": 9,
+          "exact_match": true,
+          "index": 36,
+          "our_transformed_target": 9,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 23,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000036.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:36",
+            "source_position": "train:36"
+          },
+          "vpt_transformed_target": 9
+        },
+        {
+          "class_id": 13,
+          "exact_match": true,
+          "index": 37,
+          "our_transformed_target": 13,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 33,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000037.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:37",
+            "source_position": "train:37"
+          },
+          "vpt_transformed_target": 13
+        },
+        {
+          "class_id": 9,
+          "exact_match": true,
+          "index": 38,
+          "our_transformed_target": 9,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 23,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000038.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:38",
+            "source_position": "train:38"
+          },
+          "vpt_transformed_target": 9
+        },
+        {
+          "class_id": 13,
+          "exact_match": true,
+          "index": 39,
+          "our_transformed_target": 13,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 34,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000039.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:39",
+            "source_position": "train:39"
+          },
+          "vpt_transformed_target": 13
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 40,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 18,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000040.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:40",
+            "source_position": "train:40"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 41,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 13,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000041.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:41",
+            "source_position": "train:41"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 12,
+          "exact_match": true,
+          "index": 42,
+          "our_transformed_target": 12,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 32,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000042.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:42",
+            "source_position": "train:42"
+          },
+          "vpt_transformed_target": 12
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 43,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 7,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000043.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:43",
+            "source_position": "train:43"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 44,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 13,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000044.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:44",
+            "source_position": "train:44"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 13,
+          "exact_match": true,
+          "index": 45,
+          "our_transformed_target": 13,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 33,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000045.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:45",
+            "source_position": "train:45"
+          },
+          "vpt_transformed_target": 13
+        },
+        {
+          "class_id": 9,
+          "exact_match": true,
+          "index": 46,
+          "our_transformed_target": 9,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 24,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000046.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:46",
+            "source_position": "train:46"
+          },
+          "vpt_transformed_target": 9
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 47,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 5,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000047.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:47",
+            "source_position": "train:47"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 9,
+          "exact_match": true,
+          "index": 48,
+          "our_transformed_target": 9,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 23,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000048.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:48",
+            "source_position": "train:48"
+          },
+          "vpt_transformed_target": 9
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 49,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "division_factor": 2.5,
+            "label_orientation": 21,
+            "original_classes": 40,
+            "requested_classes": 16
+          },
+          "source_example": {
+            "exported_path": "../_shared/dsprites/images/train800_000049.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "dsprites:train:49",
+            "source_position": "train:49"
+          },
+          "vpt_transformed_target": 8
+        }
+      ],
+      "split_expressions": {
+        "test": "train[663552:]",
+        "train800": "train[:800]",
+        "train800val200": "train[:800]+train[589824:590024]",
+        "val200": "train[589824:590024]"
+      },
+      "status": "PASS",
+      "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+      "tfds_builder": "dsprites:2.0.0",
+      "tfds_version": "2.0.0",
+      "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567"
+    },
+    {
+      "class_distributions": {
+        "test": {
+          "class_counts": {
+            "0": 1362,
+            "1": 1346,
+            "2": 1343,
+            "3": 1333,
+            "4": 1385,
+            "5": 1353,
+            "6": 1363,
+            "7": 1364,
+            "8": 1301
+          },
+          "total": 12150
+        },
+        "train800": {
+          "class_counts": {
+            "0": 75,
+            "1": 83,
+            "2": 97,
+            "3": 81,
+            "4": 73,
+            "5": 101,
+            "6": 93,
+            "7": 95,
+            "8": 102
+          },
+          "total": 800
+        },
+        "train800val200": {
+          "class_counts": {
+            "0": 97,
+            "1": 112,
+            "2": 123,
+            "3": 100,
+            "4": 87,
+            "5": 123,
+            "6": 119,
+            "7": 117,
+            "8": 122
+          },
+          "total": 1000
+        },
+        "val200": {
+          "class_counts": {
+            "0": 22,
+            "1": 29,
+            "2": 26,
+            "3": 19,
+            "4": 14,
+            "5": 22,
+            "6": 26,
+            "7": 22,
+            "8": 20
+          },
+          "total": 200
+        }
+      },
+      "created_utc": "2026-08-30T18:23:05.736914+00:00",
+      "dataset": "smallnorb_ele",
+      "errors": [],
+      "exact_matches": 50,
+      "examples_checked": 50,
+      "examples_required": 50,
+      "label_kind": "smallnorb_elevation",
+      "raw_join_strategy": "source_position",
+      "raw_records_scanned": 50,
+      "representative_examples": [
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 0,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "label_elevation": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000000.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:0",
+            "source_position": "train:0"
+          },
+          "vpt_transformed_target": 8
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 1,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "label_elevation": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000001.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:1",
+            "source_position": "train:1"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 2,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "label_elevation": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000002.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:2",
+            "source_position": "train:2"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 3,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "label_elevation": 4
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000003.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:3",
+            "source_position": "train:3"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 4,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "label_elevation": 0
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000004.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:4",
+            "source_position": "train:4"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 5,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "label_elevation": 5
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000005.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:5",
+            "source_position": "train:5"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 6,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "label_elevation": 5
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000006.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:6",
+            "source_position": "train:6"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 7,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "label_elevation": 2
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000007.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:7",
+            "source_position": "train:7"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 8,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "label_elevation": 2
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000008.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:8",
+            "source_position": "train:8"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 9,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "label_elevation": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000009.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:9",
+            "source_position": "train:9"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 10,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "label_elevation": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000010.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:10",
+            "source_position": "train:10"
+          },
+          "vpt_transformed_target": 8
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 11,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "label_elevation": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000011.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:11",
+            "source_position": "train:11"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 12,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "label_elevation": 4
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000012.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:12",
+            "source_position": "train:12"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 13,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "label_elevation": 2
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000013.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:13",
+            "source_position": "train:13"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 14,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "label_elevation": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000014.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:14",
+            "source_position": "train:14"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 15,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "label_elevation": 2
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000015.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:15",
+            "source_position": "train:15"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 16,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "label_elevation": 2
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000016.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:16",
+            "source_position": "train:16"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 17,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "label_elevation": 4
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000017.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:17",
+            "source_position": "train:17"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 18,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "label_elevation": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000018.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:18",
+            "source_position": "train:18"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 19,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "label_elevation": 1
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000019.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:19",
+            "source_position": "train:19"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 5,
+          "exact_match": true,
+          "index": 20,
+          "our_transformed_target": 5,
+          "raw_target": {
+            "label_elevation": 5
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000020.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:20",
+            "source_position": "train:20"
+          },
+          "vpt_transformed_target": 5
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 21,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "label_elevation": 1
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000021.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:21",
+            "source_position": "train:21"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 22,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "label_elevation": 7
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000022.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:22",
+            "source_position": "train:22"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 23,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "label_elevation": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000023.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:23",
+            "source_position": "train:23"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 24,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "label_elevation": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000024.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:24",
+            "source_position": "train:24"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 25,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "label_elevation": 2
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000025.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:25",
+            "source_position": "train:25"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 26,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "label_elevation": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000026.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:26",
+            "source_position": "train:26"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 27,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "label_elevation": 7
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000027.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:27",
+            "source_position": "train:27"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 28,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "label_elevation": 0
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000028.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:28",
+            "source_position": "train:28"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 29,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "label_elevation": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000029.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:29",
+            "source_position": "train:29"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 30,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "label_elevation": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000030.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:30",
+            "source_position": "train:30"
+          },
+          "vpt_transformed_target": 8
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 31,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "label_elevation": 4
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000031.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:31",
+            "source_position": "train:31"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 32,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "label_elevation": 7
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000032.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:32",
+            "source_position": "train:32"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 33,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "label_elevation": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000033.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:33",
+            "source_position": "train:33"
+          },
+          "vpt_transformed_target": 8
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 34,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "label_elevation": 0
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000034.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:34",
+            "source_position": "train:34"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 3,
+          "exact_match": true,
+          "index": 35,
+          "our_transformed_target": 3,
+          "raw_target": {
+            "label_elevation": 3
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000035.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:35",
+            "source_position": "train:35"
+          },
+          "vpt_transformed_target": 3
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 36,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "label_elevation": 1
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000036.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:36",
+            "source_position": "train:36"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 37,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "label_elevation": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000037.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:37",
+            "source_position": "train:37"
+          },
+          "vpt_transformed_target": 8
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 38,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "label_elevation": 0
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000038.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:38",
+            "source_position": "train:38"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 39,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "label_elevation": 7
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000039.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:39",
+            "source_position": "train:39"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 40,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "label_elevation": 0
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000040.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:40",
+            "source_position": "train:40"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 2,
+          "exact_match": true,
+          "index": 41,
+          "our_transformed_target": 2,
+          "raw_target": {
+            "label_elevation": 2
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000041.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:41",
+            "source_position": "train:41"
+          },
+          "vpt_transformed_target": 2
+        },
+        {
+          "class_id": 0,
+          "exact_match": true,
+          "index": 42,
+          "our_transformed_target": 0,
+          "raw_target": {
+            "label_elevation": 0
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000042.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:42",
+            "source_position": "train:42"
+          },
+          "vpt_transformed_target": 0
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 43,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "label_elevation": 7
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000043.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:43",
+            "source_position": "train:43"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 8,
+          "exact_match": true,
+          "index": 44,
+          "our_transformed_target": 8,
+          "raw_target": {
+            "label_elevation": 8
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000044.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:44",
+            "source_position": "train:44"
+          },
+          "vpt_transformed_target": 8
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 45,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "label_elevation": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000045.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:45",
+            "source_position": "train:45"
+          },
+          "vpt_transformed_target": 6
+        },
+        {
+          "class_id": 7,
+          "exact_match": true,
+          "index": 46,
+          "our_transformed_target": 7,
+          "raw_target": {
+            "label_elevation": 7
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000046.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:46",
+            "source_position": "train:46"
+          },
+          "vpt_transformed_target": 7
+        },
+        {
+          "class_id": 4,
+          "exact_match": true,
+          "index": 47,
+          "our_transformed_target": 4,
+          "raw_target": {
+            "label_elevation": 4
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000047.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:47",
+            "source_position": "train:47"
+          },
+          "vpt_transformed_target": 4
+        },
+        {
+          "class_id": 1,
+          "exact_match": true,
+          "index": 48,
+          "our_transformed_target": 1,
+          "raw_target": {
+            "label_elevation": 1
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000048.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:48",
+            "source_position": "train:48"
+          },
+          "vpt_transformed_target": 1
+        },
+        {
+          "class_id": 6,
+          "exact_match": true,
+          "index": 49,
+          "our_transformed_target": 6,
+          "raw_target": {
+            "label_elevation": 6
+          },
+          "source_example": {
+            "exported_path": "../_shared/smallnorb/images/train800_000049.png",
+            "raw_native_key": null,
+            "raw_native_value": null,
+            "source_id": "smallnorb:train:49",
+            "source_position": "train:49"
+          },
+          "vpt_transformed_target": 6
+        }
+      ],
+      "split_expressions": {
+        "test": "test[50%:]",
+        "train800": "train[:800]",
+        "train800val200": "train[:800]+test[:200]",
+        "val200": "test[:200]"
+      },
+      "status": "PASS",
+      "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+      "tfds_builder": "smallnorb:2.0.0",
+      "tfds_version": "2.0.0",
+      "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567"
+    }
+  ]
+}

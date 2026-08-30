@@ -1,0 +1,28 @@
+{
+  "best_validation_accuracy": null,
+  "checkpoint_sha256": "cae2a151550ae9cd04a94995e3022de2dc1f20fd981627aec04c13c14e3b4b03",
+  "configuration_hash": "1a622514a65bb1b0a0f4cc882a8d65fca3f58067dd41fb3f8ffdb7fc39555b9b",
+  "dataset": "dtd",
+  "epochs": 100,
+  "method": "lora",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3627997696,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/lora/job-1792790_8",
+  "runtime_seconds": 564.4703754852526,
+  "stage": "final_train",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-27T06:54:46Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 100.0,
+    "final_train_loss": 0.0008136441707611084,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.0008053619861602783,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}

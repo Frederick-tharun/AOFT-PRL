@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 58.5,
+  "configuration_hash": "3f264511147eca31acfcf0ea5ff7acdd24eb6add69bde8ff3d249c0354834e26",
+  "dataset": "clevr_dist",
+  "drop_path": 0.0,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_dist/adapter_aoft_star/job-1796652_43",
+  "seed": 42,
+  "selected_candidate_index": 2,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/clevr_dist/adapter_aoft_star.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.001
+}

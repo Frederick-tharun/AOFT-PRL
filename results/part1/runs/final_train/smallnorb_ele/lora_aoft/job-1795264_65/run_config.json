@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 48.0,
+  "configuration_hash": "b8220982688578eec7e5b732bede10016e48a656b9750d41338ed7d3dc24aeb7",
+  "dataset": "smallnorb_ele",
+  "drop_path": 0.2,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "lora_aoft",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_ele/lora_aoft/job-1795264_65",
+  "seed": 42,
+  "selected_candidate_index": 1,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/smallnorb_ele/lora_aoft.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0
+}

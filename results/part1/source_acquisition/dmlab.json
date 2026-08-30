@@ -1,0 +1,36 @@
+{
+  "dataset": "dmlab",
+  "expected_archive_filename": "dmlab.tar.gz",
+  "expected_sha256": "638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4",
+  "expected_size_bytes": 3017022789,
+  "official_source_result": {
+    "http_status": 403,
+    "url": "https://storage.googleapis.com/dmlab-vtab/dmlab.tar.gz"
+  },
+  "preprepared_tfds_probe": {
+    "http_status": 404,
+    "url": "https://storage.googleapis.com/tfds-data/datasets/dmlab/2.0.1/dataset_info.json"
+  },
+  "provenance_audit": {
+    "method": "targeted web provenance review followed by direct inspection of promising candidates",
+    "search_results_reviewed": 105,
+    "status": "NO_CHECKSUM_IDENTICAL_ARCHIVE_IDENTIFIED"
+  },
+  "rejected_candidates": [
+    {
+      "reason": "Parquet conversion with 110913 rows and no source/checksum proof for the historical TFDS archive",
+      "url": "https://huggingface.co/datasets/dpdl-benchmark/dmlab"
+    },
+    {
+      "reason": "WebDataset conversion with 78635 rows and WebP payloads, not the historical TFRecord archive",
+      "url": "https://huggingface.co/datasets/clip-benchmark/wds_vtab-dmlab"
+    },
+    {
+      "reason": "Preprocessed multi-task VTAB-1k ZIP without provenance or a checksum-identical DMLab source archive",
+      "url": "https://huggingface.co/datasets/XiN0919/VTAB-1k"
+    }
+  ],
+  "required_action": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/; then rerun strict preparation and validation.",
+  "status": "BLOCKED_EXTERNAL_INPUT",
+  "timestamp": "2026-08-24T19:47:00Z"
+}

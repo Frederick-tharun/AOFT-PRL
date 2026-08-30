@@ -1,0 +1,15 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "34ef6743942bd9a78588e2e1c036d133102ef48185e564f5421fdb9102214309",
+  "dataset": "eurosat",
+  "drop_path": 0.1,
+  "epochs": 2,
+  "learning_rate": 0.0003,
+  "method": "lora_aoft",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/eurosat/lora_aoft/job-1792368_5",
+  "seed": 42,
+  "stage": "pilot_tune",
+  "warmup_epochs": 1,
+  "weight_decay": 0.005
+}

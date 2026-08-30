@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "918a82855581c231491b58985ab8de83be8f5d3e2e6db2a412c175b88a8fff54",
+  "dataset": "smallnorb_azi",
+  "drop_path": 0.5,
+  "epochs": 100,
+  "learning_rate": 0.0003,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/smallnorb_azi/adapter_aoft_star/candidate-0/job-1792739_126",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.5,
+    "index": 0,
+    "label": "author_start",
+    "learning_rate": 0.0003,
+    "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+    "weight_decay": 0.5
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 0.5
+}

@@ -1,0 +1,145 @@
+{
+  "actual_tfds_version": "2.0.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "dsprites_ori",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 73728,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 16,
+  "counts": {
+    "test": 73728,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "dsprites_ori",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [],
+  "exclusion_log": [],
+  "historical_builder_split_counts": {
+    "train": 737280
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "6484cfae34eeebd680247eae3ba3db22d0ca77769bda5c536bed577d18aeae3c",
+  "requested_tfds_builder": "dsprites:2.0.0",
+  "source_acquisition": {
+    "mode": "TFDS_PINNED_BUILDER_SOURCE"
+  },
+  "split_expressions": {
+    "test": "train[663552:]",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+train[589824:590024]",
+    "val200": "train[589824:590024]"
+  },
+  "status": "PASS",
+  "storage_bytes": 22024064,
+  "timestamp": "2026-08-24T20:06:16Z",
+  "validation": {
+    "class_range": [
+      0,
+      15
+    ],
+    "counts": {
+      "test.txt": 73728,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "dsprites_ori",
+    "errors": [],
+    "label_max": 15,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 74728,
+    "unique_labels": 16,
+    "unique_source_ids": 74728,
+    "warnings": []
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "candidate_count": 2,
+  "candidates": [
+    {
+      "best_validation_accuracy_percent": 94.5,
+      "candidate_index": 0,
+      "configuration_hash": "c43799c16aaf12d4603aa550d00da734a74c7ff8af7c62a3fc0bf2716c91ffe6",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "c43799c16aaf12d4603aa550d00da734a74c7ff8af7c62a3fc0bf2716c91ffe6",
+        "dataset": "oxford_iiit_pet",
+        "drop_path": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.001,
+        "method": "lora",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora/candidate-0/job-1792440_32",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.3,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.001,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 5e-05
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 5e-05
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora/candidate-0/job-1792440_32",
+      "selection_epoch": 100,
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 90.5
+    },
+    {
+      "best_validation_accuracy_percent": 92.0,
+      "candidate_index": 1,
+      "configuration_hash": "25082a0651ef52e11d29af512eef66db0a02524d0c75cc58b85d51823c0a38e6",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "25082a0651ef52e11d29af512eef66db0a02524d0c75cc58b85d51823c0a38e6",
+        "dataset": "oxford_iiit_pet",
+        "drop_path": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.0001,
+        "method": "lora",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora/candidate-1/job-1792440_33",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.3,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.0001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.0
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora/candidate-1/job-1792440_33",
+      "selection_epoch": 100,
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 91.5
+    }
+  ],
+  "dataset": "oxford_iiit_pet",
+  "expanded_validation_search": false,
+  "method": "lora",
+  "selected_candidate_index": 1,
+  "selected_configuration_hash": "25082a0651ef52e11d29af512eef66db0a02524d0c75cc58b85d51823c0a38e6",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "25082a0651ef52e11d29af512eef66db0a02524d0c75cc58b85d51823c0a38e6",
+    "dataset": "oxford_iiit_pet",
+    "drop_path": 0.3,
+    "epochs": 100,
+    "learning_rate": 0.0001,
+    "method": "lora",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora/candidate-1/job-1792440_33",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.3,
+      "index": 1,
+      "label": "neighboring_historical_grid",
+      "learning_rate": 0.0001,
+      "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+      "weight_decay": 0.0
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.0
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_iiit_pet/lora/candidate-1/job-1792440_33",
+  "selected_validation_accuracy_percent": 91.5,
+  "selection_metric": "validation accuracy at the paper-fixed final epoch among training-stable candidates",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-28T15:19:43Z",
+  "training_stability_rejections": [],
+  "validation_only_ranking": [
+    1,
+    0
+  ]
+}

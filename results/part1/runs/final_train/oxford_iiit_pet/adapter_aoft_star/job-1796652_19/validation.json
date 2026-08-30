@@ -1,0 +1,30 @@
+{
+  "best_validation_accuracy": null,
+  "checkpoint_sha256": "17fad7e094936b41eda68bd8fe60188e751e24d6a586850d5936a8b433d89503",
+  "configuration_hash": "c7942b772ff6c2e18c452379c4a0db5b8ea6f23b4acd3694f881c5865fe92db7",
+  "dataset": "oxford_iiit_pet",
+  "epochs": 100,
+  "final_validation_accuracy": null,
+  "final_validation_loss": null,
+  "method": "adapter_aoft_star",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3318239232,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/oxford_iiit_pet/adapter_aoft_star/job-1796652_19",
+  "runtime_seconds": 438.18841560115106,
+  "stage": "final_train",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-28T16:12:31Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 95.3,
+    "final_train_loss": 0.45469696044921876,
+    "final_train_loss_limit": 1.3458649291992186,
+    "minimum_train_loss": 0.44862164306640623,
+    "peak_train_accuracy_percent": 96.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.7000000000000028,
+    "uses_validation_or_test_metrics": false
+  }
+}

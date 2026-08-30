@@ -107,7 +107,9 @@
       "status": "PASS"
     },
     {
-      "dependency_availability": {},
+      "dependency_availability": {
+        "cv2": true
+      },
       "feature_availability": {
         "image": true,
         "label": true
@@ -115,7 +117,9 @@
       "instantiated": true,
       "reason": null,
       "requested": "sun397/tfds:4.0.0",
-      "required_dependencies": [],
+      "required_dependencies": [
+        "cv2"
+      ],
       "required_features": [
         "image",
         "label"
@@ -251,7 +255,7 @@
       "status": "PASS"
     }
   ],
-  "data_dir": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources_legacy",
+  "data_dir": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/preflight",
   "download_and_prepare_called": false,
   "overall_status": "PASS",
   "python": "3.7.12",

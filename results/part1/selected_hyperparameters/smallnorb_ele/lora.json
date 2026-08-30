@@ -1,0 +1,106 @@
+{
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "configuration_hash": "bec167534b55903c19fbafda81d0a96089d82f5e3cb06c8d90c03ec9241b44d4",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "bec167534b55903c19fbafda81d0a96089d82f5e3cb06c8d90c03ec9241b44d4",
+        "dataset": "smallnorb_ele",
+        "drop_path": 0.2,
+        "epochs": 100,
+        "learning_rate": 0.005,
+        "method": "lora",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/smallnorb_ele/lora/candidate-0/job-1792739_128",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.2,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.005,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.0005
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0005
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/smallnorb_ele/lora/candidate-0/job-1792739_128",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 42.5
+    },
+    {
+      "candidate_index": 1,
+      "configuration_hash": "7e56bef2599a66a0ef9bf1d5523809d8299316bce644f0e6ae60244ec2fb45d9",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "7e56bef2599a66a0ef9bf1d5523809d8299316bce644f0e6ae60244ec2fb45d9",
+        "dataset": "smallnorb_ele",
+        "drop_path": 0.2,
+        "epochs": 100,
+        "learning_rate": 0.001,
+        "method": "lora",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/smallnorb_ele/lora/candidate-1/job-1792739_129",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.2,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.0
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/smallnorb_ele/lora/candidate-1/job-1792739_129",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 49.0
+    }
+  ],
+  "dataset": "smallnorb_ele",
+  "method": "lora",
+  "selected_candidate_index": 1,
+  "selected_configuration_hash": "7e56bef2599a66a0ef9bf1d5523809d8299316bce644f0e6ae60244ec2fb45d9",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "7e56bef2599a66a0ef9bf1d5523809d8299316bce644f0e6ae60244ec2fb45d9",
+    "dataset": "smallnorb_ele",
+    "drop_path": 0.2,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "method": "lora",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/smallnorb_ele/lora/candidate-1/job-1792739_129",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.2,
+      "index": 1,
+      "label": "neighboring_historical_grid",
+      "learning_rate": 0.001,
+      "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+      "weight_decay": 0.0
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.0
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/smallnorb_ele/lora/candidate-1/job-1792739_129",
+  "selected_validation_accuracy_percent": 49.0,
+  "selection_metric": "best validation accuracy among training-stable candidates",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-27T06:54:02Z",
+  "training_stability_rejections": [],
+  "validation_only_ranking": [
+    1,
+    0
+  ]
+}

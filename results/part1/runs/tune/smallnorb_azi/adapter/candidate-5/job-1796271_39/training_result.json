@@ -1,0 +1,32 @@
+{
+  "best_epoch": 13,
+  "best_validation_accuracy": 23.5,
+  "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/smallnorb_azi/adapter/candidate-5/job-1796271_39/trainable_checkpoint.pt",
+  "configuration_hash": "d750cd0bb73d9207575b65f49bc33a4d0ba2fb992bbb19c08286286bf83cc4f9",
+  "dataset": "smallnorb_azi",
+  "epochs": 100,
+  "final_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77",
+  "final_trainable_digest": "0f5cfa1363250e91441743431c271818239215f59cbae0279a3fcd62a01a9afe",
+  "gpu_type": "NVIDIA GeForce RTX 2080 Ti",
+  "head_parameters": 13842,
+  "initial_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77",
+  "initial_trainable_digest": "c0385682ba97037b200500edd2a9b1f658bfdcd2cfeb3d246c506eb53cb68681",
+  "method": "adapter",
+  "peak_gpu_memory_bytes": 3200117760,
+  "runtime_seconds": 385.26747946906835,
+  "stage": "tune",
+  "status": "PASS",
+  "step_diagnostic": {
+    "finite_forward": true,
+    "finite_gradients": true,
+    "first_step_nonzero_gradient_parameters": 2,
+    "head_changed": true,
+    "head_changed_after_first_step": true,
+    "peft_changed": true,
+    "peft_changed_after_first_step": false,
+    "steps_until_peft_change": 2
+  },
+  "timestamp": "2026-08-28T09:23:50Z",
+  "total_trainable_parameters": 170610,
+  "trainable_peft_parameters": 156768
+}

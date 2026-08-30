@@ -1,0 +1,15 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "f1062fd8db9d7b4844adf0ddfec866c5e28ab6a336278e6855c5c3c94c9992a9",
+  "dataset": "clevr_dist",
+  "drop_path": 0.0,
+  "epochs": 100,
+  "learning_rate": 0.0001,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/clevr_dist/adapter/candidate-5/job-1796271_27",
+  "seed": 42,
+  "stage": "tune",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0
+}

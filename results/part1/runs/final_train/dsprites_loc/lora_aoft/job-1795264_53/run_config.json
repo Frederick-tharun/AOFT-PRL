@@ -1,0 +1,18 @@
+{
+  "batch_size": 16,
+  "best_validation_accuracy": 85.0,
+  "configuration_hash": "13fc6ebe8c4d0acea8e4eaa6cfd01d0173734da0f05554ca00c0d6f108b65f87",
+  "dataset": "dsprites_loc",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "lora_aoft",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_loc/lora_aoft/job-1795264_53",
+  "seed": 42,
+  "selected_candidate_index": 0,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/dsprites_loc/lora_aoft.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0005
+}

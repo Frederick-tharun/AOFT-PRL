@@ -1,0 +1,29 @@
+ M REPRODUCTION_PROTOCOL.md
+ M results/vtab/legacy_builder_preflight.json
+ M scripts/preflight_vtab_builders.py
+ M scripts/prepare_vtab_data.py
+ M scripts/validate_vtab_data.py
+ M tests/test_table2_framework.py
+ M tests/test_vtab_data_pipeline.py
+?? AOFTDatasets/__pycache__/
+?? REPRODUCTION_PROTOCOL.md.orig
+?? model/__pycache__/
+?? part1_current_state_review.tar.gz
+?? part1_final_review.tar.gz
+?? results/part1/
+?? scripts/__pycache__/
+?? scripts/part1_config.py
+?? scripts/part1_config.py.orig
+?? scripts/part1_data.py
+?? scripts/part1_evaluate.py
+?? scripts/part1_evaluate.py.orig
+?? scripts/part1_train.py
+?? scripts/part1_utils.py
+?? scripts/part1_utils.py.orig
+?? scripts/run_part1.py
+?? scripts/run_part1.py.orig
+?? scripts/run_part1_data.sbatch
+?? scripts/run_part1_legacy_preflight.sbatch
+?? scripts/run_part1_training.sbatch
+?? tests/__pycache__/
+?? tests/test_table2_framework.py.orig

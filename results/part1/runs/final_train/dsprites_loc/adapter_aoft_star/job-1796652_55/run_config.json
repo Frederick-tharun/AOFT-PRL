@@ -1,0 +1,18 @@
+{
+  "batch_size": 16,
+  "best_validation_accuracy": 78.0,
+  "configuration_hash": "0760fb0898299b184e336f796b4155bf06c6bb65a645067994734cf48f3aa9b9",
+  "dataset": "dsprites_loc",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dsprites_loc/adapter_aoft_star/job-1796652_55",
+  "seed": 42,
+  "selected_candidate_index": 1,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/dsprites_loc/adapter_aoft_star.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0
+}

@@ -1,0 +1,16 @@
+{
+  "best_validation_accuracy": 28.0,
+  "checkpoint_sha256": "0844efe2f186f0311f74e1ab4726a4f2500f05769fdbe7bd73ee9bb5ce820da5",
+  "configuration_hash": "2817ced337deda47c206ba548447ffec54dcfac0ab33a11799e11bc3ce75d457",
+  "dataset": "clevr_count",
+  "epochs": 2,
+  "method": "lora_aoft",
+  "metric_rows": 2,
+  "peak_gpu_memory_bytes": 2084593152,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/clevr_count/lora_aoft/job-1792398_9",
+  "runtime_seconds": 16.654274311847985,
+  "stage": "pilot_tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-24T19:50:53Z"
+}

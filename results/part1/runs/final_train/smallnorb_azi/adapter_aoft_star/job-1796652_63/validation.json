@@ -1,0 +1,30 @@
+{
+  "best_validation_accuracy": null,
+  "checkpoint_sha256": "aefbab23bb05f651b6e5db6b7ffa9622c9a00fb0bd24c16eb31d3bce84ead6af",
+  "configuration_hash": "f923c74862c619ab5e898afd7c142c80c7ce2e2bda3222b31880d0dcc566ebf3",
+  "dataset": "smallnorb_azi",
+  "epochs": 100,
+  "final_validation_accuracy": null,
+  "final_validation_loss": null,
+  "method": "adapter_aoft_star",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3214908416,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/smallnorb_azi/adapter_aoft_star/job-1796652_63",
+  "runtime_seconds": 389.17951339809224,
+  "stage": "final_train",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-28T16:12:32Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 100.0,
+    "final_train_loss": 0.014100249886512756,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.013600114703178406,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}

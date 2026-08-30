@@ -1,0 +1,32 @@
+{
+  "best_epoch": 22,
+  "best_validation_accuracy": 88.5,
+  "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/cifar/lora_aoft/candidate-0/job-1792734_10/trainable_checkpoint.pt",
+  "configuration_hash": "eeee8df63452c899ff8aafa5abdc73c7b3a09faa2ac2be67f2a3302411a623e9",
+  "dataset": "cifar",
+  "epochs": 100,
+  "final_frozen_digest": "929ffc68cb0c4059d3fc5b63c283e5700e0cb822f2be85c0ee231748420eb547",
+  "final_trainable_digest": "f51c047a7536fd259e0c1d24b2c963552e56c343a0dd503f96d5ae63a62338c0",
+  "gpu_type": "NVIDIA GeForce RTX 3080",
+  "head_parameters": 76900,
+  "initial_frozen_digest": "929ffc68cb0c4059d3fc5b63c283e5700e0cb822f2be85c0ee231748420eb547",
+  "initial_trainable_digest": "07b59d649335f9e1c4a4fe13d74805dabdc42361e2521958bdb1ee8490945c9a",
+  "method": "lora_aoft",
+  "peak_gpu_memory_bytes": 3626359808,
+  "runtime_seconds": 996.2592038037255,
+  "stage": "tune",
+  "status": "PASS",
+  "step_diagnostic": {
+    "finite_forward": true,
+    "finite_gradients": true,
+    "first_step_nonzero_gradient_parameters": 2,
+    "head_changed": true,
+    "head_changed_after_first_step": true,
+    "peft_changed": true,
+    "peft_changed_after_first_step": false,
+    "steps_until_peft_change": 2
+  },
+  "timestamp": "2026-08-24T21:21:59Z",
+  "total_trainable_parameters": 113764,
+  "trainable_peft_parameters": 36864
+}

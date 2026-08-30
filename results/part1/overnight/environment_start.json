@@ -1,0 +1,14 @@
+{
+  "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/checkpoints/imagenet21k/ViT-B_16.npz",
+  "checkpoint_sha256": "ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d",
+  "data_root": "/home/woody/rlvl/rlvl177v/datasets/vtab",
+  "git_branch": "reproduction",
+  "git_commit": "9535247438238fcd36c5e18c65c01618a2da1ff9",
+  "hostname": "tinyx",
+  "legacy_environment": "/home/woody/rlvl/rlvl177v/envs/vtab-legacy",
+  "pytorch_environment": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv",
+  "slurm_job_id": null,
+  "slurm_node": null,
+  "source_root": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources",
+  "timestamp": "2026-08-24T18:19:59Z"
+}

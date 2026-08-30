@@ -1,0 +1,13 @@
+{
+  "completion_signal": "PART1_COMPLETE_WITH_EXTERNAL_BLOCKERS",
+  "datasets_ready": 16,
+  "external_blockers": {
+    "diabetic_retinopathy": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+    "dmlab": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
+    "resisc45": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight."
+  },
+  "final_experiments_complete": 64,
+  "pilot_complete": 12,
+  "timestamp": "2026-08-28T16:12:49Z",
+  "validation_status": "PASS_WITH_EXTERNAL_BLOCKERS"
+}

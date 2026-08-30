@@ -1,0 +1,107 @@
+{
+  "audit_scope": [
+    "cifar",
+    "kitti/lora"
+  ],
+  "blocking_systemic_bug_found": false,
+  "checkpoint": {
+    "expected_sha256": "ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d",
+    "observed_sha256": "ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d",
+    "path": "checkpoints/imagenet21k/ViT-B_16.npz",
+    "status": "PASS"
+  },
+  "cifar": {
+    "classification": "UNRESOLVED",
+    "conclusion": "All four reproduced accuracies are substantially above the printed paper cells. No shared implementation or data-protocol defect was proven, so the validated results are preserved.",
+    "dataset_audit": {
+      "builder": "cifar100:3.0.2",
+      "counts": {
+        "test": 10000,
+        "train800": 800,
+        "train800val200": 1000,
+        "val200": 200
+      },
+      "legacy_equivalence_evidence": "results/vtab/cifar_modern_vs_legacy.json",
+      "legacy_export_identical": true,
+      "split_expressions": {
+        "test": "test",
+        "train800": "train[:800]",
+        "train800val200": "train[:800]+train[45000:45200]",
+        "val200": "train[45000:45200]"
+      },
+      "status": "PASS"
+    },
+    "method_results": {
+      "adapter": {
+        "difference_points": 16.66,
+        "our_accuracy_percent": 85.86,
+        "paper_accuracy_percent": 69.2
+      },
+      "adapter_aoft_star": {
+        "difference_points": 10.68,
+        "our_accuracy_percent": 85.28,
+        "paper_accuracy_percent": 74.6
+      },
+      "lora": {
+        "difference_points": 19.09,
+        "our_accuracy_percent": 86.19,
+        "paper_accuracy_percent": 67.1
+      },
+      "lora_aoft": {
+        "difference_points": 10.6,
+        "our_accuracy_percent": 84.2,
+        "paper_accuracy_percent": 73.6
+      }
+    },
+    "protocol_checks": {
+      "augmentation": "PASS: simple_aug=false, matching the checked-in AOFT CIFAR configuration",
+      "checkpoint_identity": "PASS",
+      "epochs_and_warmup": "PASS: 100 epochs, 10 warmup epochs",
+      "final_training": "PASS: fresh model construction, train800val200, no validation checkpoint selection, one guarded final test evaluation",
+      "method_semantics": "PASS: frozen Table-2 definitions and expected PEFT counts",
+      "optimizer_scheduler": "PASS: AdamW with bias/norm no-decay groups and per-step warmup/cosine schedule",
+      "preprocessing": "PASS: bicubic resize 224, tensor conversion, mean/std 0.5",
+      "selection_provenance": "PASS: validation-only deterministic selection records and matching final hashes",
+      "zero_head": "PASS: head weight and bias are reset to zero after ImageNet-21K load"
+    }
+  },
+  "kitti_lora": {
+    "classification": "UNRESOLVED",
+    "conclusion": "The large LoRA-only test discrepancy is not explained by a proven split, label, reset, method, preprocessing, selection, hash, stability, or test-access defect. The existing result is preserved and no test-driven reselection is permitted.",
+    "dataset_audit": {
+      "builder": "kitti:3.2.0",
+      "class_mapping": "closest vehicle z-distance; vehicle types < 3; bins from thresholds [-100, 8, 20, 999] producing labels 0..3",
+      "counts": {
+        "test": 711,
+        "train800": 800,
+        "train800val200": 1000,
+        "val200": 200
+      },
+      "protocol_fingerprint": "82f21bea49eaeea997ce7b20cc098385cfecd03b479af4e32d29ffa050a337f2",
+      "split_expressions": {
+        "test": "test",
+        "train800": "train[:800]",
+        "train800val200": "train[:800]+validation[:200]",
+        "val200": "validation[:200]"
+      },
+      "status": "PASS",
+      "validation_evidence": "results/part1/data_validation/kitti.json"
+    },
+    "difference_points": -41.93178621659634,
+    "final_configuration_hash": "8932d0feeeec18bca3919915238cc9c11af793040d8a12aa819df05591a046e5",
+    "final_run": "results/part1/runs/final_train/kitti/lora/job-1792997_48",
+    "our_accuracy_percent": 36.56821378340366,
+    "paper_accuracy_percent": 78.5,
+    "protocol_checks": {
+      "checkpoint_identity": "PASS",
+      "final_reset": "PASS: fresh ViT construction from the pinned checkpoint with zero head",
+      "method_semantics": "PASS: Wq/Wv-only rank-8 LoRA with alpha 8",
+      "preprocessing": "PASS: bicubic resize 224, simple horizontal flip for training, tensor conversion, mean/std 0.5",
+      "selected_configuration_provenance": "PASS: validation-ranked candidate 1 from job-1792739_97; validation accuracy 83.0%; final hash matches selection",
+      "test_access": "PASS: one guarded access for the accepted configuration",
+      "training_stability": "PASS: peak train accuracy 95.0%, final train accuracy 94.2%, final train loss 0.1874668902158737"
+    }
+  },
+  "status": "PASS_NO_BLOCKING_SYSTEMIC_BUG",
+  "timestamp": "2026-08-27T06:58:10Z"
+}

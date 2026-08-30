@@ -1,0 +1,15 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "304e43f501e6cac004b70ad75fef9854c826ff260d8e41fa83f97bba17bee786",
+  "dataset": "clevr_dist",
+  "drop_path": 0.0,
+  "epochs": 100,
+  "learning_rate": 0.0001,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/clevr_dist/lora/candidate-5/job-1796271_23",
+  "seed": 42,
+  "stage": "tune",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0
+}

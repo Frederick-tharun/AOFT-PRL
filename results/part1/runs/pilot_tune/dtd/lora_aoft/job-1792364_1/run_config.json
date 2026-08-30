@@ -1,0 +1,15 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "bb9b7a078587ee3e2b81a2c310a0be4586344c469dae6a0077d835abe31366cc",
+  "dataset": "dtd",
+  "drop_path": 0.2,
+  "epochs": 2,
+  "learning_rate": 0.003,
+  "method": "lora_aoft",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/dtd/lora_aoft/job-1792364_1",
+  "seed": 42,
+  "stage": "pilot_tune",
+  "warmup_epochs": 1,
+  "weight_decay": 0.0005
+}

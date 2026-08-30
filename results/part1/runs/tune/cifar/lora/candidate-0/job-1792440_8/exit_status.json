@@ -1,0 +1,8 @@
+{
+  "error": "trainable gradient diagnostic failed",
+  "error_type": "FloatingPointError",
+  "exit_code": 1,
+  "status": "FAIL",
+  "timestamp": "2026-08-24T20:25:39Z",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py\", line 386, in main\n    result = train(args.config)\n             ^^^^^^^^^^^^^^^^^^\n  File \"/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py\", line 301, in train\n    training = _train_epoch(\n               ^^^^^^^^^^^^^\n  File \"/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py\", line 180, in _train_epoch\n    raise FloatingPointError(\"trainable gradient diagnostic failed\")\nFloatingPointError: trainable gradient diagnostic failed\n"
+}

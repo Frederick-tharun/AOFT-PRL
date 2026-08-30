@@ -1,0 +1,159 @@
+{
+  "datasets": [
+    {
+      "bytes": 761680324,
+      "category": "natural",
+      "dataset": "caltech101",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/caltech101",
+      "ready_files": true
+    },
+    {
+      "bytes": 24917358,
+      "category": "natural",
+      "dataset": "cifar",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/cifar",
+      "ready_files": true
+    },
+    {
+      "bytes": 1088750591,
+      "category": "natural",
+      "dataset": "dtd",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/dtd",
+      "ready_files": true
+    },
+    {
+      "bytes": 2934223905,
+      "category": "natural",
+      "dataset": "oxford_flowers102",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/oxford_flowers102",
+      "ready_files": true
+    },
+    {
+      "bytes": 1450087204,
+      "category": "natural",
+      "dataset": "oxford_iiit_pet",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/oxford_iiit_pet",
+      "ready_files": true
+    },
+    {
+      "bytes": 52546761,
+      "category": "natural",
+      "dataset": "svhn",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/svhn",
+      "ready_files": true
+    },
+    {
+      "bytes": 4093305913,
+      "category": "natural",
+      "dataset": "sun397",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/sun397",
+      "ready_files": true
+    },
+    {
+      "bytes": 783090991,
+      "category": "specialized",
+      "dataset": "patch_camelyon",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/patch_camelyon",
+      "ready_files": true
+    },
+    {
+      "bytes": 45027472,
+      "category": "specialized",
+      "dataset": "eurosat",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/eurosat",
+      "ready_files": true
+    },
+    {
+      "bytes": 0,
+      "category": "specialized",
+      "dataset": "resisc45",
+      "manual": true,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/resisc45",
+      "ready_files": false
+    },
+    {
+      "bytes": 0,
+      "category": "specialized",
+      "dataset": "diabetic_retinopathy",
+      "manual": true,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/diabetic_retinopathy",
+      "ready_files": false
+    },
+    {
+      "bytes": 5575558,
+      "category": "structured",
+      "dataset": "clevr_count",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/clevr_count",
+      "ready_files": true
+    },
+    {
+      "bytes": 5575627,
+      "category": "structured",
+      "dataset": "clevr_dist",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/clevr_dist",
+      "ready_files": true
+    },
+    {
+      "bytes": 0,
+      "category": "structured",
+      "dataset": "dmlab",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/dmlab",
+      "ready_files": false
+    },
+    {
+      "bytes": 1259526778,
+      "category": "structured",
+      "dataset": "kitti",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/kitti",
+      "ready_files": true
+    },
+    {
+      "bytes": 22023673,
+      "category": "structured",
+      "dataset": "dsprites_loc",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/dsprites_loc",
+      "ready_files": true
+    },
+    {
+      "bytes": 22024064,
+      "category": "structured",
+      "dataset": "dsprites_ori",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/dsprites_ori",
+      "ready_files": true
+    },
+    {
+      "bytes": 4112288,
+      "category": "structured",
+      "dataset": "smallnorb_azi",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/smallnorb_azi",
+      "ready_files": true
+    },
+    {
+      "bytes": 4099789,
+      "category": "structured",
+      "dataset": "smallnorb_ele",
+      "manual": false,
+      "path": "/home/woody/rlvl/rlvl177v/datasets/vtab/smallnorb_ele",
+      "ready_files": true
+    }
+  ],
+  "ready": 16,
+  "timestamp": "2026-08-27T06:58:43Z",
+  "total": 19
+}

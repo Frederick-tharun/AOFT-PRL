@@ -1,0 +1,16 @@
+{
+  "archive_mtime_ns": 1787598660046339649,
+  "archive_path": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/EuroSAT.zip",
+  "dataset": "eurosat",
+  "expected_sha256": "8ebea626349354c5328b142b96d0430e647051f26efc2dc974c843f25ecf70bd",
+  "expected_size_bytes": 94280567,
+  "observed_sha256": "8ebea626349354c5328b142b96d0430e647051f26efc2dc974c843f25ecf70bd",
+  "observed_size_bytes": 94280567,
+  "original_source_failure": "Pinned DFKI HTTP URL returned proxy HTTP 503; DFKI HTTPS timed out. The author-documented Zenodo v2 archive is not byte-identical.",
+  "reuse_status": "VERIFIED_REUSED",
+  "source_classification": "CHECKSUM_VERIFIED_IMMUTABLE_MIRROR",
+  "source_url": "https://huggingface.co/datasets/torchgeo/eurosat/resolve/c877bcd43f099cd0196738f714544e355477f3fd/EuroSAT.zip?download=true",
+  "status": "VERIFIED",
+  "timestamp": "2026-08-24T19:16:00Z",
+  "verified_at": "2026-08-24T19:11:00Z"
+}

@@ -1,0 +1,106 @@
+{
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "configuration_hash": "ac2c08e84f025c42a04604088c6d8157e819e47bf492d935d9d7556ceda17281",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "ac2c08e84f025c42a04604088c6d8157e819e47bf492d935d9d7556ceda17281",
+        "dataset": "clevr_dist",
+        "drop_path": 0.2,
+        "epochs": 100,
+        "learning_rate": 0.005,
+        "method": "lora_aoft",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/clevr_dist/lora_aoft/candidate-0/job-1792440_82",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.2,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.005,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.0005
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0005
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/clevr_dist/lora_aoft/candidate-0/job-1792440_82",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 64.5
+    },
+    {
+      "candidate_index": 1,
+      "configuration_hash": "a4bbe73914580305132e6c97d8468b83e136af12bbac82358b2fb409cbb464a7",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "a4bbe73914580305132e6c97d8468b83e136af12bbac82358b2fb409cbb464a7",
+        "dataset": "clevr_dist",
+        "drop_path": 0.2,
+        "epochs": 100,
+        "learning_rate": 0.001,
+        "method": "lora_aoft",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/clevr_dist/lora_aoft/candidate-1/job-1792440_83",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.2,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.0
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/clevr_dist/lora_aoft/candidate-1/job-1792440_83",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 59.5
+    }
+  ],
+  "dataset": "clevr_dist",
+  "method": "lora_aoft",
+  "selected_candidate_index": 0,
+  "selected_configuration_hash": "ac2c08e84f025c42a04604088c6d8157e819e47bf492d935d9d7556ceda17281",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "ac2c08e84f025c42a04604088c6d8157e819e47bf492d935d9d7556ceda17281",
+    "dataset": "clevr_dist",
+    "drop_path": 0.2,
+    "epochs": 100,
+    "learning_rate": 0.005,
+    "method": "lora_aoft",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/clevr_dist/lora_aoft/candidate-0/job-1792440_82",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.2,
+      "index": 0,
+      "label": "author_start",
+      "learning_rate": 0.005,
+      "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+      "weight_decay": 0.0005
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.0005
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/clevr_dist/lora_aoft/candidate-0/job-1792440_82",
+  "selected_validation_accuracy_percent": 64.5,
+  "selection_metric": "best validation accuracy among training-stable candidates",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-27T06:54:00Z",
+  "training_stability_rejections": [],
+  "validation_only_ranking": [
+    0,
+    1
+  ]
+}

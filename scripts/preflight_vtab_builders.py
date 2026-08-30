@@ -32,6 +32,7 @@ BUILDERS = (
 
 BUILDER_DEPENDENCIES = {
     "oxford_flowers102:2.1.1": ("scipy.io",),
+    "sun397/tfds:4.0.0": ("cv2",),
 }
 
 

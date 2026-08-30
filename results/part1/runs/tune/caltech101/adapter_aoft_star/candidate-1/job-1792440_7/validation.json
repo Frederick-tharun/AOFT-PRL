@@ -1,0 +1,30 @@
+{
+  "best_validation_accuracy": 96.5,
+  "checkpoint_sha256": "b42df55804509468bc852d295f46f53ef8754168bdb24dc62ec698c310981598",
+  "configuration_hash": "3452633768c5517d7f5f29b4f3ab4b002c5b27134471d7d66539bf1d362cf9db",
+  "dataset": "caltech101",
+  "epochs": 100,
+  "final_validation_accuracy": 96.5,
+  "final_validation_loss": 0.15238600015640258,
+  "method": "adapter_aoft_star",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3319042048,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/caltech101/adapter_aoft_star/candidate-1/job-1792440_7",
+  "runtime_seconds": 468.6211455813609,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-28T15:19:40Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 100.0,
+    "final_train_loss": 0.011911540031433106,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.01167931079864502,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}

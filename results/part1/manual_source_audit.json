@@ -1,0 +1,17 @@
+{
+  "records": [
+    {
+      "dataset": "resisc45",
+      "matches": [],
+      "required_action": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    },
+    {
+      "dataset": "diabetic_retinopathy",
+      "matches": [],
+      "required_action": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "status": "BLOCKED_EXTERNAL_INPUT"
+    }
+  ],
+  "timestamp": "2026-08-27T06:58:44Z"
+}

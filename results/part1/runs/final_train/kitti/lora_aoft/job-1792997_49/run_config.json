@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 85.0,
+  "configuration_hash": "1139894d9d317cbba82e26fac5144821a0cee0fc8e076efd8e5a1899e01f5712",
+  "dataset": "kitti",
+  "drop_path": 0.2,
+  "epochs": 100,
+  "learning_rate": 0.01,
+  "method": "lora_aoft",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/kitti/lora_aoft/job-1792997_49",
+  "seed": 42,
+  "selected_candidate_index": 0,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/kitti/lora_aoft.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0005
+}

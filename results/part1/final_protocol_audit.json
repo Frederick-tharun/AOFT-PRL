@@ -1,0 +1,506 @@
+{
+  "correction_evidence": {
+    "cifar_content_changed": false,
+    "hyperparameter_selections_changed": 21,
+    "new_scientific_tuning": "44/44 valid",
+    "pairs_reselected": 64,
+    "structured_label_audit": "PASS (7 tasks, 21 raw examples)",
+    "test_data_used_for_selection": false
+  },
+  "dimension_count": 45,
+  "dimensions": [
+    {
+      "dimension": "pretrained checkpoint",
+      "effect_on_result": "Critical shared representation",
+      "match_or_difference": "MATCH paper/backbone; stronger local identity",
+      "our_current_implementation": "ViT-B_16.npz SHA-256 ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d",
+      "paper": "ViT-B/16 pretrained on ImageNet-21K",
+      "required_action": "KEEP; revalidate checksum",
+      "upstream_aoft": "ViT-B_16.npz CLI default; no published checksum"
+    },
+    {
+      "dimension": "image resize",
+      "effect_on_result": "Shared preprocessing",
+      "match_or_difference": "MATCH",
+      "our_current_implementation": "same",
+      "paper": "VTAB directly resized to 224x224",
+      "required_action": "NONE",
+      "upstream_aoft": "Resize((224,224), interpolation=3)"
+    },
+    {
+      "dimension": "resize interpolation",
+      "effect_on_result": "Potential small shift",
+      "match_or_difference": "MATCH upstream; paper underspecified",
+      "our_current_implementation": "same code 3",
+      "paper": "NOT SPECIFIED",
+      "required_action": "KEEP upstream behavior",
+      "upstream_aoft": "PIL code 3 (bicubic)"
+    },
+    {
+      "dimension": "crop strategy",
+      "effect_on_result": "Shared preprocessing",
+      "match_or_difference": "MATCH",
+      "our_current_implementation": "No crop",
+      "paper": "Direct resize; no VTAB crop stated",
+      "required_action": "NONE",
+      "upstream_aoft": "No crop"
+    },
+    {
+      "dimension": "normalization",
+      "effect_on_result": "Material shared shift possible",
+      "match_or_difference": "MATCH upstream; VPT uses ImageNet mean/std",
+      "our_current_implementation": "same",
+      "paper": "NOT SPECIFIED",
+      "required_action": "KEEP AOFT upstream behavior; document VPT difference",
+      "upstream_aoft": "mean/std=(0.5,0.5,0.5)"
+    },
+    {
+      "dimension": "train augmentation",
+      "effect_on_result": "Dataset-shared effect",
+      "match_or_difference": "MATCH upstream; paper partial",
+      "our_current_implementation": "same flags from VTABConfig",
+      "paper": "Default VTAB settings; details not enumerated",
+      "required_action": "KEEP; do not infer stronger augmentation",
+      "upstream_aoft": "Per-dataset simple_aug random horizontal flip after resize"
+    },
+    {
+      "dimension": "validation transform",
+      "effect_on_result": "Validation ranking",
+      "match_or_difference": "MATCH upstream",
+      "our_current_implementation": "same",
+      "paper": "NOT SPECIFIED beyond resize",
+      "required_action": "NONE",
+      "upstream_aoft": "Bicubic resize, no flip, 0.5 normalization"
+    },
+    {
+      "dimension": "test transform",
+      "effect_on_result": "Final accuracy",
+      "match_or_difference": "MATCH upstream",
+      "our_current_implementation": "same",
+      "paper": "NOT SPECIFIED beyond resize",
+      "required_action": "NONE",
+      "upstream_aoft": "Bicubic resize, no flip, 0.5 normalization"
+    },
+    {
+      "dimension": "channel conversion",
+      "effect_on_result": "Can destroy structured signal",
+      "match_or_difference": "SEMANTIC MATCH VPT/AOFT",
+      "our_current_implementation": "RGB PNG; dSprites binary tiled/scaled 255; SmallNORB tiled",
+      "paper": "NOT SPECIFIED",
+      "required_action": "KEEP; semantic audit PASS",
+      "upstream_aoft": "PIL RGB"
+    },
+    {
+      "dimension": "training split",
+      "effect_on_result": "Core comparability",
+      "match_or_difference": "MATCH benchmark; current adds staging",
+      "our_current_implementation": "tune train800; final exact 800+200 union",
+      "paper": "1000 examples per VTAB task",
+      "required_action": "KEEP",
+      "upstream_aoft": "train800val200 in evaluate=True mode"
+    },
+    {
+      "dimension": "validation split",
+      "effect_on_result": "HP selection",
+      "match_or_difference": "DIFFER released AOFT; MATCH VPT",
+      "our_current_implementation": "Exact VPT val200 expressions",
+      "paper": "NOT SPECIFIED",
+      "required_action": "KEEP current",
+      "upstream_aoft": "Loader supports val200; released train script does not use it"
+    },
+    {
+      "dimension": "test split",
+      "effect_on_result": "Final metric",
+      "match_or_difference": "MATCH",
+      "our_current_implementation": "Pinned VPT test expressions",
+      "paper": "Official VTAB task test",
+      "required_action": "KEEP",
+      "upstream_aoft": "test.txt"
+    },
+    {
+      "dimension": "number of classes",
+      "effect_on_result": "Critical",
+      "match_or_difference": "MATCH",
+      "our_current_implementation": "Pinned registry; structured counts verified",
+      "paper": "19 canonical tasks",
+      "required_action": "KEEP",
+      "upstream_aoft": "VTABConfig counts"
+    },
+    {
+      "dimension": "task-specific target transformation",
+      "effect_on_result": "High priority",
+      "match_or_difference": "MATCH historical VPT",
+      "our_current_implementation": "Exact KMnP/vpt formulas and TFDS pins",
+      "paper": "Task names only; formulas not printed",
+      "required_action": "KEEP; structured audit PASS",
+      "upstream_aoft": "Pre-exported labels; formulas absent"
+    },
+    {
+      "dimension": "optimizer",
+      "effect_on_result": "Optimization",
+      "match_or_difference": "MATCH",
+      "our_current_implementation": "torch.optim.AdamW",
+      "paper": "AdamW",
+      "required_action": "NONE",
+      "upstream_aoft": "torch.optim.AdamW"
+    },
+    {
+      "dimension": "optimizer parameter groups",
+      "effect_on_result": "Regularization",
+      "match_or_difference": "MATCH upstream",
+      "our_current_implementation": "same for trainable parameters",
+      "paper": "NOT SPECIFIED",
+      "required_action": "KEEP",
+      "upstream_aoft": "bias/norm no decay; others decay"
+    },
+    {
+      "dimension": "learning rate",
+      "effect_on_result": "Likely material",
+      "match_or_difference": "CORRECTED; validation-only expanded coverage",
+      "our_current_implementation": "Validation-only author start plus one neighbor, expanded with a frozen original-grid subset for 11 audited negative-gap pairs",
+      "paper": "NOT SPECIFIED",
+      "required_action": "COMPLETE; see scientific_tuning_plan and scientific_reselection",
+      "upstream_aoft": "Author per-dataset values"
+    },
+    {
+      "dimension": "learning-rate scheduler",
+      "effect_on_result": "Small/moderate",
+      "match_or_difference": "Both cosine; granularity differs and paper underspecified",
+      "our_current_implementation": "Cosine per optimizer step",
+      "paper": "Cosine",
+      "required_action": "DOCUMENT; no global change without paper evidence",
+      "upstream_aoft": "timm cosine; epoch step"
+    },
+    {
+      "dimension": "warmup",
+      "effect_on_result": "Early optimization",
+      "match_or_difference": "MATCH upstream duration",
+      "our_current_implementation": "same duration/endpoints, per-step",
+      "paper": "NOT SPECIFIED in paper text",
+      "required_action": "KEEP",
+      "upstream_aoft": "10 epochs, warmup_lr=1e-7"
+    },
+    {
+      "dimension": "weight decay",
+      "effect_on_result": "Material",
+      "match_or_difference": "CORRECTED; expanded where scientifically justified",
+      "our_current_implementation": "Validation-only candidates plus frozen expanded original-grid subset for 11 audited pairs; bias/norm zero",
+      "paper": "NOT SPECIFIED",
+      "required_action": "COMPLETE",
+      "upstream_aoft": "Author per-dataset; bias/norm zero"
+    },
+    {
+      "dimension": "batch size",
+      "effect_on_result": "Gradient noise",
+      "match_or_difference": "MATCH upstream and audited expansion",
+      "our_current_implementation": "Author values retained generally; batch 32 fixed for the frozen 44-run scientific expansion",
+      "paper": "NOT SPECIFIED",
+      "required_action": "COMPLETE",
+      "upstream_aoft": "Author 16/32"
+    },
+    {
+      "dimension": "gradient accumulation",
+      "effect_on_result": "None",
+      "match_or_difference": "EFFECTIVE MATCH",
+      "our_current_implementation": "None",
+      "paper": "NOT SPECIFIED",
+      "required_action": "NONE",
+      "upstream_aoft": "Argument says 2 but loop does not accumulate"
+    },
+    {
+      "dimension": "AMP behavior",
+      "effect_on_result": "Numerical variance",
+      "match_or_difference": "MATCH intent",
+      "our_current_implementation": "autocast + GradScaler and finite checks",
+      "paper": "NOT SPECIFIED",
+      "required_action": "KEEP",
+      "upstream_aoft": "autocast + NativeScaler"
+    },
+    {
+      "dimension": "loss function",
+      "effect_on_result": "Optimization",
+      "match_or_difference": "MATCH",
+      "our_current_implementation": "cross_entropy; no smoothing",
+      "paper": "NOT SPECIFIED",
+      "required_action": "KEEP",
+      "upstream_aoft": "CrossEntropyLoss; no smoothing"
+    },
+    {
+      "dimension": "dropout",
+      "effect_on_result": "Regularization",
+      "match_or_difference": "MATCH upstream",
+      "our_current_implementation": "same",
+      "paper": "NOT SPECIFIED",
+      "required_action": "KEEP",
+      "upstream_aoft": "MLP dropout 0.1; attention 0"
+    },
+    {
+      "dimension": "drop_path regularization",
+      "effect_on_result": "Material",
+      "match_or_difference": "MATCH upstream; nonstandard name",
+      "our_current_implementation": "same behavior/values",
+      "paper": "NOT SPECIFIED",
+      "required_action": "KEEP semantics; search lower grid values",
+      "upstream_aoft": "VTABConfig; linearly increasing nn.Dropout on residual branches"
+    },
+    {
+      "dimension": "epochs",
+      "effect_on_result": "Material",
+      "match_or_difference": "MATCH paper; upstream ambiguity",
+      "our_current_implementation": "exactly 100",
+      "paper": "100",
+      "required_action": "KEEP paper-fixed 100",
+      "upstream_aoft": "parser 100; scheduler return can include cooldown depending unpinned timm"
+    },
+    {
+      "dimension": "classifier-head initialization",
+      "effect_on_result": "Material early training",
+      "match_or_difference": "MATCH upstream",
+      "our_current_implementation": "same, validated",
+      "paper": "NOT SPECIFIED",
+      "required_action": "KEEP",
+      "upstream_aoft": "zero weight/bias"
+    },
+    {
+      "dimension": "PEFT initialization",
+      "effect_on_result": "Early optimization",
+      "match_or_difference": "PARTIAL assumptions documented",
+      "our_current_implementation": "LoRA A random/B zero; Adapter down random/up zero; AOFT q zero",
+      "paper": "NOT fully specified",
+      "required_action": "KEEP absent primary contrary evidence",
+      "upstream_aoft": "AOFT q zero; lambda normal/uniform; baselines unreleased"
+    },
+    {
+      "dimension": "LoRA rank",
+      "effect_on_result": "Capacity",
+      "match_or_difference": "MATCH upstream/intended",
+      "our_current_implementation": "rank 8",
+      "paper": "Implied by Table setup",
+      "required_action": "KEEP",
+      "upstream_aoft": "shape=8"
+    },
+    {
+      "dimension": "LoRA scaling",
+      "effect_on_result": "Method-specific",
+      "match_or_difference": "ASSUMPTION",
+      "our_current_implementation": "alpha=8/rank=8; unstarred no lambda",
+      "paper": "NOT SPECIFIED",
+      "required_action": "KEEP intended semantics",
+      "upstream_aoft": "No vanilla release; AOFT shown"
+    },
+    {
+      "dimension": "adapted layers",
+      "effect_on_result": "Large effect",
+      "match_or_difference": "MATCH paper; DIFFER release",
+      "our_current_implementation": "Q,V only",
+      "paper": "Eq.6/figure: Wq and Wv",
+      "required_action": "KEEP paper/intended semantics",
+      "upstream_aoft": "released code adapts Q,V,FC1,FC2"
+    },
+    {
+      "dimension": "adapter location",
+      "effect_on_result": "Large effect",
+      "match_or_difference": "MATCH intended; DIFFER release",
+      "our_current_implementation": "one FFN-side per block",
+      "paper": "Intended Table-2 count supports one FFN-side; general figure also shows MHA+FFN",
+      "required_action": "KEEP specified primary semantics",
+      "upstream_aoft": "released file has MHA and FFN adapters"
+    },
+    {
+      "dimension": "adapter non-linearity",
+      "effect_on_result": "Method-specific",
+      "match_or_difference": "MATCH intended interpretation",
+      "our_current_implementation": "vanilla GELU; AOFT* linear",
+      "paper": "Vanilla exact activation unspecified; AOFT Eq.7 linear",
+      "required_action": "KEEP",
+      "upstream_aoft": "released AOFT linear; no vanilla release"
+    },
+    {
+      "dimension": "AOFT equation",
+      "effect_on_result": "Large effect",
+      "match_or_difference": "MATCH paper; DIFFER release",
+      "our_current_implementation": "literal paper equations",
+      "paper": "Eq.5/6/7",
+      "required_action": "KEEP paper",
+      "upstream_aoft": "released algebra differs"
+    },
+    {
+      "dimension": "AOFT denominator",
+      "effect_on_result": "Material",
+      "match_or_difference": "MATCH paper; DIFFER release",
+      "our_current_implementation": "1+q0 with singularity guard",
+      "paper": "1+q0",
+      "required_action": "KEEP paper",
+      "upstream_aoft": "released uses factor based on (1+q0)^2+1"
+    },
+    {
+      "dimension": "AOFT lambda/star semantics",
+      "effect_on_result": "Critical identity",
+      "match_or_difference": "MATCH paper/intended",
+      "our_current_implementation": "explicit unstarred LoRA+AOFT and starred Adapter+AOFT*",
+      "paper": "Unstarred no lambda; star scales down columns",
+      "required_action": "KEEP",
+      "upstream_aoft": "released shown variants define q_lambda"
+    },
+    {
+      "dimension": "random seed behavior",
+      "effect_on_result": "Run variance",
+      "match_or_difference": "MATCH upstream",
+      "our_current_implementation": "seed 42 deterministic",
+      "paper": "NOT SPECIFIED",
+      "required_action": "KEEP; report single-seed limitation",
+      "upstream_aoft": "seed 42"
+    },
+    {
+      "dimension": "checkpoint selection",
+      "effect_on_result": "Proven unstable HP selection",
+      "match_or_difference": "MATCH fixed final objective and historical VPT selection semantics",
+      "our_current_implementation": "Tuning ranks epoch-100 validation; final reset trains exactly 100 epochs",
+      "paper": "NOT SPECIFIED; 100-epoch results",
+      "required_action": "COMPLETE; selector corrected and 64 pairs reselected without test data",
+      "upstream_aoft": "evaluates test every epoch and saves max test"
+    },
+    {
+      "dimension": "final retraining behavior",
+      "effect_on_result": "Core validity",
+      "match_or_difference": "Current is leakage-free",
+      "our_current_implementation": "reset pretrained; train1000; test once",
+      "paper": "NOT SPECIFIED beyond 100 epochs",
+      "required_action": "KEEP firewall",
+      "upstream_aoft": "train1000; test every epoch"
+    },
+    {
+      "dimension": "normalization of accuracy",
+      "effect_on_result": "Metric scale",
+      "match_or_difference": "MATCH",
+      "our_current_implementation": "100*correct/examples",
+      "paper": "Percent top-1",
+      "required_action": "KEEP",
+      "upstream_aoft": "top-1 percent"
+    },
+    {
+      "dimension": "data leakage prevention",
+      "effect_on_result": "Paper-code comparability limit",
+      "match_or_difference": "INTENTIONAL DIFFERENCE",
+      "our_current_implementation": "zero tuning test opens; one final open per config",
+      "paper": "NOT DISCUSSED",
+      "required_action": "KEEP firewall; document limitation",
+      "upstream_aoft": "test every epoch and max-test selection"
+    },
+    {
+      "dimension": "hyperparameter selection metric",
+      "effect_on_result": "Material for KITTI/CLEVR",
+      "match_or_difference": "MATCH fixed final objective and historical VPT",
+      "our_current_implementation": "Epoch-100 val200 accuracy with deterministic lower-index tie break; zero test use",
+      "paper": "NOT SPECIFIED",
+      "required_action": "COMPLETE",
+      "upstream_aoft": "Author configs; VPT ranks final validation epoch"
+    },
+    {
+      "dimension": "final seed count",
+      "effect_on_result": "Variance",
+      "match_or_difference": "MATCH upstream; differs VPT five-run workflow",
+      "our_current_implementation": "one seed 42",
+      "paper": "NOT SPECIFIED",
+      "required_action": "REPORT; no test-driven seed choice",
+      "upstream_aoft": "one seed 42"
+    },
+    {
+      "dimension": "CIFAR source identity",
+      "effect_on_result": "Auditability only",
+      "match_or_difference": "CONTENT AND PINNED METADATA MATCH",
+      "our_current_implementation": "Schema-2 manifest/provenance materialized from the pixel-identical legacy proof; examples and labels unchanged",
+      "paper": "CIFAR-100 VTAB",
+      "required_action": "COMPLETE; strict validator PASS",
+      "upstream_aoft": "pre-exported list"
+    }
+  ],
+  "findings": [
+    {
+      "action": "No reference-value change.",
+      "finding": "Table-2 group means are correctly excluded; per-task reference mappings are correct.",
+      "id": "F1",
+      "severity": "CORRECTED_HYPOTHESIS"
+    },
+    {
+      "action": "No label-code change.",
+      "finding": "Seven structured target mappings are exact on 21 raw TFDS examples and exported labels.",
+      "id": "F2",
+      "severity": "PASS"
+    },
+    {
+      "action": "Complete: 21 legitimate selection changes recorded with zero test use.",
+      "finding": "Transient-best validation selection was replaced by paper-fixed epoch-100 validation selection across all 64 runnable pairs.",
+      "id": "F3",
+      "severity": "CORRECTED"
+    },
+    {
+      "action": "Complete: 44/44 stable, finite, test-free tuning runs validated.",
+      "finding": "The reduced search was expanded with a frozen 44-run original-grid subset for 11 negative-gap pairs.",
+      "id": "F4",
+      "severity": "CORRECTED"
+    },
+    {
+      "action": "Do not emulate leakage.",
+      "finding": "Released AOFT selects maximum test accuracy across epochs.",
+      "id": "F5",
+      "severity": "LIMITATION"
+    },
+    {
+      "action": "Complete: strict validator passes; no examples or labels changed.",
+      "finding": "CIFAR schema-2 provenance was restored from the independently verified pixel-identical legacy proof.",
+      "id": "F6",
+      "severity": "CORRECTED"
+    }
+  ],
+  "paper_reference_mapping": {
+    "group_mean_columns_excluded": true,
+    "per_dataset_values_changed": false,
+    "status": "PASS"
+  },
+  "reference_priority": [
+    "paper",
+    "official AOFT",
+    "historical VPT/task_adaptation",
+    "documented assumptions"
+  ],
+  "sources_reviewed": [
+    {
+      "reviewed": "methods, settings, Table 2",
+      "type": "paper",
+      "url": "https://arxiv.org/html/2507.13260"
+    },
+    {
+      "commit": "2ffd89c",
+      "reviewed": "training, data, config, LoRA/Adapter files",
+      "type": "official_code",
+      "url": "https://github.com/CalliopeYang/AOFT"
+    },
+    {
+      "commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567",
+      "reviewed": "structured tasks, preprocessing, tuning",
+      "type": "historical_vpt",
+      "url": "https://github.com/KMnP/vpt"
+    },
+    {
+      "commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+      "type": "task_adaptation",
+      "url": "https://github.com/google-research/task_adaptation"
+    },
+    {
+      "paths": [
+        "REPRODUCTION_PROTOCOL.md",
+        "scripts/part1_config.py",
+        "scripts/part1_data.py",
+        "scripts/part1_train.py",
+        "scripts/part1_evaluate.py",
+        "model/table2_layers.py",
+        "model/vit_table2.py",
+        "model/vtab_methods.py"
+      ],
+      "type": "local"
+    }
+  ],
+  "status": "PASS",
+  "timestamp": "2026-08-28T16:07:14Z"
+}

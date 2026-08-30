@@ -1,0 +1,264 @@
+{
+  "after": {
+    "cells_total": 64,
+    "cells_within_five": 51,
+    "maximum_absolute_gap": 19.090000000000003,
+    "mean_absolute_gap": 3.3738161519491787,
+    "median_absolute_gap": 2.0044794347237627
+  },
+  "author_configuration_recovery": "PASS: exact public per-dataset V-PETL commands and AOFT configs recovered",
+  "before": {
+    "cells_total": 64,
+    "cells_within_five": 51,
+    "maximum_absolute_gap": 19.090000000000003,
+    "mean_absolute_gap": 3.3738161519491787,
+    "median_absolute_gap": 2.0044794347237627
+  },
+  "canonical_package_reason": "No scientifically valid corrected final run exists",
+  "canonical_package_regenerated": false,
+  "cifar_dataset_identity": "PASS: CIFAR-100, 100 classes, exact train800/val200/union/test source IDs, labels, and pixel hashes",
+  "classification_legend": {
+    "A": "shared dataset/protocol mismatch",
+    "B": "method-specific implementation mismatch",
+    "C": "insufficient validation search",
+    "D": "stochastic variance",
+    "E": "unresolved"
+  },
+  "created_utc": "2026-08-30T18:30:43Z",
+  "failing_cells": [
+    {
+      "absolute_gap": 19.090000000000003,
+      "accuracy": 86.19,
+      "classification": [
+        "A",
+        "B"
+      ],
+      "dataset": "cifar",
+      "disposition": "V-PETL_REFERENCE_PROTOCOL_NOT_LEAKAGE_FREE",
+      "method": "lora",
+      "new_config_hash": "d4cca43f210ccb2484c5ae4db2269aeb67fe8b1b94a822592e694d17c89a0a8a",
+      "new_run_id": "job-1792780_4",
+      "paper_accuracy": 67.1,
+      "root_cause": "NO_FINAL_RERUN_REQUIRED_AFTER_PROTOCOL_AUDIT",
+      "signed_gap": 19.090000000000003,
+      "within_5_points": "False"
+    },
+    {
+      "absolute_gap": 16.659999999999997,
+      "accuracy": 85.86,
+      "classification": [
+        "A",
+        "B"
+      ],
+      "dataset": "cifar",
+      "disposition": "V-PETL_REFERENCE_PROTOCOL_NOT_LEAKAGE_FREE",
+      "method": "adapter",
+      "new_config_hash": "4f4f9b2b0610d61b33cd1aa76f2f87ea487daa30f36ff13a11093dd9fede1502",
+      "new_run_id": "job-1792780_6",
+      "paper_accuracy": 69.2,
+      "root_cause": "NO_FINAL_RERUN_REQUIRED_AFTER_PROTOCOL_AUDIT",
+      "signed_gap": 16.659999999999997,
+      "within_5_points": "False"
+    },
+    {
+      "absolute_gap": 11.370000000000005,
+      "accuracy": 84.97,
+      "classification": [
+        "B",
+        "E"
+      ],
+      "dataset": "cifar",
+      "disposition": "PUBLIC_AOFT_TABLE2_VARIANT_NOT_IDENTIFIABLE",
+      "method": "lora_aoft",
+      "new_config_hash": "eeee8df63452c899ff8aafa5abdc73c7b3a09faa2ac2be67f2a3302411a623e9",
+      "new_run_id": "job-1796652_5",
+      "paper_accuracy": 73.6,
+      "root_cause": "FINAL_EPOCH_VALIDATION_SELECTION_CORRECTION",
+      "signed_gap": 11.370000000000005,
+      "within_5_points": "False"
+    },
+    {
+      "absolute_gap": 10.680000000000007,
+      "accuracy": 85.28,
+      "classification": [
+        "B",
+        "E"
+      ],
+      "dataset": "cifar",
+      "disposition": "PUBLIC_AOFT_TABLE2_VARIANT_NOT_IDENTIFIABLE",
+      "method": "adapter_aoft_star",
+      "new_config_hash": "4e193e075e5b2144e89b7eef00a15e722f0dfad0b50f43b82595963d588a6d01",
+      "new_run_id": "job-1792780_7",
+      "paper_accuracy": 74.6,
+      "root_cause": "NO_FINAL_RERUN_REQUIRED_AFTER_PROTOCOL_AUDIT",
+      "signed_gap": 10.680000000000007,
+      "within_5_points": "False"
+    },
+    {
+      "absolute_gap": 10.586666666666659,
+      "accuracy": 68.21333333333334,
+      "classification": [
+        "B",
+        "E"
+      ],
+      "dataset": "clevr_count",
+      "disposition": "PUBLIC_AOFT_TABLE2_VARIANT_NOT_IDENTIFIABLE",
+      "method": "adapter_aoft_star",
+      "new_config_hash": "fe4f2156b24895a33df874d17da8a02b4e366afceac7e8cf869a540e67d84a38",
+      "new_run_id": "job-1796652_39",
+      "paper_accuracy": 78.8,
+      "root_cause": "EXPANDED_VALIDATION_SEARCH_AND_FINAL_EPOCH_SELECTION",
+      "signed_gap": -10.586666666666659,
+      "within_5_points": "False"
+    },
+    {
+      "absolute_gap": 9.975726996527769,
+      "accuracy": 85.67572699652777,
+      "classification": [
+        "A",
+        "B"
+      ],
+      "dataset": "dsprites_loc",
+      "disposition": "V-PETL_REFERENCE_PROTOCOL_NOT_LEAKAGE_FREE",
+      "method": "lora",
+      "new_config_hash": "08eeeca751bc7fe76b3ef187c20a3ce5b1b6a242b7c144409ad0831b43bd7ec6",
+      "new_run_id": "job-1795264_52",
+      "paper_accuracy": 75.7,
+      "root_cause": "NO_FINAL_RERUN_REQUIRED_AFTER_PROTOCOL_AUDIT",
+      "signed_gap": 9.975726996527769,
+      "within_5_points": "False"
+    },
+    {
+      "absolute_gap": 7.486666666666665,
+      "accuracy": 57.81333333333333,
+      "classification": [
+        "A",
+        "B"
+      ],
+      "dataset": "clevr_dist",
+      "disposition": "V-PETL_REFERENCE_PROTOCOL_NOT_LEAKAGE_FREE",
+      "method": "adapter",
+      "new_config_hash": "515172d83f15b5d10033e5b9a2e1355ad1f6b29a3312f36673968ea42062c7d4",
+      "new_run_id": "job-1796652_42",
+      "paper_accuracy": 65.3,
+      "root_cause": "EXPANDED_VALIDATION_SEARCH_AND_FINAL_EPOCH_SELECTION",
+      "signed_gap": -7.486666666666665,
+      "within_5_points": "False"
+    },
+    {
+      "absolute_gap": 7.382716049382715,
+      "accuracy": 51.382716049382715,
+      "classification": [
+        "A",
+        "B"
+      ],
+      "dataset": "smallnorb_ele",
+      "disposition": "V-PETL_REFERENCE_PROTOCOL_NOT_LEAKAGE_FREE",
+      "method": "lora",
+      "new_config_hash": "7e56bef2599a66a0ef9bf1d5523809d8299316bce644f0e6ae60244ec2fb45d9",
+      "new_run_id": "job-1795264_64",
+      "paper_accuracy": 44.0,
+      "root_cause": "NO_FINAL_RERUN_REQUIRED_AFTER_PROTOCOL_AUDIT",
+      "signed_gap": 7.382716049382715,
+      "within_5_points": "False"
+    },
+    {
+      "absolute_gap": 7.006666666666668,
+      "accuracy": 62.193333333333335,
+      "classification": [
+        "A",
+        "B"
+      ],
+      "dataset": "clevr_dist",
+      "disposition": "V-PETL_REFERENCE_PROTOCOL_NOT_LEAKAGE_FREE",
+      "method": "lora",
+      "new_config_hash": "0388eb2b7c6de4bc6c5574538c605a71ae34dcf2bae02076148ab0329caa72d1",
+      "new_run_id": "job-1796652_40",
+      "paper_accuracy": 69.2,
+      "root_cause": "EXPANDED_VALIDATION_SEARCH_AND_FINAL_EPOCH_SELECTION",
+      "signed_gap": -7.006666666666668,
+      "within_5_points": "False"
+    },
+    {
+      "absolute_gap": 6.169238281250003,
+      "accuracy": 80.96923828125,
+      "classification": [
+        "A",
+        "B"
+      ],
+      "dataset": "dsprites_loc",
+      "disposition": "V-PETL_REFERENCE_PROTOCOL_NOT_LEAKAGE_FREE",
+      "method": "adapter",
+      "new_config_hash": "b1184f241c2881452bd07e55fb311b910c7220ded6f79ea6105cbb48d354c259",
+      "new_run_id": "job-1796652_54",
+      "paper_accuracy": 74.8,
+      "root_cause": "FINAL_EPOCH_VALIDATION_SELECTION_CORRECTION",
+      "signed_gap": 6.169238281250003,
+      "within_5_points": "False"
+    },
+    {
+      "absolute_gap": 6.166666666666664,
+      "accuracy": 56.333333333333336,
+      "classification": [
+        "B",
+        "E"
+      ],
+      "dataset": "clevr_dist",
+      "disposition": "PUBLIC_AOFT_TABLE2_VARIANT_NOT_IDENTIFIABLE",
+      "method": "adapter_aoft_star",
+      "new_config_hash": "3f264511147eca31acfcf0ea5ff7acdd24eb6add69bde8ff3d249c0354834e26",
+      "new_run_id": "job-1796652_43",
+      "paper_accuracy": 62.5,
+      "root_cause": "EXPANDED_VALIDATION_SEARCH_AND_FINAL_EPOCH_SELECTION",
+      "signed_gap": -6.166666666666664,
+      "within_5_points": "False"
+    },
+    {
+      "absolute_gap": 6.02000000000001,
+      "accuracy": 76.88,
+      "classification": [
+        "A",
+        "B"
+      ],
+      "dataset": "clevr_count",
+      "disposition": "V-PETL_REFERENCE_PROTOCOL_NOT_LEAKAGE_FREE",
+      "method": "lora",
+      "new_config_hash": "77d6f159531771d837eb02a7a5eeadecd93ce2ba9f74d99c215a5ed422e0b32d",
+      "new_run_id": "job-1796652_36",
+      "paper_accuracy": 82.9,
+      "root_cause": "EXPANDED_VALIDATION_SEARCH_AND_FINAL_EPOCH_SELECTION",
+      "signed_gap": -6.02000000000001,
+      "within_5_points": "False"
+    },
+    {
+      "absolute_gap": 5.876898871527779,
+      "accuracy": 54.37689887152778,
+      "classification": [
+        "A",
+        "B"
+      ],
+      "dataset": "dsprites_ori",
+      "disposition": "V-PETL_REFERENCE_PROTOCOL_NOT_LEAKAGE_FREE",
+      "method": "adapter",
+      "new_config_hash": "a52d353ac03e083aa883b9ebe5b7fe72328dface0b95df1a8b668d4c49e13c06",
+      "new_run_id": "job-1795264_58",
+      "paper_accuracy": 48.5,
+      "root_cause": "NO_FINAL_RERUN_REQUIRED_AFTER_PROTOCOL_AUDIT",
+      "signed_gap": 5.876898871527779,
+      "within_5_points": "False"
+    }
+  ],
+  "method_identifiability_blocker": "Released AOFT method code is not the clean Table-2 equation/placement interpretation, and public paper/repository material does not uniquely map variants to cells",
+  "new_gpu_runs": [],
+  "new_test_accesses": 0,
+  "preprocessing": "PASS for released AOFT: 40/40 exact; V-PETL and historical VPT intentionally differ",
+  "sources": [
+    "https://arxiv.org/html/2507.13260v1",
+    "https://github.com/CalliopeYang/AOFT/tree/2ffd89c0ce9c89f0449143bbc2920fa637c54a2b",
+    "https://github.com/synbol/Parameter-Efficient-Transfer-Learning-Benchmark/tree/c188fad2930fa2d1c07a8a64848427fd24ce6006",
+    "https://github.com/KMnP/vpt/tree/4410440ec1b489f24f66b9fad3d9b10ff3443567"
+  ],
+  "status": "PASS_WITH_SCIENTIFIC_IDENTIFIABILITY_BLOCKERS",
+  "structured_semantics": "PASS: 250/250 exact raw -> VPT -> current -> exported class comparisons",
+  "test_selection_blocker": "Both released training stacks select maximum test accuracy; exact replay is prohibited and val200 replacement is an undocumented hybrid"
+}

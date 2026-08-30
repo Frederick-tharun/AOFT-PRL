@@ -1,0 +1,16 @@
+{
+  "best_validation_accuracy": 65.5,
+  "checkpoint_sha256": "0f527891df0946ef5e9b6d9ee2be2fb2e6605c1069ab939178f8cb59b8daa0df",
+  "configuration_hash": "34ef6743942bd9a78588e2e1c036d133102ef48185e564f5421fdb9102214309",
+  "dataset": "eurosat",
+  "epochs": 2,
+  "method": "lora_aoft",
+  "metric_rows": 2,
+  "peak_gpu_memory_bytes": 3625248256,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/eurosat/lora_aoft/job-1792368_5",
+  "runtime_seconds": 11.377756563015282,
+  "stage": "pilot_tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-24T19:23:04Z"
+}

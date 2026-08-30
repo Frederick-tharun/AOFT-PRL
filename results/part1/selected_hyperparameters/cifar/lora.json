@@ -1,0 +1,101 @@
+{
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "configuration_hash": "d4cca43f210ccb2484c5ae4db2269aeb67fe8b1b94a822592e694d17c89a0a8a",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "d4cca43f210ccb2484c5ae4db2269aeb67fe8b1b94a822592e694d17c89a0a8a",
+        "dataset": "cifar",
+        "drop_path": 0.5,
+        "epochs": 100,
+        "learning_rate": 0.01,
+        "method": "lora",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/cifar/lora/candidate-0/job-1792734_8",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.5,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.01,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.5
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.5
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/cifar/lora/candidate-0/job-1792734_8",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 90.0
+    },
+    {
+      "candidate_index": 1,
+      "configuration_hash": "055629e5eb5307778f6fae238834081967003e0a36c52ccdbe558ac9c863356c",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "055629e5eb5307778f6fae238834081967003e0a36c52ccdbe558ac9c863356c",
+        "dataset": "cifar",
+        "drop_path": 0.5,
+        "epochs": 100,
+        "learning_rate": 0.005,
+        "method": "lora",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/cifar/lora/candidate-1/job-1792734_9",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.5,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.005,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.05
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.05
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/cifar/lora/candidate-1/job-1792734_9",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 85.0
+    }
+  ],
+  "dataset": "cifar",
+  "method": "lora",
+  "selected_candidate_index": 0,
+  "selected_configuration_hash": "d4cca43f210ccb2484c5ae4db2269aeb67fe8b1b94a822592e694d17c89a0a8a",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "d4cca43f210ccb2484c5ae4db2269aeb67fe8b1b94a822592e694d17c89a0a8a",
+    "dataset": "cifar",
+    "drop_path": 0.5,
+    "epochs": 100,
+    "learning_rate": 0.01,
+    "method": "lora",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/cifar/lora/candidate-0/job-1792734_8",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.5,
+      "index": 0,
+      "label": "author_start",
+      "learning_rate": 0.01,
+      "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+      "weight_decay": 0.5
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.5
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/cifar/lora/candidate-0/job-1792734_8",
+  "selected_validation_accuracy_percent": 90.0,
+  "selection_metric": "best validation accuracy on val200.txt",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-24T21:05:28Z"
+}

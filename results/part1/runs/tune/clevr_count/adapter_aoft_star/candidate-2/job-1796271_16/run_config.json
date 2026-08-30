@@ -1,0 +1,15 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "e0f27c2c976a0ec00176d2607ac599b35fe2a6f8d8bbf9981b3d49f4916a9183",
+  "dataset": "clevr_count",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "adapter_aoft_star",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/clevr_count/adapter_aoft_star/candidate-2/job-1796271_16",
+  "seed": 42,
+  "stage": "tune",
+  "warmup_epochs": 10,
+  "weight_decay": 0.001
+}

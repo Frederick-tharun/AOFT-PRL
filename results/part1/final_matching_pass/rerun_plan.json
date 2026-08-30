@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-08-30T18:30:43Z",
+  "decision": "Do not submit GPU work or regenerate canonical results.",
+  "new_test_accesses": 0,
+  "planned_gpu_runs": [],
+  "reason": "The recovered exact public protocols use repeated test evaluation and test-max selection. A validation-only substitute would be an undocumented hybrid. AOFT variant-to-row mapping is additionally underdetermined.",
+  "rejected_actions": [
+    {
+      "action": "Replay V-PETL --eval True",
+      "reason": "opens test during training and selects test maximum"
+    },
+    {
+      "action": "Replay AOFT train_vtab.py",
+      "reason": "evaluates test every epoch and selects test maximum"
+    },
+    {
+      "action": "Use validation with otherwise V-PETL settings",
+      "reason": "scientifically clean but not the published executable protocol; cannot replace Table-2 provenance"
+    },
+    {
+      "action": "Expand grid to lower CIFAR accuracy",
+      "reason": "would tune toward the already-seen test discrepancy"
+    },
+    {
+      "action": "Run seed search",
+      "reason": "protocol/method mismatch is unresolved; seed selection cannot repair it"
+    }
+  ],
+  "status": "NO_SCIENTIFICALLY_VALID_RERUNS",
+  "submitted_slurm_ids": [],
+  "targeted_cells": 13
+}

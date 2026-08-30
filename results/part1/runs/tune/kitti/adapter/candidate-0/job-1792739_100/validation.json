@@ -1,0 +1,30 @@
+{
+  "best_validation_accuracy": 81.0,
+  "checkpoint_sha256": "ca99d6472500ead935d55d6736cb37bd57dfd510df6a15117ae3e2c99526c6c5",
+  "configuration_hash": "fbe005f8f355bfc07970118a49139bca57c40ddcf1fedb818f7fa312deba9ff2",
+  "dataset": "kitti",
+  "epochs": 100,
+  "final_validation_accuracy": 70.0,
+  "final_validation_loss": 1.6639853477478028,
+  "method": "adapter",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3299969024,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/adapter/candidate-0/job-1792739_100",
+  "runtime_seconds": 738.4107892159373,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-28T15:19:42Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 100.0,
+    "final_train_loss": 0.0015314857661724091,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.0009237703680992127,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "best_validation_accuracy": 99.5,
+  "checkpoint_sha256": "ada14726394e1405b2109cf9095172d89a93c0550c46bea1b25f6f42cd23ce0d",
+  "configuration_hash": "953b22f324831d8cdc90ac703a12558075b072518be056bc4871b96a989cabed",
+  "dataset": "oxford_flowers102",
+  "epochs": 100,
+  "final_validation_accuracy": 99.5,
+  "final_validation_loss": 0.015560245513916016,
+  "method": "lora_aoft",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3626384384,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/oxford_flowers102/lora_aoft/candidate-1/job-1792440_27",
+  "runtime_seconds": 582.2440243349411,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-28T15:19:42Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 100.0,
+    "final_train_loss": 0.009423012733459473,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.009322261810302735,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}

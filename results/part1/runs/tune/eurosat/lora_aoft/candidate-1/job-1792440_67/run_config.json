@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "beeebfff742781145483e222b7e73732ee2b0bcc0ca5065da7a0c1b52cdff499",
+  "dataset": "eurosat",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.0001,
+  "method": "lora_aoft",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/eurosat/lora_aoft/candidate-1/job-1792440_67",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.1,
+    "index": 1,
+    "label": "neighboring_historical_grid",
+    "learning_rate": 0.0001,
+    "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+    "weight_decay": 0.001
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 0.001
+}

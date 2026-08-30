@@ -1,0 +1,169 @@
+{
+  "actual_tfds_version": "4.0.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "sun397",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 21750,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 397,
+  "counts": {
+    "test": 21750,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "sun397",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [
+    "t/track/outdoor/sun_aophkoiosslinihb.jpg"
+  ],
+  "exclusion_log": [
+    {
+      "action": "EXCLUDED_EXACT_SOURCE",
+      "configured_source": "t/track/outdoor/sun_aophkoiosslinihb.jpg",
+      "native_value": "t/track/outdoor/sun_aophkoiosslinihb.jpg",
+      "source_position": "train:UPSTREAM_EXCLUDED_BEFORE_DECODE",
+      "split": "builder_train"
+    }
+  ],
+  "historical_builder_split_counts": {
+    "test": 21750,
+    "train": 76128,
+    "validation": 10875
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "5fef0c451af591848d6c9d77e1128cdfc15a225626ae57236d2851ddf315f075",
+  "requested_tfds_builder": "sun397/tfds:4.0.0",
+  "source_acquisition": {
+    "archive_mtime_ns": 1787600389123909399,
+    "archive_path": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/SUN397.tar.gz",
+    "dataset": "sun397",
+    "expected_sha256": "f404130965a7ad77bed5ececc71e720ab50f3cc1e1bb257257610d38f3b928ec",
+    "expected_size_bytes": 39077296924,
+    "mode": "VERIFIED_LOCAL_ARCHIVE",
+    "observed_sha256": "f404130965a7ad77bed5ececc71e720ab50f3cc1e1bb257257610d38f3b928ec",
+    "observed_size_bytes": 39077296924,
+    "original_source_failure": "Official Princeton SUN397.tar.gz and Partitions.zip now redirect to official paths returning HTTP 404.",
+    "source_classification": "CHECKSUM_VERIFIED_IMMUTABLE_MIRROR",
+    "source_url": "https://huggingface.co/datasets/Veiiaj3dad/CLIP-Prompt-learning-sun397/resolve/d459eb43d8525c240a1142d83938eee51a86e215/SUN397.tar.gz?download=true",
+    "status": "VERIFIED",
+    "verified_at": "2026-08-24T19:41:38Z"
+  },
+  "split_expressions": {
+    "test": "test",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+validation[:200]",
+    "val200": "validation[:200]"
+  },
+  "status": "PASS",
+  "storage_bytes": 4093305913,
+  "timestamp": "2026-08-24T22:16:43Z",
+  "validation": {
+    "class_range": [
+      0,
+      396
+    ],
+    "counts": {
+      "test.txt": 21750,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "sun397",
+    "errors": [],
+    "label_max": 396,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 22750,
+    "unique_labels": 397,
+    "unique_source_ids": 22750,
+    "warnings": []
+  }
+}

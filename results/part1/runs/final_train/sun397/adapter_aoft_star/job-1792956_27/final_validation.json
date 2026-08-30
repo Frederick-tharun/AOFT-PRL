@@ -1,0 +1,39 @@
+{
+  "configuration_hash": "db7aa933764905c57b52d1eed04114595085fbf14fd8f3d0c9e345960cc2d096",
+  "dataset": "sun397",
+  "final_test_accuracy": 57.839080459770116,
+  "matching_test_accesses": 1,
+  "method": "adapter_aoft_star",
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/adapter_aoft_star/job-1792956_27",
+  "status": "PASS",
+  "test_examples": 21750,
+  "timestamp": "2026-08-27T06:54:50Z",
+  "training_validation": {
+    "best_validation_accuracy": null,
+    "checkpoint_sha256": "80c26a31ddeceb5b5b0730f5586879e112fd89ce0d195056135c3e941d2740c6",
+    "configuration_hash": "db7aa933764905c57b52d1eed04114595085fbf14fd8f3d0c9e345960cc2d096",
+    "dataset": "sun397",
+    "epochs": 100,
+    "method": "adapter_aoft_star",
+    "metric_rows": 100,
+    "peak_gpu_memory_bytes": 3326200832,
+    "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/sun397/adapter_aoft_star/job-1792956_27",
+    "runtime_seconds": 441.2262450326234,
+    "stage": "final_train",
+    "status": "PASS",
+    "test_accessed": false,
+    "timestamp": "2026-08-27T06:54:50Z",
+    "training_curve_stability": {
+      "catastrophic_training_collapse": false,
+      "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+      "final_train_accuracy_percent": 99.9,
+      "final_train_loss": 0.04383308219909668,
+      "final_train_loss_limit": 1.0,
+      "minimum_train_loss": 0.043423004150390625,
+      "peak_train_accuracy_percent": 100.0,
+      "status": "PASS",
+      "train_accuracy_drop_points": 0.09999999999999432,
+      "uses_validation_or_test_metrics": false
+    }
+  }
+}

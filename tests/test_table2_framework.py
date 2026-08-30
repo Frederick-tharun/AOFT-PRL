@@ -1,6 +1,9 @@
 from __future__ import annotations
 
 import gc
+import inspect
+import json
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -39,6 +42,36 @@ from model.vit_table2 import (
     Block,
     VisionTransformerTable2,
 )
+from scripts.part1_config import (
+    AUTOMATIC_DATASETS,
+    DATASETS,
+    EXPECTED_PEFT_PARAMETERS,
+    FINAL_TRAIN_MAX_ACCURACY_DROP_POINTS,
+    FINAL_TRAIN_MAX_LOSS_INCREASE_FACTOR,
+    FINAL_TRAIN_MIN_COLLAPSE_LOSS,
+    PAPER_TABLE2_DATASET_ORDER,
+    PAPER_TABLE2_PRINTED_MEAN_TOTAL,
+    PAPER_TABLE2_RECALCULATED_MEAN_TOTAL,
+    PAPER_TABLE2_VALUES,
+    TrainingRunConfig,
+    tuning_candidate,
+)
+from scripts.part1_data import SPLIT_FOR_STAGE, TestAccessViolation, build_dataset
+from scripts.part1_evaluate import (
+    _test_access_summary,
+    _validated_final_results,
+    build_table2_rows,
+)
+from scripts.run_part1 import (
+    _validated_stability_rejection,
+    select_tuning,
+)
+from scripts.part1_train import (
+    _assert_gradient_safety,
+    _learning_rate,
+    _optimizer_groups,
+)
+from scripts.part1_utils import assess_training_curve_stability, config_hash
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -113,6 +146,30 @@ class LayerTests(unittest.TestCase):
 
 
 class AOFTInitializationAndGradientTests(unittest.TestCase):
+    def test_gradient_safety_allows_late_zero_gradient_only(self) -> None:
+        _assert_gradient_safety(
+            finite_gradients=True,
+            nonzero_gradient_parameters=0,
+            require_initial=False,
+        )
+        _assert_gradient_safety(
+            finite_gradients=False,
+            nonzero_gradient_parameters=1,
+            require_initial=False,
+        )
+        with self.assertRaisesRegex(FloatingPointError, "initial trainable"):
+            _assert_gradient_safety(
+                finite_gradients=True,
+                nonzero_gradient_parameters=0,
+                require_initial=True,
+            )
+        with self.assertRaisesRegex(FloatingPointError, "non-finite initial"):
+            _assert_gradient_safety(
+                finite_gradients=False,
+                nonzero_gradient_parameters=1,
+                require_initial=True,
+            )
+
     def _exercise(self, module, update_fn) -> None:
         parameters = tuple(module.peft_parameters())
         optimizer = torch.optim.SGD(parameters, lr=1e-3)
@@ -553,6 +610,380 @@ class CheckpointForwardAndGradientTests(unittest.TestCase):
                     all(parameter.grad is None for parameter in frozen_parameters)
                 )
                 self._dispose(model)
+
+
+class Part1PipelineRegressionTests(unittest.TestCase):
+    def test_table2_aggregation_preserves_missing_cells_and_recomputes_difference(
+        self,
+    ) -> None:
+        rows = build_table2_rows(
+            {("dtd", "lora"): {"final_test_accuracy": 70.0}}
+        )
+        self.assertEqual(len(rows), 19)
+        dtd = next(row for row in rows if row["dataset"] == "dtd")
+        self.assertAlmostEqual(dtd["difference_lora"], 70.0 - 69.4)
+        self.assertFalse(dtd["over_5_points_lora"])
+        self.assertIsNone(dtd["our_adapter"])
+        self.assertIsNone(dtd["difference_adapter"])
+        self.assertIsNone(dtd["over_5_points_adapter"])
+
+    def _config(self, stage: str) -> TrainingRunConfig:
+        return TrainingRunConfig(
+            dataset="clevr_count",
+            method="adapter_aoft_star",
+            stage=stage,
+            output_dir="/tmp/not-used-by-unit-test",
+            epochs=100,
+            warmup_epochs=10,
+            learning_rate=0.001,
+            weight_decay=0.0005,
+            drop_path=0.5,
+            batch_size=16,
+            seed=42,
+            num_workers=0,
+        )
+
+    def test_central_registry_and_author_defaults_are_valid(self) -> None:
+        self.assertEqual(len(DATASETS), 19)
+        self.assertEqual(set(EXPECTED_PEFT_PARAMETERS), set(PRIMARY_METHODS))
+        for dataset in DATASETS.values():
+            with self.subTest(dataset=dataset.name):
+                run = TrainingRunConfig(
+                    dataset=dataset.name,
+                    method="lora",
+                    stage="tune",
+                    output_dir="/tmp/not-used-by-unit-test",
+                    learning_rate=dataset.learning_rate,
+                    weight_decay=dataset.weight_decay,
+                    drop_path=dataset.drop_path,
+                    batch_size=dataset.batch_size,
+                )
+            run.validate()
+
+    def test_reduced_tuning_candidates_are_explicit_and_validation_scoped(self) -> None:
+        self.assertEqual(len(AUTOMATIC_DATASETS), 17)
+        for dataset in AUTOMATIC_DATASETS:
+            author = tuning_candidate(dataset, 0)
+            historical = tuning_candidate(dataset, 1)
+            self.assertEqual(author["label"], "author_start")
+            self.assertEqual(historical["label"], "neighboring_historical_grid")
+            self.assertIn(historical["learning_rate"], (0.2, 0.1, 0.05, 0.01, 0.005, 0.001, 0.0001))
+            self.assertIn(historical["weight_decay"], (0.05, 0.01, 0.005, 0.001, 0.0))
+            self.assertNotEqual(
+                (author["learning_rate"], author["weight_decay"]),
+                (historical["learning_rate"], historical["weight_decay"]),
+            )
+
+    def test_fixed_epoch_selection_metric_is_recorded_by_validator(self) -> None:
+        source = inspect.getsource(select_tuning)
+        self.assertIn('"final_validation_accuracy"', source)
+        self.assertNotIn(
+            'validation_accuracy = chosen_attempt["validation"].get(\n'
+            '            "best_validation_accuracy"',
+            source,
+        )
+        self.assertIn("paper-fixed final epoch", source)
+
+    def test_paper_table2_primary_rows_are_complete_and_auditable(self) -> None:
+        self.assertEqual(set(PAPER_TABLE2_DATASET_ORDER), set(DATASETS))
+        self.assertEqual(set(PAPER_TABLE2_VALUES), set(EXPECTED_PEFT_PARAMETERS))
+        expected_recalculated_means = {
+            "adapter": 71.4,
+            "adapter_aoft_star": 72.4,
+            "lora": 72.3,
+            "lora_aoft": 72.9,
+        }
+        for method, values in PAPER_TABLE2_VALUES.items():
+            self.assertEqual(tuple(values), PAPER_TABLE2_DATASET_ORDER)
+            observed_mean = sum(values.values()) / len(values)
+            self.assertAlmostEqual(
+                observed_mean,
+                expected_recalculated_means[method],
+                places=1,
+            )
+        self.assertEqual(
+            PAPER_TABLE2_RECALCULATED_MEAN_TOTAL,
+            expected_recalculated_means,
+        )
+        self.assertEqual(PAPER_TABLE2_PRINTED_MEAN_TOTAL["adapter_aoft_star"], 72.7)
+
+    def test_tune_and_final_scientific_hashes_ignore_stage_and_output_path(self) -> None:
+        tune = self._config("tune")
+        final = TrainingRunConfig(
+            **dict(
+                tune.__dict__,
+                stage="final_train",
+                output_dir="/tmp/a-different-run-directory",
+            )
+        )
+        self.assertEqual(
+            config_hash(tune.scientific_mapping()),
+            config_hash(final.scientific_mapping()),
+        )
+
+    def test_test_split_is_inaccessible_without_final_method_and_hash(self) -> None:
+        self.assertEqual(SPLIT_FOR_STAGE["tune_train"], "train800.txt")
+        self.assertEqual(SPLIT_FOR_STAGE["tune_validation"], "val200.txt")
+        self.assertEqual(SPLIT_FOR_STAGE["final_train"], "train800val200.txt")
+        self.assertNotIn("test", SPLIT_FOR_STAGE["tune_train"])
+        self.assertNotIn("test", SPLIT_FOR_STAGE["tune_validation"])
+        with tempfile.TemporaryDirectory() as temporary:
+            task_root = Path(temporary) / "dtd"
+            task_root.mkdir()
+            (task_root / "test.txt").write_text("", encoding="utf-8")
+            with self.assertRaises(TestAccessViolation):
+                build_dataset(
+                    "dtd",
+                    "final_evaluation",
+                    data_root=Path(temporary),
+                    final_config_hash="frozen-hash",
+                )
+
+    def test_linear_warmup_and_cosine_schedule_boundaries(self) -> None:
+        self.assertAlmostEqual(_learning_rate(1.0, 0, 100, 10), 1e-7)
+        self.assertAlmostEqual(_learning_rate(1.0, 9, 100, 10), 1.0)
+        self.assertAlmostEqual(_learning_rate(1.0, 10, 100, 10), 1.0)
+        self.assertAlmostEqual(_learning_rate(1.0, 100, 100, 10), 1e-8)
+    def test_adamw_groups_exclude_bias_and_norm_from_weight_decay(self) -> None:
+        class TinyModel(nn.Module):
+            def __init__(self) -> None:
+                super().__init__()
+                self.projection = nn.Linear(3, 2)
+                self.norm = nn.LayerNorm(2)
+
+        model = TinyModel()
+        groups = _optimizer_groups(model, learning_rate=0.01, weight_decay=0.05)
+        self.assertEqual([group["weight_decay"] for group in groups], [0.05, 0.0])
+        decay_ids = {id(parameter) for parameter in groups[0]["params"]}
+        no_decay_ids = {id(parameter) for parameter in groups[1]["params"]}
+        self.assertIn(id(model.projection.weight), decay_ids)
+        self.assertIn(id(model.projection.bias), no_decay_ids)
+        self.assertIn(id(model.norm.weight), no_decay_ids)
+        self.assertIn(id(model.norm.bias), no_decay_ids)
+
+    def test_live_trainer_uses_validated_adamw_groups(self) -> None:
+        from scripts.part1_train import train
+
+        source = inspect.getsource(train)
+        self.assertIn(
+            "_optimizer_groups(model, run.learning_rate, run.weight_decay)",
+            source,
+        )
+
+
+
+
+    def test_superseded_valid_final_is_preserved_but_not_aggregated(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            method_root = root / "final_train" / "svhn" / "lora"
+            selection_root = root / "selections"
+            (selection_root / "svhn").mkdir(parents=True)
+            (selection_root / "svhn" / "lora.json").write_text(
+                json.dumps({"selected_configuration_hash": "current-hash"}),
+                encoding="utf-8",
+            )
+            for name, config_hash, accuracy in (
+                ("job-a-old", "old-hash", 80.0),
+                ("job-b-current", "current-hash", 84.0),
+            ):
+                run_dir = method_root / name
+                run_dir.mkdir(parents=True)
+                result = {
+                    "status": "PASS",
+                    "dataset": "svhn",
+                    "method": "lora",
+                    "configuration_hash": config_hash,
+                    "final_test_accuracy": accuracy,
+                }
+                (run_dir / "final_result.json").write_text(
+                    json.dumps(result), encoding="utf-8"
+                )
+                (run_dir / "final_validation.json").write_text(
+                    json.dumps({
+                        "status": "PASS",
+                        "configuration_hash": config_hash,
+                        "final_test_accuracy": accuracy,
+                    }),
+                    encoding="utf-8",
+                )
+                (run_dir / "validation.json").write_text(
+                    json.dumps({"status": "PASS"}), encoding="utf-8"
+                )
+                (run_dir / "metrics.jsonl").write_text(
+                    json.dumps({
+                        "train_accuracy_percent": 90.0,
+                        "train_loss": 0.2,
+                    }) + "\n",
+                    encoding="utf-8",
+                )
+
+            results, statuses, errors = _validated_final_results(
+                root, selection_root=selection_root
+            )
+
+        self.assertEqual(errors, [])
+        self.assertEqual(
+            results[("svhn", "lora")]["configuration_hash"], "current-hash"
+        )
+        status = next(
+            item for item in statuses
+            if item["dataset"] == "svhn" and item["method"] == "lora"
+        )
+        self.assertEqual(
+            [item["classification"] for item in status["attempts"]],
+            ["SUPERSEDED_VALID_FINAL", "VALID_FINAL"],
+        )
+        self.assertEqual(
+            status["attempts"][0]["reason"],
+            "CURRENT_VALIDATION_SELECTED_CONFIGURATION_CHANGED",
+        )
+
+    def test_rejected_final_attempt_is_audited_but_not_aggregated(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            method_root = (
+                Path(temporary) / "final_train" / "svhn" / "lora"
+            )
+            valid = method_root / "job-valid"
+            rejected = method_root / "job-rejected"
+            valid.mkdir(parents=True)
+            rejected.mkdir(parents=True)
+
+            valid_result = {
+                "status": "PASS",
+                "dataset": "svhn",
+                "method": "lora",
+                "configuration_hash": "accepted-hash",
+                "final_test_accuracy": 84.61,
+            }
+            rejected_result = dict(
+                valid_result,
+                configuration_hash="rejected-hash",
+                final_test_accuracy=19.69,
+            )
+            for run_dir, result, training_status, rows in (
+                (
+                    valid,
+                    valid_result,
+                    "PASS",
+                    [
+                        {"train_accuracy_percent": 80.0, "train_loss": 0.5},
+                        {"train_accuracy_percent": 95.0, "train_loss": 0.1},
+                    ],
+                ),
+                (
+                    rejected,
+                    rejected_result,
+                    "FAIL",
+                    [
+                        {"train_accuracy_percent": 91.8, "train_loss": 0.259},
+                        {"train_accuracy_percent": 20.7, "train_loss": 2.209},
+                    ],
+                ),
+            ):
+                (run_dir / "final_result.json").write_text(
+                    json.dumps(result), encoding="utf-8"
+                )
+                (run_dir / "final_validation.json").write_text(
+                    json.dumps(
+                        {
+                            "status": "PASS",
+                            "configuration_hash": result["configuration_hash"],
+                            "final_test_accuracy": result["final_test_accuracy"],
+                        }
+                    ),
+                    encoding="utf-8",
+                )
+                (run_dir / "validation.json").write_text(
+                    json.dumps({"status": training_status}), encoding="utf-8"
+                )
+                (run_dir / "metrics.jsonl").write_text(
+                    "".join(json.dumps(row) + "\n" for row in rows),
+                    encoding="utf-8",
+                )
+
+            results, statuses, errors = _validated_final_results(
+                Path(temporary)
+            )
+        self.assertEqual(errors, [])
+        self.assertEqual(
+            results[("svhn", "lora")]["final_test_accuracy"], 84.61
+        )
+        status = next(
+            item
+            for item in statuses
+            if item["dataset"] == "svhn" and item["method"] == "lora"
+        )
+        self.assertEqual(status["status"], "PASS")
+        self.assertEqual(
+            [item["classification"] for item in status["attempts"]],
+            ["FAILED_FINAL_ATTEMPT", "VALID_FINAL"],
+        )
+        self.assertEqual(
+            status["attempts"][0]["reason"],
+            "CATASTROPHIC_FINAL_TRAINING_COLLAPSE",
+        )
+
+    def test_final_training_collapse_gate_uses_training_metrics_only(self) -> None:
+        stable = assess_training_curve_stability(
+            [
+                {"train_accuracy_percent": 20.0, "train_loss": 2.2},
+                {"train_accuracy_percent": 98.0, "train_loss": 0.02},
+                {"train_accuracy_percent": 97.0, "train_loss": 0.03},
+            ],
+            stage="final_train",
+            max_accuracy_drop_points=FINAL_TRAIN_MAX_ACCURACY_DROP_POINTS,
+            max_loss_increase_factor=FINAL_TRAIN_MAX_LOSS_INCREASE_FACTOR,
+            minimum_collapse_loss=FINAL_TRAIN_MIN_COLLAPSE_LOSS,
+        )
+        collapsed = assess_training_curve_stability(
+            [
+                {"train_accuracy_percent": 91.8, "train_loss": 0.259},
+                {"train_accuracy_percent": 20.7, "train_loss": 2.209},
+            ],
+            stage="final_train",
+            max_accuracy_drop_points=FINAL_TRAIN_MAX_ACCURACY_DROP_POINTS,
+            max_loss_increase_factor=FINAL_TRAIN_MAX_LOSS_INCREASE_FACTOR,
+            minimum_collapse_loss=FINAL_TRAIN_MIN_COLLAPSE_LOSS,
+        )
+        same_curve_in_tuning = assess_training_curve_stability(
+            [
+                {"train_accuracy_percent": 91.8, "train_loss": 0.259},
+                {"train_accuracy_percent": 20.7, "train_loss": 2.209},
+            ],
+            stage="tune",
+            max_accuracy_drop_points=FINAL_TRAIN_MAX_ACCURACY_DROP_POINTS,
+            max_loss_increase_factor=FINAL_TRAIN_MAX_LOSS_INCREASE_FACTOR,
+            minimum_collapse_loss=FINAL_TRAIN_MIN_COLLAPSE_LOSS,
+        )
+        self.assertEqual(stable["status"], "PASS")
+        self.assertEqual(collapsed["status"], "FAIL")
+        self.assertTrue(collapsed["catastrophic_training_collapse"])
+        self.assertFalse(collapsed["uses_validation_or_test_metrics"])
+        with tempfile.TemporaryDirectory() as temporary:
+            evidence_path = Path(temporary) / "validation.json"
+            evidence_path.write_text(
+                json.dumps({
+                    "dataset": "svhn",
+                    "method": "lora",
+                    "stage": "final_train",
+                    "configuration_hash": "candidate-zero-hash",
+                    "status": "FAIL",
+                    "training_curve_stability": collapsed,
+                }),
+                encoding="utf-8",
+            )
+            rejection = _validated_stability_rejection(
+                "svhn",
+                "lora",
+                {
+                    "candidate_index": 0,
+                    "configuration_hash": "candidate-zero-hash",
+                    "validation_accuracy_percent": 90.5,
+                },
+                evidence_path,
+            )
+        self.assertEqual(same_curve_in_tuning["status"], "PASS")
 
 
 if __name__ == "__main__":

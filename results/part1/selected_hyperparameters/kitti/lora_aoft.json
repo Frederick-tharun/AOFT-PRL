@@ -1,0 +1,101 @@
+{
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "configuration_hash": "1139894d9d317cbba82e26fac5144821a0cee0fc8e076efd8e5a1899e01f5712",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "1139894d9d317cbba82e26fac5144821a0cee0fc8e076efd8e5a1899e01f5712",
+        "dataset": "kitti",
+        "drop_path": 0.2,
+        "epochs": 100,
+        "learning_rate": 0.01,
+        "method": "lora_aoft",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora_aoft/candidate-0/job-1792739_98",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.2,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.01,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.0005
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0005
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora_aoft/candidate-0/job-1792739_98",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 85.0
+    },
+    {
+      "candidate_index": 1,
+      "configuration_hash": "0527573a9c4713f6d790a14efc7e1e9b3696b203cb1dc48f2dabb75f9b5660e2",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "0527573a9c4713f6d790a14efc7e1e9b3696b203cb1dc48f2dabb75f9b5660e2",
+        "dataset": "kitti",
+        "drop_path": 0.2,
+        "epochs": 100,
+        "learning_rate": 0.005,
+        "method": "lora_aoft",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora_aoft/candidate-1/job-1792739_99",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.2,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.005,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.0
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora_aoft/candidate-1/job-1792739_99",
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 83.5
+    }
+  ],
+  "dataset": "kitti",
+  "method": "lora_aoft",
+  "selected_candidate_index": 0,
+  "selected_configuration_hash": "1139894d9d317cbba82e26fac5144821a0cee0fc8e076efd8e5a1899e01f5712",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "1139894d9d317cbba82e26fac5144821a0cee0fc8e076efd8e5a1899e01f5712",
+    "dataset": "kitti",
+    "drop_path": 0.2,
+    "epochs": 100,
+    "learning_rate": 0.01,
+    "method": "lora_aoft",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora_aoft/candidate-0/job-1792739_98",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.2,
+      "index": 0,
+      "label": "author_start",
+      "learning_rate": 0.01,
+      "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+      "weight_decay": 0.0005
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.0005
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora_aoft/candidate-0/job-1792739_98",
+  "selected_validation_accuracy_percent": 85.0,
+  "selection_metric": "best validation accuracy on val200.txt",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-08-24T23:31:27Z"
+}

@@ -1,0 +1,286 @@
+{
+  "artifact_count": 31,
+  "artifacts": [
+    {
+      "artifact_type": "signal",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "PART1_COMPLETE_WITH_EXTERNAL_BLOCKERS",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "completion_status.json",
+      "sha256": "1c3440f1ae44db318fb51f2c6c4e724adb424f31d4f1d26f875deccf4457e9da",
+      "size_bytes": 853,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "dataset_status.json",
+      "sha256": "11fb2b7bbb32febec00ae9ae4c92af94bb1a04b6004d5123aa0d98f9762cd1b8",
+      "size_bytes": 7103,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "environment.json",
+      "sha256": "9d2cfdf61b344b5fd8e75740387d302b470c8700ba8e927ed4576027684201a0",
+      "size_bytes": 913,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "md",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "execution_summary.md",
+      "sha256": "5476fa2f3b347c7dea36528aeeb30152e72d7c641df02dfe55eebed3baa37431",
+      "size_bytes": 1918,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "experiment_status.json",
+      "sha256": "5685ce665d386beaeee9fe92077e8f72de3a4ccf96adeae87b34bbf6a2f008f3",
+      "size_bytes": 65383,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "png",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "figures/accuracy_difference_vs_paper.png",
+      "sha256": "753272ca9dccc18250879278beeaeb5447f6b3b02b9a4ad847fe529fe1980f49",
+      "size_bytes": 182655,
+      "source_stage": "figures",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "png",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "figures/category_average_accuracy.png",
+      "sha256": "c4b916bbfdf067c9af6d3c32549d423fd3b88f020c22a93498f287ca0b47cc1f",
+      "size_bytes": 49797,
+      "source_stage": "figures",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "png",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "figures/mean_accuracy_by_method.png",
+      "sha256": "903e04a4da9fdc8601dd181b6338d1be9b6572196b9903970ddb84991d2d3263",
+      "size_bytes": 61354,
+      "source_stage": "figures",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "png",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "figures/per_dataset_grouped_accuracy.png",
+      "sha256": "9597caa66447a75c83a73e9b50f51345fdda27c60da3e64cb577f85c2543cd1e",
+      "size_bytes": 175040,
+      "source_stage": "figures",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "png",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "figures/runtime_comparison.png",
+      "sha256": "511c21e295e77cf8b0002edcb8915d84c913afc7a4b52d1ddde1f381b8b63ca8",
+      "size_bytes": 61152,
+      "source_stage": "figures",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "png",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "figures/trainable_parameter_comparison.png",
+      "sha256": "f7e43c0aea2bf0dfea5ba96aabe67be5e496582e82e7cdc25aaac71568cf10a1",
+      "size_bytes": 75751,
+      "source_stage": "figures",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "final_protocol_audit.json",
+      "sha256": "0808b43268908cef6d06e8ec19872ae8490b01c996f01bff52cf473f35a8862b",
+      "size_bytes": 20161,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "md",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "final_protocol_audit.md",
+      "sha256": "6135a6c7bda3adcfa156922ad011946b94acbf9e4f7b947460f621885ceb95a3",
+      "size_bytes": 10169,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "final_validation.json",
+      "sha256": "97acf3cac94e653e4f2aa6029b2bb126f6890e352db803cdc0d4ae2696a6f5e6",
+      "size_bytes": 9647,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "txt",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "git_status.txt",
+      "sha256": "79980625ac1894f927a491a3cb0269958a8573e533b33620654099bed0c5dcbb",
+      "size_bytes": 898,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "logs_index.json",
+      "sha256": "57b494ed3a6d6f7a32784f11fc1dbbd1986e1172dcb8638f760711157b579979",
+      "size_bytes": 75033,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "csv",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "reproduction_gap_after.csv",
+      "sha256": "396d48060ba672a8b2153b048ff8d753786631b439dc28cc862c5a23dd6db06b",
+      "size_bytes": 14742,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "reproduction_gap_after.json",
+      "sha256": "d9edd4d69bf927fe31ee530aff91251f059fd93e4da4cee9ef7dde0e4921e95a",
+      "size_bytes": 33670,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "csv",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "reproduction_gap_before.csv",
+      "sha256": "ff4e218e67b71612fec55e7c0110012038837ef9783ebb0504e798725a98272a",
+      "size_bytes": 5568,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "reproduction_gap_before.json",
+      "sha256": "c10705578945b79cd96633b7046a06f9ff9a2283f907b9e7646951b26639c4f9",
+      "size_bytes": 17595,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "scientific_final_rerun_plan.json",
+      "sha256": "d2e3d41c9bf6e8507a258ce6bf403e6a6a9b78a8d9caafc2c0c92f8e1f1c372b",
+      "size_bytes": 22745,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "scientific_reselection.json",
+      "sha256": "1e91d234e9186c9da989c509df44a0a21bfa575549a0872d7684c57a43f381cc",
+      "size_bytes": 51764,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "md",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "scientific_reselection.md",
+      "sha256": "64af66bd42093ca2d114a5aa0cb43cba694d03bd65e68824bd8d7c8110f334b3",
+      "size_bytes": 4090,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "csv",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "scientific_tuning_plan.csv",
+      "sha256": "b180e4ba837b0f2a161162c7286dc6b38413414c93de0a2348d0d839ea640eb5",
+      "size_bytes": 7279,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "scientific_tuning_plan.json",
+      "sha256": "141de2f1c1da4b3fdbc134d4890d5bd0767d16326fa7b6cda6c48323f62e2288",
+      "size_bytes": 2037,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "structured_task_label_audit.json",
+      "sha256": "925ae16f034cb2cdda8535c06c66135d79bd2f22293396f45ca2c4d2a5679c7a",
+      "size_bytes": 16791,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "csv",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "table2_reproduction.csv",
+      "sha256": "9996576e11f2aedc1fc1724f10bb35c18d4498b52f1a02f879d56bb3d8014780",
+      "size_bytes": 3806,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "table2_reproduction.json",
+      "sha256": "8a5d14a3ba759680015f2042e20854625ea9114c66c231a51df55c85701db89e",
+      "size_bytes": 14048,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "md",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "table2_reproduction.md",
+      "sha256": "bd546ff4d914c9a65a4a1479e2ab1f5f834ebaf767290e16cc1a4c0270ded425",
+      "size_bytes": 2474,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    },
+    {
+      "artifact_type": "json",
+      "creation_timestamp": "2026-08-28T16:12:49Z",
+      "path": "test_access_summary.json",
+      "sha256": "b437f73a3ca924f4f88967e6fe1d67291731e34e2511dd24850b8635d6d1975d",
+      "size_bytes": 5931,
+      "source_stage": "final_validation_and_aggregation",
+      "verification_status": "HASHED"
+    }
+  ],
+  "manifest_excludes_self": true,
+  "timestamp": "2026-08-28T16:12:49Z"
+}
