@@ -1,0 +1,3 @@
+epoch,timestamp,train_loss,train_accuracy_percent,train_num_examples,train_learning_rate,train_amp_overflow_steps
+1,2026-08-30T20:35:50Z,3.849609375,2.0,50,0.003,0
+2,2026-08-30T20:35:50Z,3.6429297161102294,98.0,50,0.001500005,0

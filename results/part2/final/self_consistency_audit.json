@@ -1,0 +1,18 @@
+{
+  "aggregate_rows": 60,
+  "errors": [],
+  "raw_rows": 180,
+  "recomputed_fields": [
+    "mean_accuracy",
+    "std_accuracy",
+    "mean_drop",
+    "std_drop",
+    "mean_retention",
+    "std_retention",
+    "n_seeds",
+    "PEFT_parameters"
+  ],
+  "status": "PASS",
+  "timestamp": "2026-08-31T07:20:51Z",
+  "unique_scientific_keys": 180
+}

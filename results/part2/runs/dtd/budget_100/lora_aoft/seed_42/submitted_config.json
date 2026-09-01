@@ -1,0 +1,17 @@
+{
+  "batch_size": 32,
+  "budget": 100,
+  "configuration_hash": "d5b23f023e76c573d3ba54cac66986cfca12d21fb5fdb11887009dc34059b8a7",
+  "dataset": "dtd",
+  "drop_path": 0.2,
+  "epochs": 100,
+  "learning_rate": 0.003,
+  "method": "lora_aoft",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part2/runs/dtd/budget_100/lora_aoft/seed_42",
+  "pilot": false,
+  "seed": 42,
+  "subset_sha256": "383196ccbb1dc7bcbd061d1365cd41b1bd1cc17512261c5305fde0eefa9c265a",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0005
+}

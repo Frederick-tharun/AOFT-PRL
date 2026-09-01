@@ -1,0 +1,17 @@
+{
+  "batch_size": 32,
+  "budget": 250,
+  "configuration_hash": "8b57f44c335150190bf4947d4a15be6ee951077c6eef055aa4dae28f4ae15d26",
+  "dataset": "clevr_count",
+  "drop_path": 0.0,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part2/runs/clevr_count/budget_250/adapter/seed_42",
+  "pilot": false,
+  "seed": 42,
+  "subset_sha256": "bd0a5a90396a95d096eb333f045d2ba51c564ec8bad26e0f81ce4c18d7ab5d0d",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0
+}

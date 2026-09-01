@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "absolute_reduction": 258048,
+      "aoft_method": "lora_aoft",
+      "aoft_peft_parameters": 36864,
+      "baseline_method": "lora",
+      "baseline_peft_parameters": 294912,
+      "family": "LoRA",
+      "head_parameters_note": "dataset-dependent classification head is reported separately in all_runs.csv",
+      "percentage_reduction": 87.5
+    },
+    {
+      "absolute_reduction": 138240,
+      "aoft_method": "adapter_aoft_star",
+      "aoft_peft_parameters": 18528,
+      "baseline_method": "adapter",
+      "baseline_peft_parameters": 156768,
+      "family": "Adapter",
+      "head_parameters_note": "dataset-dependent classification head is reported separately in all_runs.csv",
+      "percentage_reduction": 88.1812614819351
+    }
+  ],
+  "status": "PASS"
+}

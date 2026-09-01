@@ -1,0 +1,17 @@
+{
+  "batch_size": 32,
+  "budget": 50,
+  "configuration_hash": "69bb09175bf364b98cb0f2e5781eff3efcfdfb27b309d19ee067e7953929ab40",
+  "dataset": "clevr_count",
+  "drop_path": 0.0,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part2/runs/clevr_count/budget_50/lora/seed_43",
+  "pilot": false,
+  "seed": 43,
+  "subset_sha256": "0256596f889db3878146371f1c5f89830ad417573fcdd80980aaa850773741a5",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0
+}

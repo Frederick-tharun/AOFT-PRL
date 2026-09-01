@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "accepted_final": true,
+    "checkpoint": true,
+    "dataset": true,
+    "hyperparameters": true,
+    "membership_and_loader_order": true,
+    "method": true,
+    "preprocessing": true,
+    "seed": true,
+    "training_schedule": true
+  },
+  "part1_configuration_hash": "77d6f159531771d837eb02a7a5eeadecd93ce2ba9f74d99c215a5ed422e0b32d",
+  "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/lora/job-1796652_36",
+  "part2_configuration_hash": "ca404a8d5708d9d3352360f35eedd54bda6dd6c04761ec4817dfa35da7132a87",
+  "reused_from_part1": true,
+  "scientifically_identical": true,
+  "status": "PASS",
+  "test_access_performed_by_part2": false,
+  "timestamp": "2026-08-30T20:25:07Z"
+}

@@ -1,0 +1,122 @@
+{
+  "error_bars": "sample standard deviation across seeds",
+  "files": [
+    {
+      "expected_data_points": 20,
+      "path": "final/accuracy_vs_budget_dtd.png",
+      "sha256": "111a46cdd88a81cb0df8251334b8cc66c37a327eb5d4f2a9ff281ac2f6ac15d5",
+      "size_bytes": 196505,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 20,
+      "path": "final/accuracy_vs_budget_dtd.pdf",
+      "sha256": "0da4247e60e818fd6c10fdaa2bad8ad77d64b40363dced2b9948d3446e801483",
+      "size_bytes": 18951,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 20,
+      "path": "final/accuracy_vs_budget_eurosat.png",
+      "sha256": "09cfb42965a2d0726e2f4510dc67759f9428d4f101dd5f6a9fbdc5e900e32d16",
+      "size_bytes": 192268,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 20,
+      "path": "final/accuracy_vs_budget_eurosat.pdf",
+      "sha256": "e05fbc90acfe133d452ca11066b7e619099f446a4516c2fb97dbd1042ad19007",
+      "size_bytes": 19253,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 20,
+      "path": "final/accuracy_vs_budget_clevr_count.png",
+      "sha256": "8692566ca149e52b192206e897281a64fcc0a7e8a1f17923e64b2d3bd49df8e4",
+      "size_bytes": 205496,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 20,
+      "path": "final/accuracy_vs_budget_clevr_count.pdf",
+      "sha256": "552340ad55548c7eeec3ac76cffc26ab96d9d0d6b115b6fc1c01e16ba697d706",
+      "size_bytes": 19820,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 20,
+      "path": "final/accuracy_drop_vs_budget.png",
+      "sha256": "8803550fb3ed1da1f6bc82aa27eb076270e73d84d7f7ed7f58be0dd58254a4e6",
+      "size_bytes": 223422,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 20,
+      "path": "final/accuracy_drop_vs_budget.pdf",
+      "sha256": "ea84d434111ed89721ea2214ef15bb21128e673aaa35af91e01d7e46530f23e8",
+      "size_bytes": 17536,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 8,
+      "path": "final/aoft_robustness_gain.png",
+      "sha256": "94c85818f6c56cc6e740341c12d6f13aa10cf9794ff12b9bdd9636d13bdcfd1b",
+      "size_bytes": 136989,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 8,
+      "path": "final/aoft_robustness_gain.pdf",
+      "sha256": "2db24ac247cbb2b0c587e9a119fba52456860b088a5b5df9bd4c5198bf82d8fa",
+      "size_bytes": 15479,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 12,
+      "path": "final/accuracy_at_50_samples.png",
+      "sha256": "6ee9346481f269b5c14357b6bea5753817eac64c262c9907e90c637e170052b6",
+      "size_bytes": 100883,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 12,
+      "path": "final/accuracy_at_50_samples.pdf",
+      "sha256": "5436d4210a424aca894eb81fb4cd14b3a7a6daa3856455c06c07bd1fc6b615ef",
+      "size_bytes": 17209,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 4,
+      "path": "final/parameter_count_comparison_part2.png",
+      "sha256": "afbdaa3fc20facdc3e6f6c723cb36cb71d4433898a1cdc08b4580555916d2652",
+      "size_bytes": 108443,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 4,
+      "path": "final/parameter_count_comparison_part2.pdf",
+      "sha256": "fff816b5b91ceba5d4bad7ae94945d6857db4d5c228688ffbe1bccba0e515677",
+      "size_bytes": 13210,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 20,
+      "path": "final/accuracy_retention_vs_budget.png",
+      "sha256": "1cc4e346e5bb188e7365eff23ee288ccc0636b6fc4b81e8f800e9cb416e2ca59",
+      "size_bytes": 196246,
+      "status": "PASS"
+    },
+    {
+      "expected_data_points": 20,
+      "path": "final/accuracy_retention_vs_budget.pdf",
+      "sha256": "7b5ea8bc515c5c5c8a3590ad0519f78f6a053fb4b208de4a60fae81ba5fe92b5",
+      "size_bytes": 18921,
+      "status": "PASS"
+    }
+  ],
+  "nan_or_inf": false,
+  "pilot_values_included": false,
+  "source": "canonical all_runs and aggregate_results tables",
+  "status": "PASS",
+  "timestamp": "2026-08-31T07:17:18Z"
+}

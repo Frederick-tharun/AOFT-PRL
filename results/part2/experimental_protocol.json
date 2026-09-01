@@ -1,0 +1,45 @@
+{
+  "protocol": {
+    "alpha": 8.0,
+    "budgets": [
+      1000,
+      500,
+      250,
+      100,
+      50
+    ],
+    "checkpoint_sha256": "ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d",
+    "datasets": [
+      "dtd",
+      "eurosat",
+      "clevr_count"
+    ],
+    "epochs": 100,
+    "image_size": 224,
+    "methods": [
+      "lora",
+      "lora_aoft",
+      "adapter",
+      "adapter_aoft_star"
+    ],
+    "minimum_learning_rate": 1e-08,
+    "optimizer": "AdamW",
+    "part1_base_commit": "de009690d14086817671aafff0b71741a81b0270",
+    "preprocessing": "Part 1 direct bicubic Resize(224), optional frozen simple_aug horizontal flip, ToTensor, Normalize(0.5)",
+    "rank": 8,
+    "scheduler": "cosine_with_linear_warmup",
+    "selection": "frozen accepted Part 1 validation-selected hyperparameters; no Part 2 validation",
+    "study": "AOFT Part 2 low-data robustness",
+    "subset_seed": 20260830,
+    "test_policy": "one guarded access per new configuration; exact Part 1 budget-1000 seed-42 results reused",
+    "training_seeds": [
+      42,
+      43,
+      44
+    ],
+    "warmup_learning_rate": 1e-07
+  },
+  "protocol_fingerprint": "8eae7fc08ef178ba863551052f2357862f241a03cbd48b4ea678c84aaf0ed200",
+  "status": "FROZEN_BEFORE_PART2_TEST_ACCESS",
+  "timestamp": "2026-08-30T20:25:04Z"
+}

@@ -1,0 +1,17 @@
+{
+  "batch_size": 32,
+  "budget": 50,
+  "configuration_hash": "4a43844155a99b750a0ba661fd90dbf1947f6531852dd36ed0b6a8163c334826",
+  "dataset": "dtd",
+  "drop_path": 0.2,
+  "epochs": 100,
+  "learning_rate": 0.003,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part2/runs/dtd/budget_50/adapter/seed_43",
+  "pilot": false,
+  "seed": 43,
+  "subset_sha256": "f8dbb235b582bf9283c1c540523ea1274ce220fe5bb7f2d879cdaf6f412e7a25",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0005
+}

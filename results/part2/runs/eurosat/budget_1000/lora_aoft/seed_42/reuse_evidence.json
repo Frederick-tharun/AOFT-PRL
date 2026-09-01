@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "accepted_final": true,
+    "checkpoint": true,
+    "dataset": true,
+    "hyperparameters": true,
+    "membership_and_loader_order": true,
+    "method": true,
+    "preprocessing": true,
+    "seed": true,
+    "training_schedule": true
+  },
+  "part1_configuration_hash": "beeebfff742781145483e222b7e73732ee2b0bcc0ca5065da7a0c1b52cdff499",
+  "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/lora_aoft/job-1796652_33",
+  "part2_configuration_hash": "5a9dfcdb749494aef471b0be72d9ce447306899123f3cdc3a007e5993a76c5c5",
+  "reused_from_part1": true,
+  "scientifically_identical": true,
+  "status": "PASS",
+  "test_access_performed_by_part2": false,
+  "timestamp": "2026-08-30T20:25:07Z"
+}

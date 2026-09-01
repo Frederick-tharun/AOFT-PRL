@@ -1,0 +1,259 @@
+{
+  "records": [
+    {
+      "checks": {
+        "accepted_final": true,
+        "checkpoint": true,
+        "dataset": true,
+        "hyperparameters": true,
+        "membership_and_loader_order": true,
+        "method": true,
+        "preprocessing": true,
+        "seed": true,
+        "training_schedule": true
+      },
+      "part1_configuration_hash": "1a622514a65bb1b0a0f4cc882a8d65fca3f58067dd41fb3f8ffdb7fc39555b9b",
+      "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/lora/job-1792790_8",
+      "part2_configuration_hash": "002724b4e6c78b1039d3e685f6c5a467742f79800c4ef16320a0fd384ffe3289",
+      "reused_from_part1": true,
+      "scientifically_identical": true,
+      "status": "PASS",
+      "test_access_performed_by_part2": false,
+      "timestamp": "2026-08-30T20:25:07Z"
+    },
+    {
+      "checks": {
+        "accepted_final": true,
+        "checkpoint": true,
+        "dataset": true,
+        "hyperparameters": true,
+        "membership_and_loader_order": true,
+        "method": true,
+        "preprocessing": true,
+        "seed": true,
+        "training_schedule": true
+      },
+      "part1_configuration_hash": "ce36c130ac529dce1024ed105a49ef01e7ebbb0a58800f6c4bdad79ed0e8fe21",
+      "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/lora_aoft/job-1792790_9",
+      "part2_configuration_hash": "b2ab8c6e9c5ef1c61ce70ad206ee776c5f20eff1dc7c4e53b6f4cac0c41dd8e1",
+      "reused_from_part1": true,
+      "scientifically_identical": true,
+      "status": "PASS",
+      "test_access_performed_by_part2": false,
+      "timestamp": "2026-08-30T20:25:07Z"
+    },
+    {
+      "checks": {
+        "accepted_final": true,
+        "checkpoint": true,
+        "dataset": true,
+        "hyperparameters": true,
+        "membership_and_loader_order": true,
+        "method": true,
+        "preprocessing": true,
+        "seed": true,
+        "training_schedule": true
+      },
+      "part1_configuration_hash": "7e1d823564ce9494ef3b1bddb5aa69303ad3a8b00f4bdc88f7467bd63a46198d",
+      "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/adapter/job-1792790_10",
+      "part2_configuration_hash": "9f630c168bdc200e99e44c825e805cecc6b64b464b6719f5486435d64e5cbd40",
+      "reused_from_part1": true,
+      "scientifically_identical": true,
+      "status": "PASS",
+      "test_access_performed_by_part2": false,
+      "timestamp": "2026-08-30T20:25:07Z"
+    },
+    {
+      "checks": {
+        "accepted_final": true,
+        "checkpoint": true,
+        "dataset": true,
+        "hyperparameters": true,
+        "membership_and_loader_order": true,
+        "method": true,
+        "preprocessing": true,
+        "seed": true,
+        "training_schedule": true
+      },
+      "part1_configuration_hash": "132fc93442f36f6ac2a6393e61dc7a5bd3c9d7f4407ed3bc8d8002cf4f164b66",
+      "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dtd/adapter_aoft_star/job-1792790_11",
+      "part2_configuration_hash": "33970f6ac81e42f8e0f549244664d7f35e9d4f99f8443f562e9f641fb77f7014",
+      "reused_from_part1": true,
+      "scientifically_identical": true,
+      "status": "PASS",
+      "test_access_performed_by_part2": false,
+      "timestamp": "2026-08-30T20:25:07Z"
+    },
+    {
+      "checks": {
+        "accepted_final": true,
+        "checkpoint": true,
+        "dataset": true,
+        "hyperparameters": true,
+        "membership_and_loader_order": true,
+        "method": true,
+        "preprocessing": true,
+        "seed": true,
+        "training_schedule": true
+      },
+      "part1_configuration_hash": "e76000c096065ea531bd2f958283e750ac4f0434ea47469fb376ef5829f1cad2",
+      "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/lora/job-1795264_32",
+      "part2_configuration_hash": "9cbdf52cf74b5830eebe4bda1d4b2720d2b5cf657b00c5dd0ae2e21be19bb506",
+      "reused_from_part1": true,
+      "scientifically_identical": true,
+      "status": "PASS",
+      "test_access_performed_by_part2": false,
+      "timestamp": "2026-08-30T20:25:07Z"
+    },
+    {
+      "checks": {
+        "accepted_final": true,
+        "checkpoint": true,
+        "dataset": true,
+        "hyperparameters": true,
+        "membership_and_loader_order": true,
+        "method": true,
+        "preprocessing": true,
+        "seed": true,
+        "training_schedule": true
+      },
+      "part1_configuration_hash": "beeebfff742781145483e222b7e73732ee2b0bcc0ca5065da7a0c1b52cdff499",
+      "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/lora_aoft/job-1796652_33",
+      "part2_configuration_hash": "5a9dfcdb749494aef471b0be72d9ce447306899123f3cdc3a007e5993a76c5c5",
+      "reused_from_part1": true,
+      "scientifically_identical": true,
+      "status": "PASS",
+      "test_access_performed_by_part2": false,
+      "timestamp": "2026-08-30T20:25:07Z"
+    },
+    {
+      "checks": {
+        "accepted_final": true,
+        "checkpoint": true,
+        "dataset": true,
+        "hyperparameters": true,
+        "membership_and_loader_order": true,
+        "method": true,
+        "preprocessing": true,
+        "seed": true,
+        "training_schedule": true
+      },
+      "part1_configuration_hash": "38a84af885ce7dd925968f0aa76a1551415a1250d5583e8786571b3de0ce2b67",
+      "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/adapter/job-1795264_34",
+      "part2_configuration_hash": "6075af6d4ede5a3378243f4fcc559b55545a16da12a7d62f4c0de6ebf91e2534",
+      "reused_from_part1": true,
+      "scientifically_identical": true,
+      "status": "PASS",
+      "test_access_performed_by_part2": false,
+      "timestamp": "2026-08-30T20:25:07Z"
+    },
+    {
+      "checks": {
+        "accepted_final": true,
+        "checkpoint": true,
+        "dataset": true,
+        "hyperparameters": true,
+        "membership_and_loader_order": true,
+        "method": true,
+        "preprocessing": true,
+        "seed": true,
+        "training_schedule": true
+      },
+      "part1_configuration_hash": "f75239285899da2968141ba5632df34e420c821aa4cd0bb20b647b522e910336",
+      "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/adapter_aoft_star/job-1795264_35",
+      "part2_configuration_hash": "729af5e8531dc058d298e07cbd02584e82805e810ec0aad8f1695f105dd30a76",
+      "reused_from_part1": true,
+      "scientifically_identical": true,
+      "status": "PASS",
+      "test_access_performed_by_part2": false,
+      "timestamp": "2026-08-30T20:25:07Z"
+    },
+    {
+      "checks": {
+        "accepted_final": true,
+        "checkpoint": true,
+        "dataset": true,
+        "hyperparameters": true,
+        "membership_and_loader_order": true,
+        "method": true,
+        "preprocessing": true,
+        "seed": true,
+        "training_schedule": true
+      },
+      "part1_configuration_hash": "77d6f159531771d837eb02a7a5eeadecd93ce2ba9f74d99c215a5ed422e0b32d",
+      "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/lora/job-1796652_36",
+      "part2_configuration_hash": "ca404a8d5708d9d3352360f35eedd54bda6dd6c04761ec4817dfa35da7132a87",
+      "reused_from_part1": true,
+      "scientifically_identical": true,
+      "status": "PASS",
+      "test_access_performed_by_part2": false,
+      "timestamp": "2026-08-30T20:25:07Z"
+    },
+    {
+      "checks": {
+        "accepted_final": true,
+        "checkpoint": true,
+        "dataset": true,
+        "hyperparameters": true,
+        "membership_and_loader_order": true,
+        "method": true,
+        "preprocessing": true,
+        "seed": true,
+        "training_schedule": true
+      },
+      "part1_configuration_hash": "d942c5f14d5417f26f4277e2a8cee5acae397652a2a45d009b43df1cf8cd4b2f",
+      "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/lora_aoft/job-1796652_37",
+      "part2_configuration_hash": "21ffb4c4788cfcb548c13d7b42edf8f06bc1ca13a9701909fea8f9d1208666ca",
+      "reused_from_part1": true,
+      "scientifically_identical": true,
+      "status": "PASS",
+      "test_access_performed_by_part2": false,
+      "timestamp": "2026-08-30T20:25:07Z"
+    },
+    {
+      "checks": {
+        "accepted_final": true,
+        "checkpoint": true,
+        "dataset": true,
+        "hyperparameters": true,
+        "membership_and_loader_order": true,
+        "method": true,
+        "preprocessing": true,
+        "seed": true,
+        "training_schedule": true
+      },
+      "part1_configuration_hash": "18dfdf3bb9cf55d657876b1500dd9e275cbd704a359c39e93d62b22dbd68632f",
+      "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/adapter/job-1796652_38",
+      "part2_configuration_hash": "614a77cfba1d2fec4d1a5ae22e5b1bfc85e237108fc9e5b858c7856d19608c1d",
+      "reused_from_part1": true,
+      "scientifically_identical": true,
+      "status": "PASS",
+      "test_access_performed_by_part2": false,
+      "timestamp": "2026-08-30T20:25:07Z"
+    },
+    {
+      "checks": {
+        "accepted_final": true,
+        "checkpoint": true,
+        "dataset": true,
+        "hyperparameters": true,
+        "membership_and_loader_order": true,
+        "method": true,
+        "preprocessing": true,
+        "seed": true,
+        "training_schedule": true
+      },
+      "part1_configuration_hash": "fe4f2156b24895a33df874d17da8a02b4e366afceac7e8cf869a540e67d84a38",
+      "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/clevr_count/adapter_aoft_star/job-1796652_39",
+      "part2_configuration_hash": "f8cfa39f06b11c5cda855c7cda287c101c0788777356ec90f0daff330a9f6f17",
+      "reused_from_part1": true,
+      "scientifically_identical": true,
+      "status": "PASS",
+      "test_access_performed_by_part2": false,
+      "timestamp": "2026-08-30T20:25:07Z"
+    }
+  ],
+  "reused": 12,
+  "status": "PASS",
+  "timestamp": "2026-08-30T20:25:07Z"
+}

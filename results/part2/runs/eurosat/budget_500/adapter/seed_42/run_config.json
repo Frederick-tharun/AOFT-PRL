@@ -1,0 +1,17 @@
+{
+  "batch_size": 32,
+  "budget": 500,
+  "configuration_hash": "c94f391eeb5acfae30c2f60c5f5edbefaa636a7dc2d6b69585f686294ca8664e",
+  "dataset": "eurosat",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.0003,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part2/runs/eurosat/budget_500/adapter/seed_42",
+  "pilot": false,
+  "seed": 42,
+  "subset_sha256": "a0425199d918abf0c2d9f88b94a7931d94d554338acbb803c3dda0ed24aaff45",
+  "warmup_epochs": 10,
+  "weight_decay": 0.005
+}

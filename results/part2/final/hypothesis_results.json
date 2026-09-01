@@ -1,0 +1,191 @@
+{
+  "bootstrap_unit": "IID resampling of paired dataset-budget-seed robustness-gain observations (36 observations per family for the overall interval)",
+  "conclusion": "NOT_SUPPORTED",
+  "decision_rule_audit": {
+    "interpretation": "The proposed hypothesis that AOFT improves low-data robustness was not supported in this controlled experiment.",
+    "reason": "The LoRA-family aggregate estimate is negative with its reported interval below zero, the Adapter-family estimate is negative with an interval crossing zero, and neither family provides positive support for the proposed smaller-drop hypothesis.",
+    "scope_limit": "This conclusion applies to DTD, EuroSAT, and CLEVR Count under the frozen protocol; it does not establish that AOFT is universally worse."
+  },
+  "family_signals": {
+    "Adapter": "INCONCLUSIVE",
+    "LoRA": "NOT_SUPPORTED"
+  },
+  "rows": [
+    {
+      "aoft_mean_drop": 5.519168198931791,
+      "baseline_mean_drop": 5.312568076350581,
+      "bootstrap_ci_high": 0.8198038700639153,
+      "bootstrap_ci_low": -1.1296296296296287,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260830,
+      "budget": 500,
+      "family": "LoRA",
+      "paired_observations": 9,
+      "robustness_gain_mean": -0.20660012258121047,
+      "robustness_gain_median": -0.8933333333333309,
+      "robustness_gain_std": 1.6023414230677313,
+      "scope": "budget_500"
+    },
+    {
+      "aoft_mean_drop": 13.291748533403378,
+      "baseline_mean_drop": 9.140211890377373,
+      "bootstrap_ci_high": -1.4296331319499203,
+      "bootstrap_ci_low": -6.720721477979161,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260830,
+      "budget": 250,
+      "family": "LoRA",
+      "paired_observations": 9,
+      "robustness_gain_mean": -4.151536643026006,
+      "robustness_gain_median": -5.92592592592591,
+      "robustness_gain_std": 4.389715129567263,
+      "scope": "budget_250"
+    },
+    {
+      "aoft_mean_drop": 29.536888188424832,
+      "baseline_mean_drop": 23.477903861308118,
+      "bootstrap_ci_high": -1.1239873916469634,
+      "bootstrap_ci_low": -11.2768146396988,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260830,
+      "budget": 100,
+      "family": "LoRA",
+      "paired_observations": 9,
+      "robustness_gain_mean": -6.058984327116715,
+      "robustness_gain_median": -1.0106382978723403,
+      "robustness_gain_std": 7.804774097139357,
+      "scope": "budget_100"
+    },
+    {
+      "aoft_mean_drop": 40.521299360826546,
+      "baseline_mean_drop": 34.897061553279045,
+      "bootstrap_ci_high": 0.3653743104806924,
+      "bootstrap_ci_low": -12.463127572016461,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260830,
+      "budget": 50,
+      "family": "LoRA",
+      "paired_observations": 9,
+      "robustness_gain_mean": -5.6242378075475,
+      "robustness_gain_median": 0.15957446808510412,
+      "robustness_gain_std": 10.150819494690476,
+      "scope": "budget_50"
+    },
+    {
+      "aoft_mean_drop": 22.217276070396636,
+      "baseline_mean_drop": 18.206936345328778,
+      "bootstrap_ci_high": -1.9126819017599166,
+      "bootstrap_ci_low": -6.41269109535067,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260830,
+      "budget": "all_reduced",
+      "family": "LoRA",
+      "paired_observations": 36,
+      "robustness_gain_mean": -4.010339725067858,
+      "robustness_gain_median": -1.0106382978723367,
+      "robustness_gain_std": 6.9239454193228855,
+      "scope": "overall_reduced_budgets"
+    },
+    {
+      "aoft_mean_drop": 4.190267051921897,
+      "baseline_mean_drop": 4.070293319324053,
+      "bootstrap_ci_high": 1.865034585412837,
+      "bootstrap_ci_low": -1.5539760091060277,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260830,
+      "budget": 500,
+      "family": "Adapter",
+      "paired_observations": 9,
+      "robustness_gain_mean": -0.119973732597845,
+      "robustness_gain_median": -0.8148148148148096,
+      "robustness_gain_std": 2.8798667707521997,
+      "scope": "budget_500"
+    },
+    {
+      "aoft_mean_drop": 9.90475790211015,
+      "baseline_mean_drop": 9.88171438578058,
+      "bootstrap_ci_high": 2.1576499430872937,
+      "bootstrap_ci_low": -2.084959285526665,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260830,
+      "budget": 250,
+      "family": "Adapter",
+      "paired_observations": 9,
+      "robustness_gain_mean": -0.023043516329569986,
+      "robustness_gain_median": -1.1851851851851904,
+      "robustness_gain_std": 3.503063430590086,
+      "scope": "budget_250"
+    },
+    {
+      "aoft_mean_drop": 24.80129585850626,
+      "baseline_mean_drop": 23.129023728219945,
+      "bootstrap_ci_high": 1.6041134751773047,
+      "bootstrap_ci_low": -4.777646440767011,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260830,
+      "budget": 100,
+      "family": "Adapter",
+      "paired_observations": 9,
+      "robustness_gain_mean": -1.6722721302863155,
+      "robustness_gain_median": -1.2133333333333383,
+      "robustness_gain_std": 5.180215915981698,
+      "scope": "budget_100"
+    },
+    {
+      "aoft_mean_drop": 36.226782243236144,
+      "baseline_mean_drop": 34.592463006741966,
+      "bootstrap_ci_high": 3.2378250591016555,
+      "bootstrap_ci_low": -6.01849049995622,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260830,
+      "budget": 50,
+      "family": "Adapter",
+      "paired_observations": 9,
+      "robustness_gain_mean": -1.634319236494176,
+      "robustness_gain_median": -1.0106382978723332,
+      "robustness_gain_std": 7.539261546403116,
+      "scope": "budget_50"
+    },
+    {
+      "aoft_mean_drop": 18.780775763943613,
+      "baseline_mean_drop": 17.918373610016637,
+      "bootstrap_ci_high": 0.7292579458891508,
+      "bootstrap_ci_low": -2.4714810436914445,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260830,
+      "budget": "all_reduced",
+      "family": "Adapter",
+      "paired_observations": 36,
+      "robustness_gain_mean": -0.8624021539269767,
+      "robustness_gain_median": -1.0372340425531803,
+      "robustness_gain_std": 4.946827887319684,
+      "scope": "overall_reduced_budgets"
+    }
+  ],
+  "sensitivity_analysis": {
+    "description": "Training-seed gains were first averaged within each dataset-budget cell, then the 12 paired cell means were resampled as IID observations using the same deterministic bootstrap settings.",
+    "rows": [
+      {
+        "bootstrap_ci_high": -0.5389619998248855,
+        "bootstrap_ci_low": -8.160568689256632,
+        "bootstrap_replicates": 10000,
+        "bootstrap_seed": 20260830,
+        "family": "LoRA",
+        "paired_observations": 12,
+        "robustness_gain_mean": -4.010339725067858
+      },
+      {
+        "bootstrap_ci_high": 1.2095674634445328,
+        "bootstrap_ci_low": -3.2928219945714035,
+        "bootstrap_replicates": 10000,
+        "bootstrap_seed": 20260830,
+        "family": "Adapter",
+        "paired_observations": 12,
+        "robustness_gain_mean": -0.862402153926977
+      }
+    ],
+    "unit": "paired dataset-budget cell after averaging the three training seeds"
+  },
+  "status": "PASS",
+  "timestamp": "2026-08-31T07:50:14Z"
+}

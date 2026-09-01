@@ -1,0 +1,2 @@
+{"epoch":1,"timestamp":"2026-08-30T20:35:57Z","train_accuracy_percent":2.0,"train_amp_overflow_steps":0,"train_learning_rate":0.003,"train_loss":3.849609375,"train_num_examples":50}
+{"epoch":2,"timestamp":"2026-08-30T20:35:57Z","train_accuracy_percent":98.0,"train_amp_overflow_steps":0,"train_learning_rate":0.001500005,"train_loss":3.6431250381469726,"train_num_examples":50}

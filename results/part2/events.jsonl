@@ -1,0 +1,14 @@
+{"message":"Initialized Part 2 from frozen Part 1 commit","stage":"architecture_validation","status":"PASS","timestamp":"2026-08-30T20:25:04Z"}
+{"message":"Validated and froze 12 accepted Part 1 configurations","records":12,"stage":"frozen_hp_validation","status":"PASS","timestamp":"2026-08-30T20:25:04Z"}
+{"message":"Generated and independently regenerated 15 deterministic nested subsets","records":15,"stage":"subset_validation","status":"PASS","timestamp":"2026-08-30T20:25:06Z"}
+{"message":"Materialized exact Part 1 budget-1000 seed-42 reuse","reused":12,"stage":"frozen_hp_validation","status":"PASS","timestamp":"2026-08-30T20:25:07Z"}
+{"message":"Created frozen plan pilot","rows":4,"stage":"gpu_pilot","status":"PASS","timestamp":"2026-08-30T20:25:07Z"}
+{"message":"Created frozen plan primary_seed42","rows":48,"stage":"primary_seed_execution","status":"PASS","timestamp":"2026-08-30T20:25:07Z"}
+{"message":"Created frozen plan robustness_seeds43_44","rows":120,"stage":"primary_seed_execution","status":"PASS","timestamp":"2026-08-30T20:25:08Z"}
+{"message":"Unified Part 1 and Part 2 CPU suite passed","stage":"cpu_tests","status":"PASS","tests":61,"timestamp":"2026-08-30T20:34:24Z"}
+{"message":"Submitted no-test DTD budget-50 four-method pilot","slurm_job_id":"1798835","stage":"gpu_pilot","status":"SUBMITTED","tasks":4,"timestamp":"2026-08-30T20:35:06Z"}
+{"message":"All four no-test pilots passed infrastructure and scientific invariants","slurm_job_id":"1798835","stage":"gpu_pilot","status":"PASS","tasks":4,"timestamp":"2026-08-30T20:37:24Z"}
+{"message":"Submitted 48 new seed-42 runs; 12 exact Part 1 cells reused","new_runs":48,"reused":12,"slurm_job_id":"1798840","stage":"primary_seed_execution","status":"SUBMITTED","timestamp":"2026-08-30T20:37:58Z"}
+{"duplicate_test_accesses":0,"message":"Complete seed-42 matrix independently validated","new_runs":48,"reused":12,"settings":60,"stage":"primary_validation","status":"PASS","timestamp":"2026-08-30T21:19:32Z"}
+{"message":"Submitted frozen seeds 43 and 44 matrix","runs":120,"slurm_job_id":"1798908","stage":"robustness_seed_execution","status":"SUBMITTED","timestamp":"2026-08-30T21:20:04Z"}
+{"aggregate_rows":60,"failed_required_runs":0,"message":"AOFT Part 2 completed and independently validated","scientific_rows":180,"stage":"completion","status":"PASS","timestamp":"2026-08-31T07:20:43Z"}

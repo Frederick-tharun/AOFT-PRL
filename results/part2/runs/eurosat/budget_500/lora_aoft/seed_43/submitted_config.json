@@ -1,0 +1,17 @@
+{
+  "batch_size": 32,
+  "budget": 500,
+  "configuration_hash": "9342415e5c157c71bae1f25638518f3595eb31fea9d14b388e4905e801b0f34b",
+  "dataset": "eurosat",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.0001,
+  "method": "lora_aoft",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part2/runs/eurosat/budget_500/lora_aoft/seed_43",
+  "pilot": false,
+  "seed": 43,
+  "subset_sha256": "a0425199d918abf0c2d9f88b94a7931d94d554338acbb803c3dda0ed24aaff45",
+  "warmup_epochs": 10,
+  "weight_decay": 0.001
+}

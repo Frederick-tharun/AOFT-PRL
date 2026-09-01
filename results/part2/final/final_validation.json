@@ -1,0 +1,21 @@
+{
+  "additional_seeds": "complete",
+  "budgets": "5 / 5",
+  "cpu_tests": "PASS",
+  "datasets": "3 / 3",
+  "experiment_settings": "60 / 60",
+  "failed_required_runs": 0,
+  "figures": "PASS",
+  "hypothesis_result": "NOT_SUPPORTED",
+  "manifest": "PASS",
+  "methods": "4 / 4",
+  "orthogonality_analysis": "PASS",
+  "overall": "PASS",
+  "part1_regression": "PASS",
+  "primary_seed": "complete",
+  "scientific_seed_level_rows": "180 / 180",
+  "self_consistency": "PASS",
+  "subset_validation": "PASS",
+  "test_leakage": "PASS",
+  "timestamp": "2026-08-31T07:50:14Z"
+}

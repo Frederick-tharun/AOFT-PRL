@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "accepted_final": true,
+    "checkpoint": true,
+    "dataset": true,
+    "hyperparameters": true,
+    "membership_and_loader_order": true,
+    "method": true,
+    "preprocessing": true,
+    "seed": true,
+    "training_schedule": true
+  },
+  "part1_configuration_hash": "f75239285899da2968141ba5632df34e420c821aa4cd0bb20b647b522e910336",
+  "part1_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/eurosat/adapter_aoft_star/job-1795264_35",
+  "part2_configuration_hash": "729af5e8531dc058d298e07cbd02584e82805e810ec0aad8f1695f105dd30a76",
+  "reused_from_part1": true,
+  "scientifically_identical": true,
+  "status": "PASS",
+  "test_access_performed_by_part2": false,
+  "timestamp": "2026-08-30T20:25:07Z"
+}
