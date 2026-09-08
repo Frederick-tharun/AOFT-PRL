@@ -1,0 +1,26 @@
+{
+  "changed_peft_tensors": 96,
+  "checks": {
+    "amp_enabled": true,
+    "backward_gradients_finite": true,
+    "ce_loss_finite": true,
+    "epochs_2_of_2": true,
+    "frozen_backbone_invariant": true,
+    "js_loss_finite": true,
+    "model_parameters_finite": true,
+    "peft_parameter_count_unchanged": true,
+    "peft_tensors_evolved": true,
+    "pilot_test_accesses_zero": true,
+    "serialization_pass": true,
+    "slurm_completed_0_0": true,
+    "total_loss_finite": true,
+    "two_view_forward_finite": true
+  },
+  "configuration_hash": "c1d932616fc12b9a2ccb50396bd5f95e21c5208391a56989e28eb1401f858687",
+  "epochs_complete": 2,
+  "original_failed_job": "1799486_0",
+  "pilot_job": "1799803_0",
+  "status": "PASS",
+  "test_accesses": 0,
+  "timestamp": "2026-09-01T16:41:47Z"
+}

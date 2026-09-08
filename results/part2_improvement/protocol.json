@@ -1,0 +1,151 @@
+{
+  "protocol": {
+    "augmentation": {
+      "color_jitter": {
+        "brightness": 0.1,
+        "contrast": 0.1,
+        "hue": 0.0,
+        "saturation": 0.1
+      },
+      "post_augmentation": [
+        {
+          "interpolation": "bicubic",
+          "resize": [
+            224,
+            224
+          ]
+        },
+        {
+          "to_tensor": true
+        },
+        {
+          "normalize_mean": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "normalize_std": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "random_horizontal_flip_probability": 0.5,
+      "views": 2
+    },
+    "augmentation_fingerprint": "74d718fa722b48477f2a762c6de62363143aed1341c01b4a3f44fa1d0da329b0",
+    "base_part2_branch": "low-data-extension",
+    "base_part2_commit": "2263048d99a912108088830f1f6f0c423827ad3a",
+    "bootstrap": {
+      "primary_unit": "paired dataset-budget-seed observation",
+      "replicates": 10000,
+      "seed": 20260901,
+      "sensitivity_unit": "dataset-budget cell after averaging three seeds"
+    },
+    "budgets": [
+      100,
+      50
+    ],
+    "checkpoint_sha256": "ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d",
+    "datasets": [
+      "dtd",
+      "eurosat",
+      "clevr_count"
+    ],
+    "experiment_branch": "aoft-lowdata-consistency",
+    "family_success_rule": {
+      "augmentation_only": "mean augmentation-vs-original gain > 0 and mean CR-vs-augmentation gain <= 0",
+      "not_beneficial": "mean CR-vs-original gain <= 0 or no consistency-specific benefit",
+      "partial_success": "mean CR-vs-original gain > 0 but strong criteria not all met, unless augmentation-only explains the gain",
+      "strong_success": [
+        "mean CR-vs-original gain > 1.0 point",
+        "budget-50 mean gain positive on at least 2 of 3 datasets",
+        "no dataset mean degradation below -3 points at budget 100",
+        "PEFT parameter count unchanged"
+      ]
+    },
+    "final_conditions": {
+      "augmentation_only": 0.0,
+      "cr_aoft": "selected positive lambda per dataset-method"
+    },
+    "final_rows": 72,
+    "frozen_hp_sha256": "3c4b628e1047c6b253a7fb6900e4d149f45e652572eca131dc8f9771be5b9237",
+    "lambda_candidates": [
+      0.1,
+      0.5,
+      1.0
+    ],
+    "lambda_selection": {
+      "criterion": "validation accuracy at epoch 100",
+      "epochs": 100,
+      "seed": 42,
+      "test_access": false,
+      "tie_break": "lower positive lambda",
+      "train": "S50",
+      "validation": "S100 minus S50"
+    },
+    "methods": [
+      "lora_aoft",
+      "adapter_aoft_star"
+    ],
+    "objective": "0.5*(CE(z1,y)+CE(z2,y))+lambda*0.5*(KL(p1||m)+KL(p2||m))",
+    "overall_classification_rule": {
+      "AUGMENTATION_HELPED_CONSISTENCY_DID_NOT": "combined augmentation-vs-original mean is positive while combined CR-vs-augmentation mean is nonpositive",
+      "NOT_BENEFICIAL": "all remaining outcomes",
+      "PARTIAL_SUCCESS": "at least one family has positive consistency-specific benefit and combined CR-vs-original and CR-vs-augmentation means are positive",
+      "STRONG_SUCCESS": "both families satisfy strong success"
+    },
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "status": "FROZEN_BEFORE_NEW_FINAL_TEST_ACCESS",
+    "study": "Consistency-Regularized AOFT low-data improvement",
+    "subset_manifest_sha256": "b1d0f5e9d091f36088ebe32500325389fbab4d09a9d5b5f9b41e66fb53867295",
+    "subsets": [
+      {
+        "budget": 100,
+        "dataset": "dtd",
+        "membership_sha256": "989710dc7d797985ed9027a69d0a685756cd150ecf6281d8e714067c8333039f",
+        "sha256": "383196ccbb1dc7bcbd061d1365cd41b1bd1cc17512261c5305fde0eefa9c265a"
+      },
+      {
+        "budget": 50,
+        "dataset": "dtd",
+        "membership_sha256": "7a352cf02c2f8992200c2d38173b1f64cb7f693c214e6ef17dc0527e620b6490",
+        "sha256": "f8dbb235b582bf9283c1c540523ea1274ce220fe5bb7f2d879cdaf6f412e7a25"
+      },
+      {
+        "budget": 100,
+        "dataset": "eurosat",
+        "membership_sha256": "d87b089a123eaf00841c60f4da823752c7ab7bff53f48572722f0de1e443b622",
+        "sha256": "cec9202f0e809205c1d0694c4f8825353b9b6eac9155cea5ca712ecbd40c5250"
+      },
+      {
+        "budget": 50,
+        "dataset": "eurosat",
+        "membership_sha256": "70bc5306c14486b79ed66fb7083d7f06909910bb48ffa1ed81e00044d4bd2c7f",
+        "sha256": "7dd5e992a8169138e8582ad47549ce3d45345a9750005d1118ab8a6ced1982f9"
+      },
+      {
+        "budget": 100,
+        "dataset": "clevr_count",
+        "membership_sha256": "334d6555993dd194933d691e06ee1ab539c1f31ef28d4213556294145744ab89",
+        "sha256": "414eb413021584b7600583e064615348e67b6cb7f528e2c575ce110e210e81fc"
+      },
+      {
+        "budget": 50,
+        "dataset": "clevr_count",
+        "membership_sha256": "ae5494d0c5736d26dc7288acab2750ad83ed5a8d78dea0c250ad0d121d521f0b",
+        "sha256": "0256596f889db3878146371f1c5f89830ad417573fcdd80980aaa850773741a5"
+      }
+    ],
+    "temperature": 1.0,
+    "test_policy": "18 tuning and pilot runs never access test; each of 72 frozen final configurations accesses test exactly once",
+    "timestamp": "2026-09-01T08:51:06Z"
+  },
+  "protocol_fingerprint": "aba5b919eddc9f01a662c43da38962599c44eddf0f01c442dbc6502096c8e056",
+  "status": "FROZEN_BEFORE_NEW_FINAL_TEST_ACCESS"
+}

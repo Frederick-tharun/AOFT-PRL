@@ -1,0 +1,107 @@
+{
+  "error_bars": "sample standard deviation across three seeds",
+  "files": [
+    {
+      "path": "final/figures/improvement_at_50_samples.png",
+      "plotted_values": 24,
+      "sha256": "8f653c14b6641a38c9013c29193bf44b8ad091b767477c73d2ddd4c9bf270e9b",
+      "size_bytes": 124656,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/improvement_at_50_samples.pdf",
+      "plotted_values": 24,
+      "sha256": "5553293ad691f4aba81e829aa585ac6582d5440e82b07f9ae49cc5b0513c1737",
+      "size_bytes": 19576,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/improvement_at_100_samples.png",
+      "plotted_values": 24,
+      "sha256": "60352689b9674c5eeace8af43e1c1afa2a05dec698f81de58ce672ad880717c8",
+      "size_bytes": 109193,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/improvement_at_100_samples.pdf",
+      "plotted_values": 24,
+      "sha256": "858418fb7197ad8b11c4058fdae59787e09f8fe78e0d84780cca31ac18751ca5",
+      "size_bytes": 18321,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/cr_aoft_gain_by_dataset.png",
+      "plotted_values": 12,
+      "sha256": "21fd6dbc8651f0edc0f2a70f8bc6861a0c24d1a1452310fd944e86765ca4cb61",
+      "size_bytes": 98888,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/cr_aoft_gain_by_dataset.pdf",
+      "plotted_values": 12,
+      "sha256": "e219eb0972d226fdd3020a76a66b0136fbec9c592777e8619f00806e8f25a1f1",
+      "size_bytes": 14379,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/consistency_vs_augmentation_gain.png",
+      "plotted_values": 12,
+      "sha256": "8ca2464270ae1617c07fa661243067695ee5ac4ecb4b2680a85c8b414898d7db",
+      "size_bytes": 92721,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/consistency_vs_augmentation_gain.pdf",
+      "plotted_values": 12,
+      "sha256": "580d66bbb551c0cc0a485b2cc3682aed34478350f6a09a7f802833013c1aff8a",
+      "size_bytes": 15277,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/low_data_before_after_curves.png",
+      "plotted_values": 42,
+      "sha256": "bee4f58852f2d0d72731a79578cb6a276f4c7d1743d3be84c81013f3a21944e9",
+      "size_bytes": 309827,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/low_data_before_after_curves.pdf",
+      "plotted_values": 42,
+      "sha256": "ec1fef4e08f10c65301a1c5a4533f646b7b552dc48819a4d7d2aa3361a4d9ac6",
+      "size_bytes": 20893,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/orthogonality_preservation.png",
+      "plotted_values": 8,
+      "sha256": "c831d1d42021ba5011e2a1487c2eac28effa2e680e0ad7b367730d0f1231048c",
+      "size_bytes": 91454,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/orthogonality_preservation.pdf",
+      "plotted_values": 8,
+      "sha256": "61b0f509425d015ef64e4ef1ea3f2d6ee46e1b81365734485fcaf7f7ed107b59",
+      "size_bytes": 15759,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/parameter_efficiency_improvement.png",
+      "plotted_values": 6,
+      "sha256": "5d8e842e76c5dd0ee90b345716f106ce04a38834d02771b907e886cfa8315e8e",
+      "size_bytes": 158185,
+      "status": "PASS"
+    },
+    {
+      "path": "final/figures/parameter_efficiency_improvement.pdf",
+      "plotted_values": 6,
+      "sha256": "a8b14d96497e0db9e625eab8be87d66270a8beaec1805cc213b387338bc92bad",
+      "size_bytes": 13038,
+      "status": "PASS"
+    }
+  ],
+  "nan_or_inf": false,
+  "source": "canonical improvement, Part 2, parameter, and orthogonality tables",
+  "status": "PASS",
+  "timestamp": "2026-09-01T21:17:11Z"
+}

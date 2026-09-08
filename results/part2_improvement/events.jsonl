@@ -1,0 +1,17 @@
+{"message":"Frozen CR-AOFT protocol before new final test access","stage":"protocol_freeze","status":"PASS","timestamp":"2026-09-01T08:51:06Z"}
+{"message":"Frozen CR-AOFT protocol before new final test access","stage":"protocol_freeze","status":"PASS","timestamp":"2026-09-01T08:51:24Z"}
+{"message":"Frozen CR-AOFT protocol before new final test access","stage":"protocol_freeze","status":"PASS","timestamp":"2026-09-01T08:52:48Z"}
+{"message":"Created frozen 18-run validation-only lambda plan","rows":18,"stage":"lambda_selection_execution","status":"PASS","timestamp":"2026-09-01T08:52:48Z"}
+{"job_id":"1799430","max_concurrent":4,"message":"Submitted validation-only Slurm array","rows":18,"stage":"lambda_selection_execution","status":"IN_PROGRESS","timestamp":"2026-09-01T08:53:36Z"}
+{"message":"Selected six positive lambdas using validation only","stage":"lambda_selection_validation","status":"PASS","timestamp":"2026-09-01T09:18:37Z"}
+{"job_id":"1799486","message":"Submitted preregistered no-test pilot","rows":1,"stage":"gpu_pilot","status":"IN_PROGRESS","timestamp":"2026-09-01T09:19:40Z"}
+{"failed_job":"1799486_0","message":"Canonical pilot plan schema corrected and revalidated","stage":"gpu_pilot","status":"PASS","tests":"84/84","timestamp":"2026-09-01T15:55:18Z"}
+{"failed_job":"1799486_0","job_id":"1799803","message":"Submitted exactly one corrected no-test pilot retry","stage":"gpu_pilot","status":"IN_PROGRESS","timestamp":"2026-09-01T15:55:42Z"}
+{"epochs":"2/2","job_id":"1799803","message":"Corrected no-test pilot validated","stage":"gpu_pilot","status":"PASS","test_accesses":0,"timestamp":"2026-09-01T16:42:14Z"}
+{"message":"Created frozen 72-run final plan before test access","rows":72,"stage":"final_execution","status":"PASS","timestamp":"2026-09-01T16:42:22Z"}
+{"job_id":"1799848","max_concurrent":4,"message":"Submitted frozen 72-run final Slurm array","rows":72,"stage":"final_execution","status":"IN_PROGRESS","timestamp":"2026-09-01T16:43:06Z"}
+{"completed":9,"dataset_opens":9,"duplicate_accesses":0,"job_id":"1799848","message":"External GPU resource checkpoint; final array remains queued without resubmission","pending":61,"running":2,"stage":"final_execution","status":"IN_PROGRESS","timestamp":"2026-09-01T17:09:00Z"}
+{"failed_tasks":[27,29],"message":"Numerical AMP overflow recovery corrected and revalidated","scientific_hyperparameters_changed":false,"stage":"final_execution","status":"PASS","tests":"85/85","timestamp":"2026-09-01T19:28:18Z"}
+{"array_tasks":[27,29],"job_id":"1799981","message":"Submitted numerical-only retry for exactly failed tasks 27 and 29","stage":"final_execution","status":"IN_PROGRESS","test_accesses_before_retry":0,"timestamp":"2026-09-01T19:29:36Z"}
+{"array_tasks":[27,29],"dataset_opens":70,"duplicate_accesses":0,"estimated_start":"2026-09-02T07:31:45","job_id":"1799981","message":"Two-task retry pending on external Slurm GPU resources","stage":"final_execution","status":"IN_PROGRESS","timestamp":"2026-09-01T19:30:26Z"}
+{"duplicate_accesses":0,"final_results":72,"job_id":"1799981","message":"Validated 72/72 final results and exact access firewall","pilot_test_accesses":0,"stage":"final_execution","status":"PASS","timestamp":"2026-09-01T21:16:17Z","tuning_test_accesses":0,"unique_test_accesses":72}

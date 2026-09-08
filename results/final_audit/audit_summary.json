@@ -1,0 +1,929 @@
+{
+  "access": {
+    "dataset_opens": 72,
+    "duplicate_completions": 0,
+    "duplicate_opens": 0,
+    "evaluation_completions": 72,
+    "failed_tasks": [
+      {
+        "access_after_training": true,
+        "failed_final_artifact_absent": true,
+        "failed_status": "FAIL",
+        "failed_test_artifact_absent": true,
+        "failure_type": "FloatingPointError",
+        "last_complete_epoch": 29,
+        "retry_job": "1799981",
+        "retry_task": "27",
+        "scientific_config_unchanged": true,
+        "seed": 43,
+        "task": 27
+      },
+      {
+        "access_after_training": true,
+        "failed_final_artifact_absent": true,
+        "failed_status": "FAIL",
+        "failed_test_artifact_absent": true,
+        "failure_type": "FloatingPointError",
+        "last_complete_epoch": 28,
+        "retry_job": "1799981",
+        "retry_task": "29",
+        "scientific_config_unchanged": true,
+        "seed": 44,
+        "task": 29
+      }
+    ],
+    "log_events": 144,
+    "pilot_accesses": 0,
+    "status": "PASS",
+    "tuning_accesses": 0,
+    "unique_completion_hashes": 72,
+    "unique_open_hashes": 72
+  },
+  "errors": [],
+  "figures": [
+    {
+      "figure": "improvement_at_50_samples",
+      "formats": "PNG+PDF",
+      "labels_verified": true,
+      "scientifically_correct": true,
+      "source": "raw Part 2 + raw follow-up final_result.json; mean \u00b1 sample SD over 3 seeds",
+      "status": "PASS",
+      "values_verified": true
+    },
+    {
+      "figure": "improvement_at_100_samples",
+      "formats": "PNG+PDF",
+      "labels_verified": true,
+      "scientifically_correct": true,
+      "source": "raw Part 2 + raw follow-up final_result.json; mean \u00b1 sample SD over 3 seeds",
+      "status": "PASS",
+      "values_verified": true
+    },
+    {
+      "figure": "cr_aoft_gain_by_dataset",
+      "formats": "PNG+PDF",
+      "labels_verified": true,
+      "scientifically_correct": true,
+      "source": "independently paired CR-AOFT \u2212 original AOFT gains; mean \u00b1 sample SD over 3 seeds",
+      "status": "PASS",
+      "values_verified": true
+    },
+    {
+      "figure": "consistency_vs_augmentation_gain",
+      "formats": "PNG+PDF",
+      "labels_verified": true,
+      "scientifically_correct": true,
+      "source": "independently paired CR-AOFT \u2212 AOFT+AUG gains; mean \u00b1 sample SD over 3 seeds",
+      "status": "PASS",
+      "values_verified": true
+    },
+    {
+      "figure": "low_data_before_after_curves",
+      "formats": "PNG+PDF",
+      "labels_verified": true,
+      "scientifically_correct": true,
+      "source": "raw Part 2 means (5 budgets) + raw CR-AOFT means (50/100)",
+      "status": "PASS",
+      "values_verified": true
+    },
+    {
+      "figure": "orthogonality_preservation",
+      "formats": "PNG+PDF",
+      "labels_verified": true,
+      "scientifically_correct": true,
+      "source": "independently reconstructed seed-42 checkpoint projections",
+      "status": "PASS",
+      "values_verified": true
+    },
+    {
+      "figure": "parameter_efficiency_improvement",
+      "formats": "PNG+PDF",
+      "labels_verified": true,
+      "scientifically_correct": true,
+      "source": "independently instantiated ViT-B/16 models",
+      "status": "PASS",
+      "values_verified": true
+    }
+  ],
+  "gains": {
+    "classification": "PARTIAL_SUCCESS",
+    "detailed_accuracy": [
+      {
+        "augmentation_only_mean": 46.63120567375886,
+        "augmentation_only_std": 0.5027463432183634,
+        "budget": 100,
+        "cr_aoft_mean": 46.702127659574465,
+        "cr_aoft_std": 0.4255319148936145,
+        "dataset": "dtd",
+        "family": "LoRA",
+        "n_seeds": 3,
+        "original_aoft_mean": 45.99290780141844,
+        "original_aoft_std": 0.49423261931795565,
+        "vanilla_mean": 47.4113475177305,
+        "vanilla_std": 0.4523883270274156
+      },
+      {
+        "augmentation_only_mean": 46.56028368794326,
+        "augmentation_only_std": 0.11072691486521825,
+        "budget": 100,
+        "cr_aoft_mean": 46.61347517730496,
+        "cr_aoft_std": 0.2677246253642105,
+        "dataset": "dtd",
+        "family": "Adapter",
+        "n_seeds": 3,
+        "original_aoft_mean": 46.347517730496456,
+        "original_aoft_std": 0.3541663892808177,
+        "vanilla_mean": 47.234042553191486,
+        "vanilla_std": 0.1063829787234063
+      },
+      {
+        "augmentation_only_mean": 34.13120567375886,
+        "augmentation_only_std": 0.13386231268210688,
+        "budget": 50,
+        "cr_aoft_mean": 34.04255319148936,
+        "cr_aoft_std": 0.09213036210472621,
+        "dataset": "dtd",
+        "family": "LoRA",
+        "n_seeds": 3,
+        "original_aoft_mean": 33.91843971631206,
+        "original_aoft_std": 0.32062307305009335,
+        "vanilla_mean": 34.148936170212764,
+        "vanilla_std": 0.43539110488683014
+      },
+      {
+        "augmentation_only_mean": 33.52836879432624,
+        "augmentation_only_std": 0.42994168982206266,
+        "budget": 50,
+        "cr_aoft_mean": 33.49290780141844,
+        "cr_aoft_std": 0.40275945714895645,
+        "dataset": "dtd",
+        "family": "Adapter",
+        "n_seeds": 3,
+        "original_aoft_mean": 33.72340425531915,
+        "original_aoft_std": 0.4727762987933837,
+        "vanilla_mean": 34.34397163120567,
+        "vanilla_std": 0.5380847838827494
+      },
+      {
+        "augmentation_only_mean": 70.83333333333333,
+        "augmentation_only_std": 0.7837075544258831,
+        "budget": 100,
+        "cr_aoft_mean": 70.87037037037037,
+        "cr_aoft_std": 0.6255313242242382,
+        "dataset": "eurosat",
+        "family": "LoRA",
+        "n_seeds": 3,
+        "original_aoft_mean": 70.48148148148148,
+        "original_aoft_std": 0.741434859969167,
+        "vanilla_mean": 88.41358024691358,
+        "vanilla_std": 0.47586947832612375
+      },
+      {
+        "augmentation_only_mean": 79.89506172839506,
+        "augmentation_only_std": 0.3912333796911285,
+        "budget": 100,
+        "cr_aoft_mean": 79.96296296296296,
+        "cr_aoft_std": 0.406142818508541,
+        "dataset": "eurosat",
+        "family": "Adapter",
+        "n_seeds": 3,
+        "original_aoft_mean": 79.29629629629629,
+        "original_aoft_std": 1.1154237293611513,
+        "vanilla_mean": 87.58641975308642,
+        "vanilla_std": 0.5212669662603919
+      },
+      {
+        "augmentation_only_mean": 58.73456790123457,
+        "augmentation_only_std": 0.4932094902577346,
+        "budget": 50,
+        "cr_aoft_mean": 58.74691358024691,
+        "cr_aoft_std": 0.5374625815071694,
+        "dataset": "eurosat",
+        "family": "LoRA",
+        "n_seeds": 3,
+        "original_aoft_mean": 58.04938271604939,
+        "original_aoft_std": 0.326227413869726,
+        "vanilla_mean": 78.57407407407408,
+        "vanilla_std": 0.41861683538730354
+      },
+      {
+        "augmentation_only_mean": 67.75925925925925,
+        "augmentation_only_std": 0.9214707633055399,
+        "budget": 50,
+        "cr_aoft_mean": 67.79012345679013,
+        "cr_aoft_std": 0.9679949249187684,
+        "dataset": "eurosat",
+        "family": "Adapter",
+        "n_seeds": 3,
+        "original_aoft_mean": 67.28395061728395,
+        "original_aoft_std": 0.9052001372752316,
+        "vanilla_mean": 77.8395061728395,
+        "vanilla_std": 0.148533449574268
+      },
+      {
+        "augmentation_only_mean": 33.18888888888889,
+        "augmentation_only_std": 0.9505631858905387,
+        "budget": 100,
+        "cr_aoft_mean": 33.32222222222222,
+        "cr_aoft_std": 0.823794292913611,
+        "dataset": "clevr_count",
+        "family": "LoRA",
+        "n_seeds": 3,
+        "original_aoft_mean": 33.58222222222222,
+        "original_aoft_std": 1.2593884465323846,
+        "vanilla_mean": 38.586666666666666,
+        "vanilla_std": 0.5652531389661736
+      },
+      {
+        "augmentation_only_mean": 35.19777777777778,
+        "augmentation_only_std": 1.9022131360115313,
+        "budget": 100,
+        "cr_aoft_mean": 35.553333333333335,
+        "cr_aoft_std": 2.193029360901894,
+        "dataset": "clevr_count",
+        "family": "Adapter",
+        "n_seeds": 3,
+        "original_aoft_mean": 33.98,
+        "original_aoft_std": 1.8943541848814278,
+        "vanilla_mean": 38.34444444444444,
+        "vanilla_std": 1.2934249681168792
+      },
+      {
+        "augmentation_only_mean": 24.997777777777777,
+        "augmentation_only_std": 0.3505128517747381,
+        "budget": 50,
+        "cr_aoft_mean": 24.953333333333333,
+        "cr_aoft_std": 0.3641123147845705,
+        "dataset": "clevr_count",
+        "family": "LoRA",
+        "n_seeds": 3,
+        "original_aoft_mean": 25.135555555555555,
+        "original_aoft_std": 0.605322075274654,
+        "vanilla_mean": 27.43111111111111,
+        "vanilla_std": 0.6146483487268092
+      },
+      {
+        "augmentation_only_mean": 24.54222222222222,
+        "augmentation_only_std": 1.7651481943871306,
+        "budget": 50,
+        "cr_aoft_mean": 24.88,
+        "cr_aoft_std": 1.6333741491498845,
+        "dataset": "clevr_count",
+        "family": "Adapter",
+        "n_seeds": 3,
+        "original_aoft_mean": 24.34,
+        "original_aoft_std": 1.9028399827626077,
+        "vanilla_mean": 26.59111111111111,
+        "vanilla_std": 1.1742483805648876
+      }
+    ],
+    "family_classifications": {
+      "Adapter": "PARTIAL_SUCCESS",
+      "LoRA": "PARTIAL_SUCCESS"
+    },
+    "strong_checks": {
+      "Adapter": {
+        "budget_50_positive_on_at_least_2_datasets": true,
+        "mean_gain_gt_1": false,
+        "no_budget_100_dataset_below_minus_3": true,
+        "parameter_count_unchanged": true
+      },
+      "LoRA": {
+        "budget_50_positive_on_at_least_2_datasets": true,
+        "mean_gain_gt_1": false,
+        "no_budget_100_dataset_below_minus_3": true,
+        "parameter_count_unchanged": true
+      }
+    },
+    "summaries": [
+      {
+        "bootstrap_ci_high": 0.5427484458453719,
+        "bootstrap_ci_low": -0.04243498817966914,
+        "family": "LoRA",
+        "mean_cr_vs_vanilla": -7.654699238245336,
+        "mean_gain_aug_vs_original": 0.22616495928552696,
+        "mean_gain_cr_vs_aug": 0.020090184747394782,
+        "mean_gain_cr_vs_original": 0.24625514403292176,
+        "median_gain_cr_vs_original": 0.2659574468085104,
+        "n": 18,
+        "row_type": "family_summary",
+        "scope": "overall",
+        "std_gain_cr_vs_original": 0.6561117054805802
+      },
+      {
+        "bootstrap_ci_high": 1.0047456439891447,
+        "bootstrap_ci_low": 0.11277383766745588,
+        "family": "Adapter",
+        "mean_cr_vs_vanilla": -3.941115489011469,
+        "mean_gain_aug_vs_original": 0.418634095087995,
+        "mean_gain_cr_vs_aug": 0.1349715436476685,
+        "mean_gain_cr_vs_original": 0.5536056387356635,
+        "median_gain_cr_vs_original": 0.47222222222222854,
+        "n": 18,
+        "row_type": "family_summary",
+        "scope": "overall",
+        "std_gain_cr_vs_original": 0.9913033651662446
+      },
+      {
+        "bootstrap_ci_high": 0.6839856404868225,
+        "bootstrap_ci_low": 0.13835828736537958,
+        "family": "Combined",
+        "mean_cr_vs_vanilla": -5.797907363628402,
+        "mean_gain_aug_vs_original": 0.322399527186761,
+        "mean_gain_cr_vs_aug": 0.07753086419753163,
+        "mean_gain_cr_vs_original": 0.39993039138429265,
+        "median_gain_cr_vs_original": 0.38629629629629747,
+        "n": 36,
+        "row_type": "family_summary",
+        "scope": "overall",
+        "std_gain_cr_vs_original": 0.8430214838974261
+      },
+      {
+        "bootstrap_ci_high": 0.7464022414849834,
+        "bootstrap_ci_low": -0.18289992119779125,
+        "budget": 100,
+        "family": "LoRA",
+        "mean_cr_vs_vanilla": -7.838958059714559,
+        "mean_gain_aug_vs_original": 0.19893879695298247,
+        "mean_gain_cr_vs_aug": 0.08043078539532426,
+        "mean_gain_cr_vs_original": 0.2793695823483067,
+        "median_gain_cr_vs_original": 0.11111111111111427,
+        "n": 9,
+        "row_type": "budget_summary",
+        "scope": "budget_100",
+        "std_gain_cr_vs_original": 0.749424136854911
+      },
+      {
+        "bootstrap_ci_high": 0.5659329305664988,
+        "bootstrap_ci_low": -0.1654128360038539,
+        "budget": 50,
+        "family": "LoRA",
+        "mean_cr_vs_vanilla": -7.470440416776114,
+        "mean_gain_aug_vs_original": 0.2533911216180715,
+        "mean_gain_cr_vs_aug": -0.0402504159005347,
+        "mean_gain_cr_vs_original": 0.21314070571753677,
+        "median_gain_cr_vs_original": 0.31914893617021534,
+        "n": 9,
+        "row_type": "budget_summary",
+        "scope": "budget_50",
+        "std_gain_cr_vs_original": 0.5921753548899172
+      },
+      {
+        "bootstrap_ci_high": 0.5528535154539872,
+        "bootstrap_ci_low": -0.06190701339637449,
+        "family": "LoRA",
+        "mean_gain_cr_vs_original": 0.24625514403292176,
+        "median_gain_cr_vs_original": 0.2565011820330968,
+        "n": 6,
+        "row_type": "sensitivity_summary",
+        "scope": "seed_averaged_sensitivity",
+        "std_gain_cr_vs_original": 0.4226431589008356
+      },
+      {
+        "bootstrap_ci_high": 1.4277156115926806,
+        "bootstrap_ci_low": 0.28838105244724865,
+        "budget": 100,
+        "family": "Adapter",
+        "mean_cr_vs_vanilla": -3.678378425707031,
+        "mean_gain_aug_vs_original": 0.6764363891077834,
+        "mean_gain_cr_vs_aug": 0.15888275982838784,
+        "mean_gain_cr_vs_original": 0.8353191489361712,
+        "median_gain_cr_vs_original": 0.5740740740740762,
+        "n": 9,
+        "row_type": "budget_summary",
+        "scope": "budget_100",
+        "std_gain_cr_vs_original": 0.9294491743670449
+      },
+      {
+        "bootstrap_ci_high": 0.9242693284300879,
+        "bootstrap_ci_low": -0.33306190351107645,
+        "budget": 50,
+        "family": "Adapter",
+        "mean_cr_vs_vanilla": -4.203852552315907,
+        "mean_gain_aug_vs_original": 0.1608318010682067,
+        "mean_gain_cr_vs_aug": 0.11106032746694912,
+        "mean_gain_cr_vs_original": 0.2718921285351558,
+        "median_gain_cr_vs_original": 0.4444444444444571,
+        "n": 9,
+        "row_type": "budget_summary",
+        "scope": "budget_50",
+        "std_gain_cr_vs_original": 1.0226234018228042
+      },
+      {
+        "bootstrap_ci_high": 1.0264661588302268,
+        "bootstrap_ci_low": 0.14614657210401896,
+        "family": "Adapter",
+        "mean_gain_cr_vs_original": 0.5536056387356635,
+        "median_gain_cr_vs_original": 0.5230864197530891,
+        "n": 6,
+        "row_type": "sensitivity_summary",
+        "scope": "seed_averaged_sensitivity",
+        "std_gain_cr_vs_original": 0.5920506608408014
+      },
+      {
+        "dataset": "dtd",
+        "family": "Combined",
+        "mean_cr_vs_vanilla": -0.5718085106382969,
+        "mean_gain_cr_vs_aug": 0.0,
+        "mean_gain_cr_vs_original": 0.21719858156028296,
+        "n": 12,
+        "row_type": "dataset_summary",
+        "scope": "overall"
+      },
+      {
+        "dataset": "eurosat",
+        "family": "Combined",
+        "mean_cr_vs_vanilla": -13.7608024691358,
+        "mean_gain_cr_vs_aug": 0.037037037037039276,
+        "mean_gain_cr_vs_original": 0.5648148148148161,
+        "n": 12,
+        "row_type": "dataset_summary",
+        "scope": "overall"
+      },
+      {
+        "dataset": "clevr_count",
+        "family": "Combined",
+        "mean_cr_vs_vanilla": -3.0611111111111104,
+        "mean_gain_cr_vs_aug": 0.19555555555555562,
+        "mean_gain_cr_vs_original": 0.41777777777777886,
+        "n": 12,
+        "row_type": "dataset_summary",
+        "scope": "overall"
+      }
+    ]
+  },
+  "improvement_matrix": {
+    "rows": 72,
+    "unique_configuration_hashes": 72
+  },
+  "independent_recomputation": true,
+  "lambdas": [
+    {
+      "criterion": "validation accuracy at epoch 100",
+      "dataset": "dtd",
+      "epoch": 100,
+      "method": "lora_aoft",
+      "selected_lambda": 0.1,
+      "test_access": false,
+      "tie_break": "lower lambda"
+    },
+    {
+      "criterion": "validation accuracy at epoch 100",
+      "dataset": "dtd",
+      "epoch": 100,
+      "method": "adapter_aoft_star",
+      "selected_lambda": 0.1,
+      "test_access": false,
+      "tie_break": "lower lambda"
+    },
+    {
+      "criterion": "validation accuracy at epoch 100",
+      "dataset": "eurosat",
+      "epoch": 100,
+      "method": "lora_aoft",
+      "selected_lambda": 0.1,
+      "test_access": false,
+      "tie_break": "lower lambda"
+    },
+    {
+      "criterion": "validation accuracy at epoch 100",
+      "dataset": "eurosat",
+      "epoch": 100,
+      "method": "adapter_aoft_star",
+      "selected_lambda": 0.1,
+      "test_access": false,
+      "tie_break": "lower lambda"
+    },
+    {
+      "criterion": "validation accuracy at epoch 100",
+      "dataset": "clevr_count",
+      "epoch": 100,
+      "method": "lora_aoft",
+      "selected_lambda": 0.5,
+      "test_access": false,
+      "tie_break": "lower lambda"
+    },
+    {
+      "criterion": "validation accuracy at epoch 100",
+      "dataset": "clevr_count",
+      "epoch": 100,
+      "method": "adapter_aoft_star",
+      "selected_lambda": 1.0,
+      "test_access": false,
+      "tie_break": "lower lambda"
+    }
+  ],
+  "manifest": {
+    "checked": 46,
+    "mismatches": [],
+    "passed": 46
+  },
+  "new_gpu_runs": 0,
+  "new_test_accesses": 0,
+  "orthogonality": {
+    "aggregate": {
+      "cr_aoft": {
+        "fraction_within_10_degrees": 0.9892733134920635,
+        "fraction_within_5_degrees": 0.9623015873015873,
+        "mean_absolute_deviation_from_90": 0.7858775855477063,
+        "mean_frobenius_norm": 2.7606149849792323,
+        "mean_spectral_norm": 1.453792763977415
+      },
+      "original_aoft": {
+        "fraction_within_10_degrees": 0.9905753968253969,
+        "fraction_within_5_degrees": 0.9626116071428571,
+        "mean_absolute_deviation_from_90": 0.7590281549251009,
+        "mean_frobenius_norm": 2.737523265182972,
+        "mean_spectral_norm": 1.4201476110352411
+      }
+    },
+    "rows": [
+      {
+        "angle_pairs": 1344,
+        "budget": 100,
+        "condition": "original_aoft",
+        "dataset": "dtd",
+        "fraction_within_10_degrees": 0.9955357142857143,
+        "fraction_within_5_degrees": 0.9709821428571429,
+        "matrices": 48,
+        "mean_absolute_deviation_from_90": 0.7366164004404567,
+        "mean_frobenius_norm": 3.221274604399999,
+        "mean_spectral_norm": 1.8123466496666272,
+        "method": "lora_aoft"
+      },
+      {
+        "angle_pairs": 1344,
+        "budget": 100,
+        "condition": "cr_aoft",
+        "dataset": "dtd",
+        "fraction_within_10_degrees": 0.9903273809523809,
+        "fraction_within_5_degrees": 0.9538690476190477,
+        "matrices": 48,
+        "mean_absolute_deviation_from_90": 0.9434240369661364,
+        "mean_frobenius_norm": 3.279627333084742,
+        "mean_spectral_norm": 1.89861711114645,
+        "method": "lora_aoft"
+      },
+      {
+        "angle_pairs": 672,
+        "budget": 100,
+        "condition": "original_aoft",
+        "dataset": "dtd",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 0.96875,
+        "matrices": 24,
+        "mean_absolute_deviation_from_90": 0.6591412199995736,
+        "mean_frobenius_norm": 2.472192575534185,
+        "mean_spectral_norm": 1.3632910872499149,
+        "method": "adapter_aoft_star"
+      },
+      {
+        "angle_pairs": 672,
+        "budget": 100,
+        "condition": "cr_aoft",
+        "dataset": "dtd",
+        "fraction_within_10_degrees": 0.9940476190476191,
+        "fraction_within_5_degrees": 0.9657738095238095,
+        "matrices": 24,
+        "mean_absolute_deviation_from_90": 0.7651631794044897,
+        "mean_frobenius_norm": 2.5007933725913367,
+        "mean_spectral_norm": 1.4034034286936123,
+        "method": "adapter_aoft_star"
+      },
+      {
+        "angle_pairs": 1344,
+        "budget": 50,
+        "condition": "original_aoft",
+        "dataset": "dtd",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 0.9992559523809523,
+        "matrices": 48,
+        "mean_absolute_deviation_from_90": 0.1507513952538208,
+        "mean_frobenius_norm": 2.890347868204117,
+        "mean_spectral_norm": 1.1651428105930488,
+        "method": "lora_aoft"
+      },
+      {
+        "angle_pairs": 1344,
+        "budget": 50,
+        "condition": "cr_aoft",
+        "dataset": "dtd",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 0.9992559523809523,
+        "matrices": 48,
+        "mean_absolute_deviation_from_90": 0.2664030910717675,
+        "mean_frobenius_norm": 2.9447177201509476,
+        "mean_spectral_norm": 1.2801547162234783,
+        "method": "lora_aoft"
+      },
+      {
+        "angle_pairs": 672,
+        "budget": 50,
+        "condition": "original_aoft",
+        "dataset": "dtd",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 0.9985119047619048,
+        "matrices": 24,
+        "mean_absolute_deviation_from_90": 0.20306484804427485,
+        "mean_frobenius_norm": 2.275229886174202,
+        "mean_spectral_norm": 1.0334445908665657,
+        "method": "adapter_aoft_star"
+      },
+      {
+        "angle_pairs": 672,
+        "budget": 50,
+        "condition": "cr_aoft",
+        "dataset": "dtd",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 0.9985119047619048,
+        "matrices": 24,
+        "mean_absolute_deviation_from_90": 0.24762859156951172,
+        "mean_frobenius_norm": 2.3011783212423325,
+        "mean_spectral_norm": 1.0758739908536274,
+        "method": "adapter_aoft_star"
+      },
+      {
+        "angle_pairs": 1344,
+        "budget": 100,
+        "condition": "original_aoft",
+        "dataset": "eurosat",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 1.0,
+        "matrices": 48,
+        "mean_absolute_deviation_from_90": 0.29298871944387667,
+        "mean_frobenius_norm": 2.688180302580198,
+        "mean_spectral_norm": 1.0000001514951389,
+        "method": "lora_aoft"
+      },
+      {
+        "angle_pairs": 1344,
+        "budget": 100,
+        "condition": "cr_aoft",
+        "dataset": "eurosat",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 1.0,
+        "matrices": 48,
+        "mean_absolute_deviation_from_90": 0.2875268802883824,
+        "mean_frobenius_norm": 2.689950630068779,
+        "mean_spectral_norm": 1.0000001639127731,
+        "method": "lora_aoft"
+      },
+      {
+        "angle_pairs": 672,
+        "budget": 100,
+        "condition": "original_aoft",
+        "dataset": "eurosat",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 1.0,
+        "matrices": 24,
+        "mean_absolute_deviation_from_90": 0.1731022197152555,
+        "mean_frobenius_norm": 2.2287210325400033,
+        "mean_spectral_norm": 0.9940691962838173,
+        "method": "adapter_aoft_star"
+      },
+      {
+        "angle_pairs": 672,
+        "budget": 100,
+        "condition": "cr_aoft",
+        "dataset": "eurosat",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 1.0,
+        "matrices": 24,
+        "mean_absolute_deviation_from_90": 0.16836442636445956,
+        "mean_frobenius_norm": 2.2327387978633246,
+        "mean_spectral_norm": 0.9909602527817091,
+        "method": "adapter_aoft_star"
+      },
+      {
+        "angle_pairs": 1344,
+        "budget": 50,
+        "condition": "original_aoft",
+        "dataset": "eurosat",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 1.0,
+        "matrices": 48,
+        "mean_absolute_deviation_from_90": 0.38140221041052874,
+        "mean_frobenius_norm": 2.660209278265635,
+        "mean_spectral_norm": 1.0000001179675262,
+        "method": "lora_aoft"
+      },
+      {
+        "angle_pairs": 1344,
+        "budget": 50,
+        "condition": "cr_aoft",
+        "dataset": "eurosat",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 1.0,
+        "matrices": 48,
+        "mean_absolute_deviation_from_90": 0.38256670379862207,
+        "mean_frobenius_norm": 2.66140749057134,
+        "mean_spectral_norm": 1.0000001415610313,
+        "method": "lora_aoft"
+      },
+      {
+        "angle_pairs": 672,
+        "budget": 50,
+        "condition": "original_aoft",
+        "dataset": "eurosat",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 1.0,
+        "matrices": 24,
+        "mean_absolute_deviation_from_90": 0.17693962183396295,
+        "mean_frobenius_norm": 2.158431480328242,
+        "mean_spectral_norm": 0.942939189573129,
+        "method": "adapter_aoft_star"
+      },
+      {
+        "angle_pairs": 672,
+        "budget": 50,
+        "condition": "cr_aoft",
+        "dataset": "eurosat",
+        "fraction_within_10_degrees": 1.0,
+        "fraction_within_5_degrees": 1.0,
+        "matrices": 24,
+        "mean_absolute_deviation_from_90": 0.1650266546412994,
+        "mean_frobenius_norm": 2.1621913462877274,
+        "mean_spectral_norm": 0.943090540667375,
+        "method": "adapter_aoft_star"
+      },
+      {
+        "angle_pairs": 1344,
+        "budget": 100,
+        "condition": "original_aoft",
+        "dataset": "clevr_count",
+        "fraction_within_10_degrees": 0.9568452380952381,
+        "fraction_within_5_degrees": 0.8772321428571429,
+        "matrices": 48,
+        "mean_absolute_deviation_from_90": 1.9471502158194127,
+        "mean_frobenius_norm": 3.5826816111803055,
+        "mean_spectral_norm": 2.3836703722675643,
+        "method": "lora_aoft"
+      },
+      {
+        "angle_pairs": 1344,
+        "budget": 100,
+        "condition": "cr_aoft",
+        "dataset": "clevr_count",
+        "fraction_within_10_degrees": 0.9672619047619048,
+        "fraction_within_5_degrees": 0.8921130952380952,
+        "matrices": 48,
+        "mean_absolute_deviation_from_90": 1.7483091574504825,
+        "mean_frobenius_norm": 3.5995700110991797,
+        "mean_spectral_norm": 2.4066108986735344,
+        "method": "lora_aoft"
+      },
+      {
+        "angle_pairs": 672,
+        "budget": 100,
+        "condition": "original_aoft",
+        "dataset": "clevr_count",
+        "fraction_within_10_degrees": 0.9583333333333334,
+        "fraction_within_5_degrees": 0.8556547619047619,
+        "matrices": 24,
+        "mean_absolute_deviation_from_90": 2.187715004860609,
+        "mean_frobenius_norm": 2.785466884573301,
+        "mean_spectral_norm": 1.867228666941325,
+        "method": "adapter_aoft_star"
+      },
+      {
+        "angle_pairs": 672,
+        "budget": 100,
+        "condition": "cr_aoft",
+        "dataset": "clevr_count",
+        "fraction_within_10_degrees": 0.9598214285714286,
+        "fraction_within_5_degrees": 0.8675595238095238,
+        "matrices": 24,
+        "mean_absolute_deviation_from_90": 2.041047486609875,
+        "mean_frobenius_norm": 2.8441698799530664,
+        "mean_spectral_norm": 1.9470423584183056,
+        "method": "adapter_aoft_star"
+      },
+      {
+        "angle_pairs": 1344,
+        "budget": 50,
+        "condition": "original_aoft",
+        "dataset": "clevr_count",
+        "fraction_within_10_degrees": 0.9851190476190477,
+        "fraction_within_5_degrees": 0.9375,
+        "matrices": 48,
+        "mean_absolute_deviation_from_90": 1.1319188601684942,
+        "mean_frobenius_norm": 3.3369447191556296,
+        "mean_spectral_norm": 1.9907716140151024,
+        "method": "lora_aoft"
+      },
+      {
+        "angle_pairs": 1344,
+        "budget": 50,
+        "condition": "cr_aoft",
+        "dataset": "clevr_count",
+        "fraction_within_10_degrees": 0.9851190476190477,
+        "fraction_within_5_degrees": 0.9419642857142857,
+        "matrices": 48,
+        "mean_absolute_deviation_from_90": 1.0939222613929844,
+        "mean_frobenius_norm": 3.3551592379808426,
+        "mean_spectral_norm": 2.0187249556183815,
+        "method": "lora_aoft"
+      },
+      {
+        "angle_pairs": 672,
+        "budget": 50,
+        "condition": "original_aoft",
+        "dataset": "clevr_count",
+        "fraction_within_10_degrees": 0.9910714285714286,
+        "fraction_within_5_degrees": 0.9434523809523809,
+        "matrices": 24,
+        "mean_absolute_deviation_from_90": 1.0675471431109447,
+        "mean_frobenius_norm": 2.550598939259847,
+        "mean_spectral_norm": 1.488866885503133,
+        "method": "adapter_aoft_star"
+      },
+      {
+        "angle_pairs": 672,
+        "budget": 50,
+        "condition": "cr_aoft",
+        "dataset": "clevr_count",
+        "fraction_within_10_degrees": 0.9747023809523809,
+        "fraction_within_5_degrees": 0.9285714285714286,
+        "matrices": 24,
+        "mean_absolute_deviation_from_90": 1.3211485570144643,
+        "mean_frobenius_norm": 2.5558756788571677,
+        "mean_spectral_norm": 1.481034609178702,
+        "method": "adapter_aoft_star"
+      }
+    ],
+    "scope": "seed 42, 3 datasets x 2 budgets x 2 AOFT families"
+  },
+  "parameters": {
+    "adapter_reduction_percent": 88.1812614819351,
+    "counts": {
+      "adapter": 156768,
+      "adapter_aoft_star": 18528,
+      "lora": 294912,
+      "lora_aoft": 36864
+    },
+    "cr_extra_model_parameters": 0,
+    "cr_model_identity": "CR-AOFT uses the identical lora_aoft/adapter_aoft_star model; consistency is a loss-only term",
+    "lora_reduction_percent": 87.5
+  },
+  "part2": {
+    "original_hypothesis": {
+      "conclusion": "NOT_SUPPORTED",
+      "families": {
+        "Adapter": {
+          "ci_high": 0.7292579458891508,
+          "ci_low": -2.4714810436914445,
+          "mean": -0.8624021539269767,
+          "n": 36
+        },
+        "LoRA": {
+          "ci_high": -1.9126819017599166,
+          "ci_low": -6.41269109535067,
+          "mean": -4.010339725067858,
+          "n": 36
+        }
+      }
+    },
+    "reused_from_part1": 12,
+    "rows": 180
+  },
+  "runtime": {
+    "note": "Original AOFT used RTX 2080 Ti; follow-up used RTX 3080. Original-vs-follow-up ratios are not controlled hardware overhead estimates.",
+    "rows": [
+      {
+        "augmentation_only_mean_seconds": 122.99493392772112,
+        "augmentation_overhead_ratio": 1.7260599705793396,
+        "controlled_original_vs_followup": false,
+        "cr_aoft_mean_seconds": 122.0184663893346,
+        "cr_overhead_ratio": 1.7123566295005146,
+        "cr_vs_augmentation_ratio": 0.9920609125335167,
+        "definition": "arithmetic mean training_runtime_seconds per completed run",
+        "family": "LoRA",
+        "followup_gpu_types": [
+          "NVIDIA GeForce RTX 3080"
+        ],
+        "original_aoft_mean_seconds": 71.25762489378556,
+        "original_gpu_types": [
+          "NVIDIA GeForce RTX 2080 Ti"
+        ]
+      },
+      {
+        "augmentation_only_mean_seconds": 115.96217768872238,
+        "augmentation_overhead_ratio": 1.7603481695690233,
+        "controlled_original_vs_followup": false,
+        "cr_aoft_mean_seconds": 118.35035465494649,
+        "cr_overhead_ratio": 1.7966015673137983,
+        "cr_vs_augmentation_ratio": 1.0205944473777881,
+        "definition": "arithmetic mean training_runtime_seconds per completed run",
+        "family": "Adapter",
+        "followup_gpu_types": [
+          "NVIDIA GeForce RTX 3080"
+        ],
+        "original_aoft_mean_seconds": 65.87456941379544,
+        "original_gpu_types": [
+          "NVIDIA GeForce RTX 2080 Ti"
+        ]
+      }
+    ]
+  },
+  "status": "PASS"
+}

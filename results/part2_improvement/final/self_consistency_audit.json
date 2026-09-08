@@ -1,0 +1,18 @@
+{
+  "aggregate_rows": 24,
+  "errors": [],
+  "improvement_rows": 36,
+  "orthogonality_rows": 24,
+  "raw_rows": 72,
+  "recomputed": [
+    "means",
+    "sample standard deviations",
+    "paired gains",
+    "parameter counts",
+    "runtime",
+    "orthogonality finiteness"
+  ],
+  "status": "PASS",
+  "test_access_claims": 72,
+  "timestamp": "2026-09-01T21:19:44Z"
+}

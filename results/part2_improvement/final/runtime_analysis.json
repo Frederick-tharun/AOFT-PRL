@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "augmentation_only_mean_seconds": 122.99493392772112,
+      "augmentation_overhead_ratio": 1.7260599705793396,
+      "cr_aoft_mean_seconds": 122.0184663893346,
+      "cr_overhead_ratio": 1.7123566295005146,
+      "cr_vs_augmentation_ratio": 0.9920609125335167,
+      "family": "LoRA",
+      "original_aoft_mean_seconds": 71.25762489378556
+    },
+    {
+      "augmentation_only_mean_seconds": 115.96217768872238,
+      "augmentation_overhead_ratio": 1.7603481695690233,
+      "cr_aoft_mean_seconds": 118.35035465494649,
+      "cr_overhead_ratio": 1.7966015673137983,
+      "cr_vs_augmentation_ratio": 1.0205944473777881,
+      "family": "Adapter",
+      "original_aoft_mean_seconds": 65.87456941379544
+    }
+  ],
+  "status": "PASS"
+}

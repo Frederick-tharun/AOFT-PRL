@@ -1,0 +1,2 @@
+{"epoch":1,"timestamp":"2026-09-01T15:58:02Z","train_accuracy_percent":2.0,"train_amp_overflow_steps":0,"train_ce_loss":3.849609375,"train_consistency_loss":-2.5362198341483125e-10,"train_learning_rate":0.003,"train_loss":3.849609375,"train_num_examples":50}
+{"epoch":2,"timestamp":"2026-09-01T15:58:03Z","train_accuracy_percent":100.0,"train_amp_overflow_steps":0,"train_ce_loss":3.627285194396973,"train_consistency_loss":1.4835259644314647e-05,"train_learning_rate":0.001500005,"train_loss":3.6272925758361816,"train_num_examples":50}

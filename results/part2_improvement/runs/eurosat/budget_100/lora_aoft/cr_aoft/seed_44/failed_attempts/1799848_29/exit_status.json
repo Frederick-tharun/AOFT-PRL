@@ -1,0 +1,8 @@
+{
+  "error": "invalid trainable gradients",
+  "error_type": "FloatingPointError",
+  "exit_code": 1,
+  "status": "FAIL",
+  "timestamp": "2026-09-01T17:26:15Z",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part2_consistency.py\", line 858, in main\n    else train(args.config)\n         ^^^^^^^^^^^^^^^^^^\n  File \"/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part2_consistency.py\", line 580, in train\n    metrics = _train_epoch_consistency(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part2_consistency.py\", line 492, in _train_epoch_consistency\n    raise FloatingPointError(\"invalid trainable gradients\")\nFloatingPointError: invalid trainable gradients\n"
+}

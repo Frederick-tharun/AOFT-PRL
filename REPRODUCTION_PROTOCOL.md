@@ -80,7 +80,7 @@ MHA+FFN Adapter implementation are appendix ablations, not Table-2 defaults.
 
 ## Leakage-free VTAB workflow
 
-The framework records, but does not yet execute, two experiment stages:
+The framework records and enforces two experiment stages:
 
 - Tune: train on `train800.txt`, select only with `val200.txt`, and never load
   or evaluate `test.txt`.
@@ -95,5 +95,14 @@ than 30 percentage points from its own peak while final training loss exceeds
 both three times its own minimum and 1.0. The gate reads neither validation nor
 test metrics and does not alter the model, optimizer, schedule, data, or method.
 
-Dataset preparation, TensorFlow installation, training, hyperparameter search,
-and Slurm submission are outside the scope of this implementation phase.
+The workflow has been executed for every runnable dataset. Sixteen of the 19
+VTAB tasks were available; `diabetic_retinopathy`, `dmlab`, and `resisc45`
+remain externally blocked by unavailable official manual archives. The final
+status is `PASS_WITH_EXTERNAL_BLOCKERS`, with no missing runnable experiment.
+The execution record and exact archive requirements are in
+`results/part1/final/completion_status.json`.
+
+Dataset preparation, guarded training and evaluation, aggregation, and Slurm
+entry points are implemented in `scripts/`. The completed Part 2 low-data and
+CR-AOFT follow-up protocols are preserved under `results/part2/` and
+`results/part2_improvement/`, respectively.

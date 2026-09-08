@@ -1,0 +1,65 @@
+{
+  "base_part2_commit": "2263048d99a912108088830f1f6f0c423827ad3a",
+  "branch": "aoft-lowdata-consistency",
+  "created_at": "2026-09-01T08:51:06Z",
+  "current_stage": "completion",
+  "failed_attempts": [
+    {
+      "job_id": "1799848_27",
+      "task_id": 27,
+      "test_accessed": false
+    },
+    {
+      "job_id": "1799848_29",
+      "task_id": 29,
+      "test_accessed": false
+    }
+  ],
+  "failed_required_runs": [],
+  "retry_counts": {
+    "final_execution": 1,
+    "gpu_pilot": 1
+  },
+  "schema_version": 1,
+  "slurm_job_ids": [
+    {
+      "job_id": "1799430",
+      "stage": "lambda_selection"
+    },
+    {
+      "job_id": "1799486",
+      "stage": "gpu_pilot"
+    },
+    {
+      "job_id": "1799803",
+      "stage": "gpu_pilot_retry"
+    },
+    {
+      "job_id": "1799848",
+      "stage": "final_execution"
+    },
+    {
+      "array_tasks": [
+        27,
+        29
+      ],
+      "job_id": "1799981",
+      "stage": "final_execution_retry"
+    }
+  ],
+  "stages": {
+    "aggregation": "PASS",
+    "completion": "PASS",
+    "cpu_tests": "PASS",
+    "figure_generation": "PASS",
+    "final_execution": "PASS",
+    "gpu_pilot": "PASS",
+    "independent_validation": "PASS",
+    "lambda_selection_execution": "PASS",
+    "lambda_selection_validation": "PASS",
+    "orthogonality": "PASS",
+    "protocol_freeze": "PASS",
+    "repository_safety": "PASS"
+  },
+  "updated_at": "2026-09-08T19:58:41Z"
+}

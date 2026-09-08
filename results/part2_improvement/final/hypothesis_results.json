@@ -1,0 +1,167 @@
+{
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20260901,
+  "classification": "PARTIAL_SUCCESS",
+  "combined_mean_gain_aug_vs_original": 0.322399527186761,
+  "combined_mean_gain_cr_vs_aug": 0.07753086419753163,
+  "combined_mean_gain_cr_vs_original": 0.39993039138429265,
+  "family_classifications": {
+    "Adapter": "PARTIAL_SUCCESS",
+    "LoRA": "PARTIAL_SUCCESS"
+  },
+  "family_success_details": {
+    "Adapter": {
+      "budget_100_dataset_gains": {
+        "clevr_count": 1.5733333333333352,
+        "dtd": 0.2659574468085116,
+        "eurosat": 0.6666666666666666
+      },
+      "mean_gain_aug_vs_original": 0.418634095087995,
+      "mean_gain_cr_vs_aug": 0.1349715436476685,
+      "mean_gain_cr_vs_original": 0.5536056387356635,
+      "positive_budget_50_datasets": 2,
+      "strong_checks": {
+        "budget_50_positive_on_at_least_2_datasets": true,
+        "mean_gain_gt_1": false,
+        "no_budget_100_dataset_below_minus_3": true,
+        "parameter_count_unchanged": true
+      }
+    },
+    "LoRA": {
+      "budget_100_dataset_gains": {
+        "clevr_count": -0.259999999999998,
+        "dtd": 0.7092198581560277,
+        "eurosat": 0.38888888888889045
+      },
+      "mean_gain_aug_vs_original": 0.22616495928552696,
+      "mean_gain_cr_vs_aug": 0.020090184747394782,
+      "mean_gain_cr_vs_original": 0.24625514403292176,
+      "positive_budget_50_datasets": 2,
+      "strong_checks": {
+        "budget_50_positive_on_at_least_2_datasets": true,
+        "mean_gain_gt_1": false,
+        "no_budget_100_dataset_below_minus_3": true,
+        "parameter_count_unchanged": true
+      }
+    }
+  },
+  "primary_bootstrap_unit": "paired dataset-budget-seed observation",
+  "rows": [
+    {
+      "bootstrap_ci_high": 0.5427484458453719,
+      "bootstrap_ci_low": -0.04243498817966914,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260901,
+      "family": "LoRA",
+      "mean_cr_vs_vanilla": -7.654699238245336,
+      "mean_gain_cr_vs_aug": 0.020090184747394782,
+      "mean_gain_cr_vs_original": 0.24625514403292176,
+      "median_gain_cr_vs_original": 0.2659574468085104,
+      "paired_observations": 18,
+      "scope": "overall",
+      "std_gain_cr_vs_original": 0.6561117054805802
+    },
+    {
+      "bootstrap_ci_high": 0.7464022414849834,
+      "bootstrap_ci_low": -0.18289992119779125,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260901,
+      "family": "LoRA",
+      "mean_cr_vs_vanilla": -7.838958059714559,
+      "mean_gain_cr_vs_aug": 0.08043078539532426,
+      "mean_gain_cr_vs_original": 0.2793695823483067,
+      "median_gain_cr_vs_original": 0.11111111111111427,
+      "paired_observations": 9,
+      "scope": "budget_100",
+      "std_gain_cr_vs_original": 0.749424136854911
+    },
+    {
+      "bootstrap_ci_high": 0.5659329305664988,
+      "bootstrap_ci_low": -0.1654128360038539,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260901,
+      "family": "LoRA",
+      "mean_cr_vs_vanilla": -7.470440416776114,
+      "mean_gain_cr_vs_aug": -0.0402504159005347,
+      "mean_gain_cr_vs_original": 0.21314070571753677,
+      "median_gain_cr_vs_original": 0.31914893617021534,
+      "paired_observations": 9,
+      "scope": "budget_50",
+      "std_gain_cr_vs_original": 0.5921753548899172
+    },
+    {
+      "bootstrap_ci_high": 0.5528535154539872,
+      "bootstrap_ci_low": -0.06190701339637449,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260901,
+      "family": "LoRA",
+      "mean_cr_vs_vanilla": -7.654699238245336,
+      "mean_gain_cr_vs_aug": 0.020090184747394782,
+      "mean_gain_cr_vs_original": 0.24625514403292176,
+      "median_gain_cr_vs_original": 0.2565011820330968,
+      "paired_observations": 6,
+      "scope": "seed_averaged_sensitivity",
+      "std_gain_cr_vs_original": 0.4226431589008356
+    },
+    {
+      "bootstrap_ci_high": 1.0047456439891447,
+      "bootstrap_ci_low": 0.11277383766745588,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260901,
+      "family": "Adapter",
+      "mean_cr_vs_vanilla": -3.941115489011469,
+      "mean_gain_cr_vs_aug": 0.1349715436476685,
+      "mean_gain_cr_vs_original": 0.5536056387356635,
+      "median_gain_cr_vs_original": 0.47222222222222854,
+      "paired_observations": 18,
+      "scope": "overall",
+      "std_gain_cr_vs_original": 0.9913033651662446
+    },
+    {
+      "bootstrap_ci_high": 1.4277156115926806,
+      "bootstrap_ci_low": 0.28838105244724865,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260901,
+      "family": "Adapter",
+      "mean_cr_vs_vanilla": -3.678378425707031,
+      "mean_gain_cr_vs_aug": 0.15888275982838784,
+      "mean_gain_cr_vs_original": 0.8353191489361712,
+      "median_gain_cr_vs_original": 0.5740740740740762,
+      "paired_observations": 9,
+      "scope": "budget_100",
+      "std_gain_cr_vs_original": 0.9294491743670449
+    },
+    {
+      "bootstrap_ci_high": 0.9242693284300879,
+      "bootstrap_ci_low": -0.33306190351107645,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260901,
+      "family": "Adapter",
+      "mean_cr_vs_vanilla": -4.203852552315907,
+      "mean_gain_cr_vs_aug": 0.11106032746694912,
+      "mean_gain_cr_vs_original": 0.2718921285351558,
+      "median_gain_cr_vs_original": 0.4444444444444571,
+      "paired_observations": 9,
+      "scope": "budget_50",
+      "std_gain_cr_vs_original": 1.0226234018228042
+    },
+    {
+      "bootstrap_ci_high": 1.0264661588302268,
+      "bootstrap_ci_low": 0.14614657210401896,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20260901,
+      "family": "Adapter",
+      "mean_cr_vs_vanilla": -3.941115489011469,
+      "mean_gain_cr_vs_aug": 0.1349715436476685,
+      "mean_gain_cr_vs_original": 0.5536056387356635,
+      "median_gain_cr_vs_original": 0.5230864197530891,
+      "paired_observations": 6,
+      "scope": "seed_averaged_sensitivity",
+      "std_gain_cr_vs_original": 0.5920506608408014
+    }
+  ],
+  "scope_limit": "DTD, EuroSAT, and CLEVR Count only",
+  "sensitivity_bootstrap_unit": "dataset-budget cell after averaging three seeds",
+  "status": "PASS",
+  "timestamp": "2026-09-01T21:16:27Z"
+}

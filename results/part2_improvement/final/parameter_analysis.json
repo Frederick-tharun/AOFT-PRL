@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "cr_aoft_peft_parameters": 36864,
+      "extra_trainable_parameters": 0,
+      "family": "LoRA",
+      "original_aoft_method": "lora_aoft",
+      "original_aoft_peft_parameters": 36864,
+      "reduction_vs_vanilla_percent": 87.5,
+      "unchanged": true,
+      "vanilla_method": "lora",
+      "vanilla_peft_parameters": 294912
+    },
+    {
+      "cr_aoft_peft_parameters": 18528,
+      "extra_trainable_parameters": 0,
+      "family": "Adapter",
+      "original_aoft_method": "adapter_aoft_star",
+      "original_aoft_peft_parameters": 18528,
+      "reduction_vs_vanilla_percent": 88.1812614819351,
+      "unchanged": true,
+      "vanilla_method": "adapter",
+      "vanilla_peft_parameters": 156768
+    }
+  ],
+  "status": "PASS"
+}
