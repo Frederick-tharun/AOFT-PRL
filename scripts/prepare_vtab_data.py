@@ -429,7 +429,72 @@ def _sun_archive_without_configured_sources(
         yield filepath, file_object
 
 
+def manual_source_status(dataset: str, source_root: Path) -> tuple[bool, str]:
+    """Check whether the official manually-acquired files for a manual task exist."""
+
+    manual_dir = source_root.resolve() / "tfds" / "downloads" / "manual"
+    if dataset == "resisc45":
+        required = manual_dir / "NWPU-RESISC45"
+        ready = required.is_dir() and any(required.iterdir())
+        message = (
+            "resisc45 requires the official NWPU-RESISC45 archive, extracted so "
+            f"that {required} is a directory of 45 class subfolders of .jpg "
+            "images. Download it manually from "
+            "https://1drv.ms/u/s!AmgKYzARBl5ca3HNaHIlzp_IXjs and extract it "
+            f"there."
+        )
+        return ready, message
+    if dataset == "diabetic_retinopathy":
+        train_dir = manual_dir / "train"
+        test_dir = manual_dir / "test"
+        labels_csv = manual_dir / "trainLabels.csv"
+        ready = (
+            train_dir.is_dir() and any(train_dir.iterdir())
+            and test_dir.is_dir() and any(test_dir.iterdir())
+            and labels_csv.is_file()
+        )
+        message = (
+            "diabetic_retinopathy requires the official Kaggle "
+            "diabetic-retinopathy-detection competition data, unpacked so that "
+            f"{train_dir} and {test_dir} contain the .jpeg train/test images "
+            f"and {labels_csv} exists. Download it manually from "
+            "https://www.kaggle.com/c/diabetic-retinopathy-detection/data."
+        )
+        return ready, message
+    raise ValueError(f"no manual-source requirement defined for {dataset}")
+
+
 def _install_local_source(builder: Any, spec: TaskSpec, archive: Path, tfds: Any) -> None:
+    if spec.name == "dmlab":
+        def _dmlab_local_split_generators(
+            self: Any, dl_manager: Any
+        ) -> list[Any]:
+            resource = tfds.download.Resource(
+                path=str(archive),
+                extract_method=tfds.download.ExtractMethod.TAR_GZ,
+            )
+            path = dl_manager.extract(resource)
+            return [
+                tfds.core.SplitGenerator(
+                    name=tfds.Split.TRAIN,
+                    gen_kwargs={"images_dir_path": path, "split_name": "train"},
+                ),
+                tfds.core.SplitGenerator(
+                    name=tfds.Split.VALIDATION,
+                    gen_kwargs={
+                        "images_dir_path": path, "split_name": "validation",
+                    },
+                ),
+                tfds.core.SplitGenerator(
+                    name=tfds.Split.TEST,
+                    gen_kwargs={"images_dir_path": path, "split_name": "test"},
+                ),
+            ]
+
+        builder._split_generators = types.MethodType(
+            _dmlab_local_split_generators, builder
+        )
+        return
     if spec.name == "eurosat":
         def _eurosat_local_split_generators(
             self: Any, dl_manager: Any
@@ -544,7 +609,9 @@ def prepare_dataset(
         spec, verified_source_archive
     )
     if spec.manual:
-        raise RuntimeError(f"{spec.name} requires manual acquisition: {spec.notes}")
+        ready, message = manual_source_status(spec.name, source_root)
+        if not ready:
+            raise RuntimeError(message)
     if _is_complete(data_root, spec) and not force:
         return {"dataset": spec.name, "status": "SKIPPED_VALID"}
     if task_dir.exists() and any(task_dir.iterdir()) and not force:

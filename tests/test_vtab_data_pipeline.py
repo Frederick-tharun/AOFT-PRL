@@ -146,8 +146,11 @@ class VtabRegistryTests(unittest.TestCase):
         self.assertNotIn("builder_train", LOGICAL_EXCLUSION_SPLITS)
 
     def test_verified_fallbacks_are_immutable_and_checksum_pinned(self) -> None:
-        self.assertEqual(set(VERIFIED_SOURCE_FALLBACKS), {"eurosat", "sun397"})
-        for record in VERIFIED_SOURCE_FALLBACKS.values():
+        self.assertEqual(
+            set(VERIFIED_SOURCE_FALLBACKS), {"eurosat", "sun397", "dmlab"}
+        )
+        for name in ("eurosat", "sun397"):
+            record = VERIFIED_SOURCE_FALLBACKS[name]
             self.assertEqual(
                 record["classification"],
                 "CHECKSUM_VERIFIED_IMMUTABLE_MIRROR",
@@ -155,6 +158,21 @@ class VtabRegistryTests(unittest.TestCase):
             self.assertEqual(len(record["sha256"]), 64)
             self.assertGreater(record["size_bytes"], 0)
             self.assertIn("/resolve/", record["url"])
+            self.assertNotIn("manual_placement_only", record)
+
+    def test_dmlab_verified_fallback_is_manual_local_archive_only(self) -> None:
+        record = VERIFIED_SOURCE_FALLBACKS["dmlab"]
+        self.assertEqual(record["filename"], "dmlab.tar.gz")
+        self.assertEqual(record["classification"], "MANUAL_LOCAL_ARCHIVE_REQUIRED")
+        self.assertEqual(record["size_bytes"], 3_017_022_789)
+        self.assertEqual(
+            record["sha256"],
+            "638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4",
+        )
+        self.assertIs(record["manual_placement_only"], True)
+        self.assertNotEqual(
+            record["classification"], "CHECKSUM_VERIFIED_IMMUTABLE_MIRROR"
+        )
 
     def test_verified_archive_requires_matching_stat_bound_sidecar(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:

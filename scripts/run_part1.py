@@ -324,6 +324,14 @@ def _ensure_verified_archive(dataset: str) -> Dict[str, Any]:
             record = {}
     reused = _archive_verification_matches(archive, record, expected)
     if not reused:
+        if expected.get("manual_placement_only") and not archive.is_file():
+            raise RuntimeError(
+                "{} requires the official archive to be placed manually at {} "
+                "(expected size {} bytes, SHA-256 {}); no automatic download is "
+                "attempted for this dataset.".format(
+                    dataset, archive, expected["size_bytes"], expected["sha256"],
+                )
+            )
         candidate = archive if archive.is_file() else partial
         if not candidate.is_file() or candidate.stat().st_size != expected["size_bytes"]:
             if archive.is_file():
@@ -381,7 +389,10 @@ def _ensure_verified_archive(dataset: str) -> Dict[str, Any]:
 
 def prepare_one(dataset: str) -> Dict[str, Any]:
     if get_dataset(dataset).manual:
-        raise RuntimeError("manual-source tasks require validated official source input")
+        from scripts.prepare_vtab_data import manual_source_status
+        ready, message = manual_source_status(dataset, SOURCE_ROOT)
+        if not ready:
+            raise RuntimeError(message)
     environment = _legacy_environment()
     source_acquisition = _ensure_verified_archive(dataset)
     import tensorflow_datasets as tfds

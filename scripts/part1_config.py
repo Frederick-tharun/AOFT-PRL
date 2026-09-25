@@ -61,6 +61,19 @@ VERIFIED_SOURCE_FALLBACKS = {
             "to official paths returning HTTP 404."
         ),
     },
+    "dmlab": {
+        "filename": "dmlab.tar.gz",
+        "url": "https://storage.googleapis.com/dmlab-vtab/dmlab.tar.gz",
+        "sha256": "638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4",
+        "size_bytes": 3_017_022_789,
+        "classification": "MANUAL_LOCAL_ARCHIVE_REQUIRED",
+        "original_failure": (
+            "The official storage.googleapis.com/dmlab-vtab/dmlab.tar.gz source "
+            "is not reachable from this cluster. No substitute mirror is used; "
+            "the exact archive must be placed manually."
+        ),
+        "manual_placement_only": True,
+    },
 }
 
 PAPER_TABLE2_SOURCE = "https://arxiv.org/pdf/2507.13260"
