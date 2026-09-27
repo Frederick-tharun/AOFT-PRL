@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 46.5,
+  "configuration_hash": "473928bb2c1b2b9c98e3886e9ffcdd55fbcd4e012415089dc0ad2157212274c2",
+  "dataset": "dmlab",
+  "drop_path": 0.2,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dmlab/adapter/job-1823673_10",
+  "seed": 42,
+  "selected_candidate_index": 1,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/dmlab/adapter.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.0
+}

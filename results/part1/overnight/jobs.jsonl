@@ -32,3 +32,5 @@
 {"job_id":"1795264","purpose":"28 remaining final_train tasks: array indices 32-43,52-67 with concurrency 4","script":"scripts/run_part1_training.sbatch","status":"SUBMITTED","timestamp":"2026-08-27T07:02:35Z"}
 {"job_id":"1796271","purpose":"scientific_validation_only_tuning_44_candidates","script":"scripts/run_part1_training.sbatch","status":"SUBMITTED","timestamp":"2026-08-28T07:52:07Z"}
 {"job_id":"1796652","purpose":"scientific-correction-final-reruns-21","script":"scripts/run_part1_training.sbatch","status":"SUBMITTED","timestamp":"2026-08-28T15:20:38Z"}
+{"job_id":"1823613","purpose":"part1 tune resisc45/diabetic_retinopathy/dmlab x 4 methods x 2 candidates","script":"sbatch --wrap tune_wrap.sh (tune branch of scripts/run_part1_training.sbatch)","status":"SUBMITTED","timestamp":"2026-09-27T09:42:51Z"}
+{"job_id":"1823673","purpose":"part1 final_train+guarded test eval resisc45/diabetic_retinopathy/dmlab x 4 methods","script":"sbatch --wrap final_wrap.sh (final_train branch of scripts/run_part1_training.sbatch)","status":"SUBMITTED","timestamp":"2026-09-27T10:11:06Z"}

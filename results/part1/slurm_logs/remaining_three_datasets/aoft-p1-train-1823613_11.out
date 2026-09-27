@@ -1,0 +1,103 @@
+### Starting TaskPrologue of job 1823628 on tg060 at Sun Sep 27 11:50:23 AM CEST 2026
+Running on cores 4-5,12-13,16,20,28-29 with governor ondemand
+Sun Sep 27 11:50:23 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:86:00.0 Off |                  N/A |
+| 42%   62C    P0             64W /  250W |       1MiB /  11264MiB |     10%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+PART1_TRAINING_STAGE=tune DATASET=diabetic_retinopathy METHOD=lora_aoft CANDIDATE=1 RUN_DIR=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/lora_aoft/candidate-1/job-1823613_11 HOST=tg060
+NVIDIA GeForce RTX 2080 Ti, 11264 MiB
+{
+  "batch_size": 16,
+  "dataset": "diabetic_retinopathy",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.0001,
+  "method": "lora_aoft",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/lora_aoft/candidate-1/job-1823613_11",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 16,
+    "drop_path": 0.1,
+    "index": 1,
+    "label": "neighboring_historical_grid",
+    "learning_rate": 0.0001,
+    "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+    "weight_decay": 0.0
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 0.0
+}
+{"best_epoch": 39, "best_validation_accuracy": 74.5, "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/lora_aoft/candidate-1/job-1823613_11/trainable_checkpoint.pt", "configuration_hash": "cdd6108ee302d9cce898a4f3d720e7fff49b5061f1bd6c9c877869463a4eb571", "dataset": "diabetic_retinopathy", "epochs": 100, "final_frozen_digest": "929ffc68cb0c4059d3fc5b63c283e5700e0cb822f2be85c0ee231748420eb547", "final_trainable_digest": "970b7cca9816bbc60c8c53b0578d409ba4559e01810cf7f7e96e2f936e4eb3d8", "gpu_type": "NVIDIA GeForce RTX 2080 Ti", "head_parameters": 3845, "initial_frozen_digest": "929ffc68cb0c4059d3fc5b63c283e5700e0cb822f2be85c0ee231748420eb547", "initial_trainable_digest": "89c7aeb7c0fcc0ccf51e9160447b79e0862fdc56d3716fb7a5a52cf7e8ca7585", "method": "lora_aoft", "peak_gpu_memory_bytes": 2084556288, "runtime_seconds": 684.4965226878412, "stage": "tune", "status": "PASS", "step_diagnostic": {"finite_forward": true, "finite_gradients": true, "first_step_nonzero_gradient_parameters": 2, "head_changed": true, "head_changed_after_first_step": true, "peft_changed": true, "peft_changed_after_first_step": false, "steps_until_peft_change": 2}, "timestamp": "2026-09-27T10:02:02Z", "total_trainable_parameters": 40709, "trainable_peft_parameters": 36864}
+{
+  "best_validation_accuracy": 74.5,
+  "checkpoint_sha256": "1dff2c4ce70287b3d155ad5b52ef38517c6e9d5e3a5553efa5d0922637a30f7d",
+  "configuration_hash": "cdd6108ee302d9cce898a4f3d720e7fff49b5061f1bd6c9c877869463a4eb571",
+  "dataset": "diabetic_retinopathy",
+  "epochs": 100,
+  "final_validation_accuracy": 70.5,
+  "final_validation_loss": 0.8087286376953124,
+  "method": "lora_aoft",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 2084556288,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/lora_aoft/candidate-1/job-1823613_11",
+  "runtime_seconds": 684.4965226878412,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-09-27T10:02:04Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 78.875,
+    "final_train_loss": 0.5933773803710938,
+    "final_train_loss_limit": 1.715847930908203,
+    "minimum_train_loss": 0.5719493103027343,
+    "peak_train_accuracy_percent": 80.5,
+    "status": "PASS",
+    "train_accuracy_drop_points": 1.625,
+    "uses_validation_or_test_metrics": false
+  }
+}
+PART1_TRAINING_COMPLETE=tune/diabetic_retinopathy/lora_aoft/candidate-1
+=== JOB_STATISTICS ===
+=== current date     : Sun Sep 27 12:02:04 PM CEST 2026
+= Job-ID             : 1823628 on tinygpu
+= Job-Name           : aoft-p1-train
+= Job-Command        : (null)
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 04:00:00
+= Elapsed runtime    : 00:11:41
+= Total RAM usage    : 2.9 GiB of requested  GiB (%)   
+= Node list          : tg060
+= Subm/Elig/Start/End: 2026-09-27T11:42:39 / 2026-09-27T11:42:40 / 2026-09-27T11:50:23 / 2026-09-27T12:02:04
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody           389.9G  1000.0G  1500.0G        N/A     778K   5,000K   7,500K        N/A    
+    /home/hpc              53.8G   104.9G   209.7G        N/A     172K     500K   1,000K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 2080 Ti, 00000000:86:00.0, 2429534, 54 %, 32 %, 2778 MiB, 692162 ms

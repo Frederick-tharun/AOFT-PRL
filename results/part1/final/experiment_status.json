@@ -671,92 +671,140 @@
       "status": "PASS"
     },
     {
-      "attempts": [],
-      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "92021478aa88ce4a0dfaeddf073a8c225a95581bc5313c17463f7d91f6d6f734",
+          "final_test_accuracy": 84.87301587301587,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/resisc45/lora/job-1823673_0"
+        }
+      ],
       "category": "specialized",
       "dataset": "resisc45",
       "failed_or_incomplete_run_dirs": [],
       "method": "lora",
-      "run_dir": null,
-      "selected_configuration_hash": null,
-      "status": "BLOCKED_EXTERNAL_INPUT"
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/resisc45/lora/job-1823673_0",
+      "selected_configuration_hash": "92021478aa88ce4a0dfaeddf073a8c225a95581bc5313c17463f7d91f6d6f734",
+      "status": "PASS"
     },
     {
-      "attempts": [],
-      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "3869c239585df70610aa9472618a62770a985f2f3ef06ab6fe7b929fc4564ea4",
+          "final_test_accuracy": 82.39682539682539,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/resisc45/lora_aoft/job-1823673_1"
+        }
+      ],
       "category": "specialized",
       "dataset": "resisc45",
       "failed_or_incomplete_run_dirs": [],
       "method": "lora_aoft",
-      "run_dir": null,
-      "selected_configuration_hash": null,
-      "status": "BLOCKED_EXTERNAL_INPUT"
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/resisc45/lora_aoft/job-1823673_1",
+      "selected_configuration_hash": "3869c239585df70610aa9472618a62770a985f2f3ef06ab6fe7b929fc4564ea4",
+      "status": "PASS"
     },
     {
-      "attempts": [],
-      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "06307693a2b70b17be0d7226bc7b1cb6ac7a46f74d00c8235da30623bd4abb67",
+          "final_test_accuracy": 84.57142857142857,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/resisc45/adapter/job-1823673_2"
+        }
+      ],
       "category": "specialized",
       "dataset": "resisc45",
       "failed_or_incomplete_run_dirs": [],
       "method": "adapter",
-      "run_dir": null,
-      "selected_configuration_hash": null,
-      "status": "BLOCKED_EXTERNAL_INPUT"
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/resisc45/adapter/job-1823673_2",
+      "selected_configuration_hash": "06307693a2b70b17be0d7226bc7b1cb6ac7a46f74d00c8235da30623bd4abb67",
+      "status": "PASS"
     },
     {
-      "attempts": [],
-      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "91149a50f8dc8d534e7fb0ce334a1f07ebb29428b7f7948220ade17adb3654e5",
+          "final_test_accuracy": 81.87301587301587,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/resisc45/adapter_aoft_star/job-1823673_3"
+        }
+      ],
       "category": "specialized",
       "dataset": "resisc45",
       "failed_or_incomplete_run_dirs": [],
       "method": "adapter_aoft_star",
-      "run_dir": null,
-      "selected_configuration_hash": null,
-      "status": "BLOCKED_EXTERNAL_INPUT"
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/resisc45/adapter_aoft_star/job-1823673_3",
+      "selected_configuration_hash": "91149a50f8dc8d534e7fb0ce334a1f07ebb29428b7f7948220ade17adb3654e5",
+      "status": "PASS"
     },
     {
-      "attempts": [],
-      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "f2ef033bb46c7226108333dc40fde6b823d650407dd7be351973982f10a1c739",
+          "final_test_accuracy": 71.87719709397703,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/diabetic_retinopathy/lora/job-1823673_4"
+        }
+      ],
       "category": "specialized",
       "dataset": "diabetic_retinopathy",
       "failed_or_incomplete_run_dirs": [],
       "method": "lora",
-      "run_dir": null,
-      "selected_configuration_hash": null,
-      "status": "BLOCKED_EXTERNAL_INPUT"
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/diabetic_retinopathy/lora/job-1823673_4",
+      "selected_configuration_hash": "f2ef033bb46c7226108333dc40fde6b823d650407dd7be351973982f10a1c739",
+      "status": "PASS"
     },
     {
-      "attempts": [],
-      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "cdd6108ee302d9cce898a4f3d720e7fff49b5061f1bd6c9c877869463a4eb571",
+          "final_test_accuracy": 73.91375673775487,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/diabetic_retinopathy/lora_aoft/job-1823673_5"
+        }
+      ],
       "category": "specialized",
       "dataset": "diabetic_retinopathy",
       "failed_or_incomplete_run_dirs": [],
       "method": "lora_aoft",
-      "run_dir": null,
-      "selected_configuration_hash": null,
-      "status": "BLOCKED_EXTERNAL_INPUT"
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/diabetic_retinopathy/lora_aoft/job-1823673_5",
+      "selected_configuration_hash": "cdd6108ee302d9cce898a4f3d720e7fff49b5061f1bd6c9c877869463a4eb571",
+      "status": "PASS"
     },
     {
-      "attempts": [],
-      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "0d247df57a60c87eeed2fb8c6e7f474ef0d6fd85b25bf4162718df16dfe7eb7f",
+          "final_test_accuracy": 66.95805015233185,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/diabetic_retinopathy/adapter/job-1823673_6"
+        }
+      ],
       "category": "specialized",
       "dataset": "diabetic_retinopathy",
       "failed_or_incomplete_run_dirs": [],
       "method": "adapter",
-      "run_dir": null,
-      "selected_configuration_hash": null,
-      "status": "BLOCKED_EXTERNAL_INPUT"
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/diabetic_retinopathy/adapter/job-1823673_6",
+      "selected_configuration_hash": "0d247df57a60c87eeed2fb8c6e7f474ef0d6fd85b25bf4162718df16dfe7eb7f",
+      "status": "PASS"
     },
     {
-      "attempts": [],
-      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "e4dda8637cf3228b6574ab02954d82ced62ee77bf0870ea8a97656df8ada51c8",
+          "final_test_accuracy": 75.07147879071948,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/diabetic_retinopathy/adapter_aoft_star/job-1823673_7"
+        }
+      ],
       "category": "specialized",
       "dataset": "diabetic_retinopathy",
       "failed_or_incomplete_run_dirs": [],
       "method": "adapter_aoft_star",
-      "run_dir": null,
-      "selected_configuration_hash": null,
-      "status": "BLOCKED_EXTERNAL_INPUT"
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/diabetic_retinopathy/adapter_aoft_star/job-1823673_7",
+      "selected_configuration_hash": "e4dda8637cf3228b6574ab02954d82ced62ee77bf0870ea8a97656df8ada51c8",
+      "status": "PASS"
     },
     {
       "attempts": [
@@ -944,48 +992,72 @@
       "status": "PASS"
     },
     {
-      "attempts": [],
-      "blocker": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "a0ab2fb7a64a8663ba0f716dc88b946598a9b4c0fc15b80988444efbabbd9961",
+          "final_test_accuracy": 51.49769078513305,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dmlab/lora/job-1823673_8"
+        }
+      ],
       "category": "structured",
       "dataset": "dmlab",
       "failed_or_incomplete_run_dirs": [],
       "method": "lora",
-      "run_dir": null,
-      "selected_configuration_hash": null,
-      "status": "BLOCKED_EXTERNAL_INPUT"
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dmlab/lora/job-1823673_8",
+      "selected_configuration_hash": "a0ab2fb7a64a8663ba0f716dc88b946598a9b4c0fc15b80988444efbabbd9961",
+      "status": "PASS"
     },
     {
-      "attempts": [],
-      "blocker": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "38844f2063763008e1e135a8d8a22ae6670152454885ef63a34a479aa7fdb057",
+          "final_test_accuracy": 48.7222344402903,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dmlab/lora_aoft/job-1823673_9"
+        }
+      ],
       "category": "structured",
       "dataset": "dmlab",
       "failed_or_incomplete_run_dirs": [],
       "method": "lora_aoft",
-      "run_dir": null,
-      "selected_configuration_hash": null,
-      "status": "BLOCKED_EXTERNAL_INPUT"
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dmlab/lora_aoft/job-1823673_9",
+      "selected_configuration_hash": "38844f2063763008e1e135a8d8a22ae6670152454885ef63a34a479aa7fdb057",
+      "status": "PASS"
     },
     {
-      "attempts": [],
-      "blocker": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "473928bb2c1b2b9c98e3886e9ffcdd55fbcd4e012415089dc0ad2157212274c2",
+          "final_test_accuracy": 50.0065977567627,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dmlab/adapter/job-1823673_10"
+        }
+      ],
       "category": "structured",
       "dataset": "dmlab",
       "failed_or_incomplete_run_dirs": [],
       "method": "adapter",
-      "run_dir": null,
-      "selected_configuration_hash": null,
-      "status": "BLOCKED_EXTERNAL_INPUT"
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dmlab/adapter/job-1823673_10",
+      "selected_configuration_hash": "473928bb2c1b2b9c98e3886e9ffcdd55fbcd4e012415089dc0ad2157212274c2",
+      "status": "PASS"
     },
     {
-      "attempts": [],
-      "blocker": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
+      "attempts": [
+        {
+          "classification": "VALID_FINAL",
+          "configuration_hash": "36714347d3459c720a2ac550949e796450a58f50d5dbf30276e4e355e02acebe",
+          "final_test_accuracy": 45.86320650978667,
+          "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dmlab/adapter_aoft_star/job-1823673_11"
+        }
+      ],
       "category": "structured",
       "dataset": "dmlab",
       "failed_or_incomplete_run_dirs": [],
       "method": "adapter_aoft_star",
-      "run_dir": null,
-      "selected_configuration_hash": null,
-      "status": "BLOCKED_EXTERNAL_INPUT"
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dmlab/adapter_aoft_star/job-1823673_11",
+      "selected_configuration_hash": "36714347d3459c720a2ac550949e796450a58f50d5dbf30276e4e355e02acebe",
+      "status": "PASS"
     },
     {
       "attempts": [
@@ -1384,5 +1456,5 @@
       "status": "PASS"
     }
   ],
-  "timestamp": "2026-08-28T16:12:47Z"
+  "timestamp": "2026-09-27T10:32:50Z"
 }

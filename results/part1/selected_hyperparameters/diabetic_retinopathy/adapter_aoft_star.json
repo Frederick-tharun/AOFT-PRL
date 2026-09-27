@@ -1,0 +1,112 @@
+{
+  "candidate_count": 2,
+  "candidates": [
+    {
+      "best_validation_accuracy_percent": 77.0,
+      "candidate_index": 0,
+      "configuration_hash": "c43ebab299e30f24afcbd277e20b15f58769931b7758bc3167667dd32fb4f982",
+      "run_config": {
+        "batch_size": 16,
+        "configuration_hash": "c43ebab299e30f24afcbd277e20b15f58769931b7758bc3167667dd32fb4f982",
+        "dataset": "diabetic_retinopathy",
+        "drop_path": 0.1,
+        "epochs": 100,
+        "learning_rate": 0.0003,
+        "method": "adapter_aoft_star",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/adapter_aoft_star/candidate-0/job-1823613_14",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 16,
+          "drop_path": 0.1,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.0003,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.0005
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0005
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/adapter_aoft_star/candidate-0/job-1823613_14",
+      "selection_epoch": 100,
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 72.5
+    },
+    {
+      "best_validation_accuracy_percent": 75.5,
+      "candidate_index": 1,
+      "configuration_hash": "e4dda8637cf3228b6574ab02954d82ced62ee77bf0870ea8a97656df8ada51c8",
+      "run_config": {
+        "batch_size": 16,
+        "configuration_hash": "e4dda8637cf3228b6574ab02954d82ced62ee77bf0870ea8a97656df8ada51c8",
+        "dataset": "diabetic_retinopathy",
+        "drop_path": 0.1,
+        "epochs": 100,
+        "learning_rate": 0.0001,
+        "method": "adapter_aoft_star",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/adapter_aoft_star/candidate-1/job-1823613_15",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 16,
+          "drop_path": 0.1,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.0001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.0
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/adapter_aoft_star/candidate-1/job-1823613_15",
+      "selection_epoch": 100,
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 74.5
+    }
+  ],
+  "dataset": "diabetic_retinopathy",
+  "expanded_validation_search": false,
+  "method": "adapter_aoft_star",
+  "selected_candidate_index": 1,
+  "selected_configuration_hash": "e4dda8637cf3228b6574ab02954d82ced62ee77bf0870ea8a97656df8ada51c8",
+  "selected_run_config": {
+    "batch_size": 16,
+    "configuration_hash": "e4dda8637cf3228b6574ab02954d82ced62ee77bf0870ea8a97656df8ada51c8",
+    "dataset": "diabetic_retinopathy",
+    "drop_path": 0.1,
+    "epochs": 100,
+    "learning_rate": 0.0001,
+    "method": "adapter_aoft_star",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/adapter_aoft_star/candidate-1/job-1823613_15",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 16,
+      "drop_path": 0.1,
+      "index": 1,
+      "label": "neighboring_historical_grid",
+      "learning_rate": 0.0001,
+      "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+      "weight_decay": 0.0
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.0
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/adapter_aoft_star/candidate-1/job-1823613_15",
+  "selected_validation_accuracy_percent": 74.5,
+  "selection_metric": "validation accuracy at the paper-fixed final epoch among training-stable candidates",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-09-27T10:10:25Z",
+  "training_stability_rejections": [],
+  "validation_only_ranking": [
+    1,
+    0
+  ]
+}

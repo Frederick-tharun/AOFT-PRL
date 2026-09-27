@@ -1,0 +1,30 @@
+{
+  "best_validation_accuracy": null,
+  "checkpoint_sha256": "8edc37e4811a58bde005826dfaa72c5f7f4f955e40bac4f5b0c67078fbf4432f",
+  "configuration_hash": "473928bb2c1b2b9c98e3886e9ffcdd55fbcd4e012415089dc0ad2157212274c2",
+  "dataset": "dmlab",
+  "epochs": 100,
+  "final_validation_accuracy": null,
+  "final_validation_loss": null,
+  "method": "adapter",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3299993600,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/dmlab/adapter/job-1823673_10",
+  "runtime_seconds": 357.3393434418831,
+  "stage": "final_train",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-09-27T10:26:16Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 99.8,
+    "final_train_loss": 0.009563537001609803,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.006252810716629028,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.20000000000000284,
+    "uses_validation_or_test_metrics": false
+  }
+}

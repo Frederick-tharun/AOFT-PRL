@@ -1,0 +1,30 @@
+{
+  "best_validation_accuracy": 77.0,
+  "checkpoint_sha256": "8ac2ba6eb13197ef1b2fae5e5a5f42dbfbedc54c47c607bb6bb735198877d9df",
+  "configuration_hash": "3e5eba58d1a7816d1d1cb8ada52a788f40ae58e9b75e68b70d439edd8636d226",
+  "dataset": "diabetic_retinopathy",
+  "epochs": 100,
+  "final_validation_accuracy": 68.0,
+  "final_validation_loss": 1.6700464296340942,
+  "method": "lora",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 2087393280,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/lora/candidate-0/job-1823613_8",
+  "runtime_seconds": 550.1837441048119,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-09-27T10:10:24Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 99.375,
+    "final_train_loss": 0.03557485580444336,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.026181225776672364,
+    "peak_train_accuracy_percent": 99.625,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.25,
+    "uses_validation_or_test_metrics": false
+  }
+}

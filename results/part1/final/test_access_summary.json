@@ -225,8 +225,8 @@
       "c42fb7e7def90568d80850a63b0d10535329421b8b2396c5c1d731cd4310a4cc"
     ]
   ],
-  "num_access_records": 86,
-  "num_validated_final_runs": 64,
+  "num_access_records": 98,
+  "num_validated_final_runs": 76,
   "status": "PASS",
   "test_access_log": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/test_access_log.jsonl",
   "tuning_test_access_detected": false,

@@ -1,0 +1,32 @@
+{
+  "best_epoch": 34,
+  "best_validation_accuracy": 76.5,
+  "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/adapter/candidate-1/job-1823613_13/trainable_checkpoint.pt",
+  "configuration_hash": "85c27ecf49f07fb76c574b141c6f067b5f11c2a403b7d9bb902ae29024ebe2f7",
+  "dataset": "diabetic_retinopathy",
+  "epochs": 100,
+  "final_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77",
+  "final_trainable_digest": "e99f93b287384de73389f1e8ab6806e9428bd3e2e836b58ea590d8080cf65dda",
+  "gpu_type": "NVIDIA GeForce RTX 3080",
+  "head_parameters": 3845,
+  "initial_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77",
+  "initial_trainable_digest": "489d3acfc0fd15cf12a4081efad6f0c70dfd0b98dc18598f0790f7c833c5b9a4",
+  "method": "adapter",
+  "peak_gpu_memory_bytes": 1915757056,
+  "runtime_seconds": 461.13662876794115,
+  "stage": "tune",
+  "status": "PASS",
+  "step_diagnostic": {
+    "finite_forward": true,
+    "finite_gradients": true,
+    "first_step_nonzero_gradient_parameters": 2,
+    "head_changed": true,
+    "head_changed_after_first_step": true,
+    "peft_changed": true,
+    "peft_changed_after_first_step": false,
+    "steps_until_peft_change": 2
+  },
+  "timestamp": "2026-09-27T09:58:43Z",
+  "total_trainable_parameters": 160613,
+  "trainable_peft_parameters": 156768
+}

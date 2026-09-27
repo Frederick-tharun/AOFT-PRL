@@ -1,0 +1,24 @@
+{
+  "batch_size": 32,
+  "configuration_hash": "42148f9a23cd099ffc8b151b4d8aa9bc91f8470b17fa58f5a2ebe905c3524aa7",
+  "dataset": "dmlab",
+  "drop_path": 0.2,
+  "epochs": 100,
+  "learning_rate": 0.003,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dmlab/adapter/candidate-0/job-1823613_20",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 32,
+    "drop_path": 0.2,
+    "index": 0,
+    "label": "author_start",
+    "learning_rate": 0.003,
+    "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+    "weight_decay": 5e-05
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 5e-05
+}

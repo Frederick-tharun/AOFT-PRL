@@ -1,0 +1,112 @@
+{
+  "candidate_count": 2,
+  "candidates": [
+    {
+      "best_validation_accuracy_percent": 88.0,
+      "candidate_index": 0,
+      "configuration_hash": "92021478aa88ce4a0dfaeddf073a8c225a95581bc5313c17463f7d91f6d6f734",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "92021478aa88ce4a0dfaeddf073a8c225a95581bc5313c17463f7d91f6d6f734",
+        "dataset": "resisc45",
+        "drop_path": 0.2,
+        "epochs": 100,
+        "learning_rate": 0.002,
+        "method": "lora",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/resisc45/lora/candidate-0/job-1823613_0",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.2,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.002,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.005
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.005
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/resisc45/lora/candidate-0/job-1823613_0",
+      "selection_epoch": 100,
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 87.5
+    },
+    {
+      "best_validation_accuracy_percent": 87.0,
+      "candidate_index": 1,
+      "configuration_hash": "00b69aa95d87dce554927f52b1340e271458ea04cd8feb1b1710d1b695693546",
+      "run_config": {
+        "batch_size": 32,
+        "configuration_hash": "00b69aa95d87dce554927f52b1340e271458ea04cd8feb1b1710d1b695693546",
+        "dataset": "resisc45",
+        "drop_path": 0.2,
+        "epochs": 100,
+        "learning_rate": 0.001,
+        "method": "lora",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/resisc45/lora/candidate-1/job-1823613_1",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 32,
+          "drop_path": 0.2,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.001
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.001
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/resisc45/lora/candidate-1/job-1823613_1",
+      "selection_epoch": 100,
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 86.5
+    }
+  ],
+  "dataset": "resisc45",
+  "expanded_validation_search": false,
+  "method": "lora",
+  "selected_candidate_index": 0,
+  "selected_configuration_hash": "92021478aa88ce4a0dfaeddf073a8c225a95581bc5313c17463f7d91f6d6f734",
+  "selected_run_config": {
+    "batch_size": 32,
+    "configuration_hash": "92021478aa88ce4a0dfaeddf073a8c225a95581bc5313c17463f7d91f6d6f734",
+    "dataset": "resisc45",
+    "drop_path": 0.2,
+    "epochs": 100,
+    "learning_rate": 0.002,
+    "method": "lora",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/resisc45/lora/candidate-0/job-1823613_0",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 32,
+      "drop_path": 0.2,
+      "index": 0,
+      "label": "author_start",
+      "learning_rate": 0.002,
+      "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+      "weight_decay": 0.005
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.005
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/resisc45/lora/candidate-0/job-1823613_0",
+  "selected_validation_accuracy_percent": 87.5,
+  "selection_metric": "validation accuracy at the paper-fixed final epoch among training-stable candidates",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-09-27T10:10:24Z",
+  "training_stability_rejections": [],
+  "validation_only_ranking": [
+    0,
+    1
+  ]
+}

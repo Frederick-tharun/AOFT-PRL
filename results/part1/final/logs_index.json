@@ -2709,7 +2709,317 @@
           "size_bytes": 9475
         }
       ]
+    },
+    {
+      "job": {
+        "job_id": "1823613",
+        "purpose": "part1 tune resisc45/diabetic_retinopathy/dmlab x 4 methods x 2 candidates",
+        "script": "sbatch --wrap tune_wrap.sh (tune branch of scripts/run_part1_training.sbatch)",
+        "status": "SUBMITTED",
+        "timestamp": "2026-09-27T09:42:51Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_0.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_0.out",
+          "size_bytes": 6397
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_1.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_1.out",
+          "size_bytes": 6477
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_10.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_10.out",
+          "size_bytes": 6556
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_11.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_11.out",
+          "size_bytes": 6645
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_12.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_12.out",
+          "size_bytes": 6540
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_13.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_13.out",
+          "size_bytes": 6623
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_14.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_14.out",
+          "size_bytes": 6640
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_15.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_15.out",
+          "size_bytes": 6709
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_16.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_16.out",
+          "size_bytes": 6375
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_17.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_17.out",
+          "size_bytes": 6454
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_18.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_18.out",
+          "size_bytes": 6416
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_19.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_19.out",
+          "size_bytes": 6489
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_2.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_2.out",
+          "size_bytes": 6440
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_20.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_20.out",
+          "size_bytes": 6402
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_21.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_21.out",
+          "size_bytes": 6476
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_22.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_22.out",
+          "size_bytes": 6487
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_23.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_23.out",
+          "size_bytes": 6559
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_3.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_3.out",
+          "size_bytes": 6598
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_4.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_4.out",
+          "size_bytes": 6422
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_5.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_5.out",
+          "size_bytes": 6506
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_6.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_6.out",
+          "size_bytes": 6511
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_7.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_7.out",
+          "size_bytes": 6594
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_8.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_8.out",
+          "size_bytes": 6508
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_9.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823613_9.out",
+          "size_bytes": 6579
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "1823673",
+        "purpose": "part1 final_train+guarded test eval resisc45/diabetic_retinopathy/dmlab x 4 methods",
+        "script": "sbatch --wrap final_wrap.sh (final_train branch of scripts/run_part1_training.sbatch)",
+        "status": "SUBMITTED",
+        "timestamp": "2026-09-27T10:11:06Z"
+      },
+      "logs": [
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_0.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_0.out",
+          "size_bytes": 9022
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_1.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_1.out",
+          "size_bytes": 9090
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_10.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_10.out",
+          "size_bytes": 9045
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_11.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_11.out",
+          "size_bytes": 9185
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_2.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_2.out",
+          "size_bytes": 9154
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_3.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_3.out",
+          "size_bytes": 9213
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_4.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_4.out",
+          "size_bytes": 9190
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_5.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_5.out",
+          "size_bytes": 9315
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_6.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_6.out",
+          "size_bytes": 9237
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_7.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_7.out",
+          "size_bytes": 9393
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_8.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_8.out",
+          "size_bytes": 8979
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_9.err",
+          "size_bytes": 0
+        },
+        {
+          "path": "logs/part1/aoft-p1-train-1823673_9.out",
+          "size_bytes": 9073
+        }
+      ]
     }
   ],
-  "timestamp": "2026-08-28T16:12:48Z"
+  "timestamp": "2026-09-27T10:32:51Z"
 }

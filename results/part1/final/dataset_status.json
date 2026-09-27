@@ -91,36 +91,24 @@
       "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/eurosat.json"
     },
     {
-      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "blocker": null,
       "category": "specialized",
       "dataset": "resisc45",
       "manual": true,
-      "missing_files": [
-        "train800.txt",
-        "val200.txt",
-        "train800val200.txt",
-        "test.txt",
-        "preparation_manifest.json"
-      ],
+      "missing_files": [],
       "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/resisc45",
-      "status": "BLOCKED_EXTERNAL_INPUT",
-      "validation_evidence": null
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/resisc45.json"
     },
     {
-      "blocker": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
+      "blocker": null,
       "category": "specialized",
       "dataset": "diabetic_retinopathy",
       "manual": true,
-      "missing_files": [
-        "train800.txt",
-        "val200.txt",
-        "train800val200.txt",
-        "test.txt",
-        "preparation_manifest.json"
-      ],
+      "missing_files": [],
       "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/diabetic_retinopathy",
-      "status": "BLOCKED_EXTERNAL_INPUT",
-      "validation_evidence": null
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/diabetic_retinopathy.json"
     },
     {
       "blocker": null,
@@ -143,20 +131,14 @@
       "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/clevr_dist.json"
     },
     {
-      "blocker": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
+      "blocker": null,
       "category": "structured",
       "dataset": "dmlab",
       "manual": false,
-      "missing_files": [
-        "train800.txt",
-        "val200.txt",
-        "train800val200.txt",
-        "test.txt",
-        "preparation_manifest.json"
-      ],
+      "missing_files": [],
       "root": "/home/woody/rlvl/rlvl177v/datasets/vtab/dmlab",
-      "status": "BLOCKED_EXTERNAL_INPUT",
-      "validation_evidence": null
+      "status": "READY",
+      "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/dmlab.json"
     },
     {
       "blocker": null,
@@ -209,5 +191,5 @@
       "validation_evidence": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/data_validation/smallnorb_ele.json"
     }
   ],
-  "timestamp": "2026-08-28T16:12:47Z"
+  "timestamp": "2026-09-27T10:32:50Z"
 }

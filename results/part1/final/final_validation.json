@@ -1,12 +1,8 @@
 {
-  "datasets_ready": 16,
+  "datasets_ready": 19,
   "datasets_total": 19,
   "errors": [],
-  "external_blockers": {
-    "diabetic_retinopathy": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
-    "dmlab": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
-    "resisc45": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight."
-  },
+  "external_blockers": {},
   "final_experiments_total": 76,
   "missing_runnable_data": [],
   "missing_runnable_experiments": [],
@@ -38,6 +34,13 @@
       "method": "adapter_aoft_star",
       "our_accuracy": 85.28,
       "paper_accuracy": 74.6
+    },
+    {
+      "dataset": "diabetic_retinopathy",
+      "difference": -8.54194984766815,
+      "method": "adapter",
+      "our_accuracy": 66.95805015233185,
+      "paper_accuracy": 75.5
     },
     {
       "dataset": "clevr_count",
@@ -103,7 +106,7 @@
       "paper_accuracy": 44.0
     }
   ],
-  "status": "PASS_WITH_EXTERNAL_BLOCKERS",
+  "status": "PASS",
   "test_access": {
     "duplicate_or_nonunit_counts": {},
     "errors": [],
@@ -331,13 +334,13 @@
         "c42fb7e7def90568d80850a63b0d10535329421b8b2396c5c1d731cd4310a4cc"
       ]
     ],
-    "num_access_records": 86,
-    "num_validated_final_runs": 64,
+    "num_access_records": 98,
+    "num_validated_final_runs": 76,
     "status": "PASS",
     "test_access_log": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/test_access_log.jsonl",
     "tuning_test_access_detected": false,
     "unmatched_accesses": []
   },
-  "timestamp": "2026-08-28T16:12:48Z",
-  "validated_final_experiments": 64
+  "timestamp": "2026-09-27T10:32:51Z",
+  "validated_final_experiments": 76
 }

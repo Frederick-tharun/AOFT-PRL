@@ -1,0 +1,204 @@
+### Starting TaskPrologue of job 1823008 on tg083 at Sat Sep 26 06:34:51 PM CEST 2026
+Running on cores 0-1,16-17,32-33,48-49 with governor powersave
+Sat Sep 26 18:34:51 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:1A:00.0 Off |                  N/A |
+| 36%   55C    P8             18W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+SLURM_JOB_ID=1823008
+HOSTNAME=tg083
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset diabetic_retinopathy --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+Downloading and preparing dataset 1.13 MiB (download: 1.13 MiB, generated: Unknown size, total: 1.13 MiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/diabetic_retinopathy_detection/btgraham-300/3.0.0...
+Dataset diabetic_retinopathy_detection downloaded and prepared to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/diabetic_retinopathy_detection/btgraham-300/3.0.0. Subsequent calls will reuse this data.
+PREPARED diabetic_retinopathy
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset diabetic_retinopathy --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "diabetic_retinopathy", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 42670, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset diabetic_retinopathy --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID diabetic_retinopathy
+{
+  "actual_tfds_version": "3.0.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "diabetic_retinopathy",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 42670,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 5,
+  "counts": {
+    "test": 42670,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "diabetic_retinopathy",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [],
+  "exclusion_log": [],
+  "historical_builder_split_counts": {
+    "sample": 10,
+    "test": 42670,
+    "train": 35126,
+    "validation": 10906
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "b7f23bde25317a637f95ed32fe51ef6b27b3d003fe69e52636538716109d6361",
+  "requested_tfds_builder": "diabetic_retinopathy_detection/btgraham-300:3.0.0",
+  "source_acquisition": {
+    "mode": "TFDS_PINNED_BUILDER_SOURCE"
+  },
+  "split_expressions": {
+    "test": "test",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+validation[:200]",
+    "val200": "validation[:200]"
+  },
+  "status": "PASS",
+  "storage_bytes": 18232777122,
+  "timestamp": "2026-09-26T21:00:49Z",
+  "validation": {
+    "class_range": [
+      0,
+      4
+    ],
+    "counts": {
+      "test.txt": 42670,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "diabetic_retinopathy",
+    "errors": [],
+    "label_max": 4,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 43670,
+    "unique_labels": 5,
+    "unique_source_ids": 43670,
+    "warnings": []
+  }
+}
+PREPARE_ONE_COMPLETE=diabetic_retinopathy
+=== JOB_STATISTICS ===
+=== current date     : Sat Sep 26 11:01:02 PM CEST 2026
+= Job-ID             : 1823008 on tinygpu
+= Job-Name           : aoft-p1-data-dr
+= Job-Command        : (null)
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 04:26:19
+= Total RAM usage    : 20.7 GiB of requested  GiB (%)   
+= Node list          : tg083
+= Subm/Elig/Start/End: 2026-09-26T18:31:22 / 2026-09-26T18:31:22 / 2026-09-26T18:34:42 / 2026-09-26T23:01:01
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody           377.6G  1000.0G  1500.0G        N/A     615K   5,000K   7,500K        N/A    
+    /home/hpc              54.5G   104.9G   209.7G        N/A     171K     500K   1,000K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

@@ -1,0 +1,41 @@
+{
+  "configuration_hash": "0d247df57a60c87eeed2fb8c6e7f474ef0d6fd85b25bf4162718df16dfe7eb7f",
+  "dataset": "diabetic_retinopathy",
+  "final_test_accuracy": 66.95805015233185,
+  "matching_test_accesses": 1,
+  "method": "adapter",
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/diabetic_retinopathy/adapter/job-1823673_6",
+  "status": "PASS",
+  "test_examples": 42670,
+  "timestamp": "2026-09-27T10:20:56Z",
+  "training_validation": {
+    "best_validation_accuracy": null,
+    "checkpoint_sha256": "46caec3715ccdbf7f4deabc30c8e16083fee6fbeec9df15767414be61cb04428",
+    "configuration_hash": "0d247df57a60c87eeed2fb8c6e7f474ef0d6fd85b25bf4162718df16dfe7eb7f",
+    "dataset": "diabetic_retinopathy",
+    "epochs": 100,
+    "final_validation_accuracy": null,
+    "final_validation_loss": null,
+    "method": "adapter",
+    "metric_rows": 100,
+    "peak_gpu_memory_bytes": 1915757056,
+    "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/diabetic_retinopathy/adapter/job-1823673_6",
+    "runtime_seconds": 436.4519838199485,
+    "stage": "final_train",
+    "status": "PASS",
+    "test_accessed": false,
+    "timestamp": "2026-09-27T10:20:56Z",
+    "training_curve_stability": {
+      "catastrophic_training_collapse": false,
+      "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+      "final_train_accuracy_percent": 98.3,
+      "final_train_loss": 0.07309317970275879,
+      "final_train_loss_limit": 1.0,
+      "minimum_train_loss": 0.06877381610870362,
+      "peak_train_accuracy_percent": 98.3,
+      "status": "PASS",
+      "train_accuracy_drop_points": 0.0,
+      "uses_validation_or_test_metrics": false
+    }
+  }
+}

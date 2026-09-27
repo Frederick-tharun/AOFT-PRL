@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 87.5,
+  "configuration_hash": "92021478aa88ce4a0dfaeddf073a8c225a95581bc5313c17463f7d91f6d6f734",
+  "dataset": "resisc45",
+  "drop_path": 0.2,
+  "epochs": 100,
+  "learning_rate": 0.002,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/resisc45/lora/job-1823673_0",
+  "seed": 42,
+  "selected_candidate_index": 0,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/resisc45/lora.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 0.005
+}

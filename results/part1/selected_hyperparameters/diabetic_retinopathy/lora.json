@@ -1,0 +1,112 @@
+{
+  "candidate_count": 2,
+  "candidates": [
+    {
+      "best_validation_accuracy_percent": 77.0,
+      "candidate_index": 0,
+      "configuration_hash": "3e5eba58d1a7816d1d1cb8ada52a788f40ae58e9b75e68b70d439edd8636d226",
+      "run_config": {
+        "batch_size": 16,
+        "configuration_hash": "3e5eba58d1a7816d1d1cb8ada52a788f40ae58e9b75e68b70d439edd8636d226",
+        "dataset": "diabetic_retinopathy",
+        "drop_path": 0.1,
+        "epochs": 100,
+        "learning_rate": 0.0003,
+        "method": "lora",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/lora/candidate-0/job-1823613_8",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 16,
+          "drop_path": 0.1,
+          "index": 0,
+          "label": "author_start",
+          "learning_rate": 0.0003,
+          "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+          "weight_decay": 0.0005
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0005
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/lora/candidate-0/job-1823613_8",
+      "selection_epoch": 100,
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 68.0
+    },
+    {
+      "best_validation_accuracy_percent": 76.5,
+      "candidate_index": 1,
+      "configuration_hash": "f2ef033bb46c7226108333dc40fde6b823d650407dd7be351973982f10a1c739",
+      "run_config": {
+        "batch_size": 16,
+        "configuration_hash": "f2ef033bb46c7226108333dc40fde6b823d650407dd7be351973982f10a1c739",
+        "dataset": "diabetic_retinopathy",
+        "drop_path": 0.1,
+        "epochs": 100,
+        "learning_rate": 0.0001,
+        "method": "lora",
+        "num_workers": 6,
+        "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/lora/candidate-1/job-1823613_9",
+        "seed": 42,
+        "stage": "tune",
+        "tuning_candidate": {
+          "batch_size": 16,
+          "drop_path": 0.1,
+          "index": 1,
+          "label": "neighboring_historical_grid",
+          "learning_rate": 0.0001,
+          "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+          "weight_decay": 0.0
+        },
+        "warmup_epochs": 10,
+        "weight_decay": 0.0
+      },
+      "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/lora/candidate-1/job-1823613_9",
+      "selection_epoch": 100,
+      "validated_attempts": 1,
+      "validation_accuracy_percent": 71.0
+    }
+  ],
+  "dataset": "diabetic_retinopathy",
+  "expanded_validation_search": false,
+  "method": "lora",
+  "selected_candidate_index": 1,
+  "selected_configuration_hash": "f2ef033bb46c7226108333dc40fde6b823d650407dd7be351973982f10a1c739",
+  "selected_run_config": {
+    "batch_size": 16,
+    "configuration_hash": "f2ef033bb46c7226108333dc40fde6b823d650407dd7be351973982f10a1c739",
+    "dataset": "diabetic_retinopathy",
+    "drop_path": 0.1,
+    "epochs": 100,
+    "learning_rate": 0.0001,
+    "method": "lora",
+    "num_workers": 6,
+    "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/lora/candidate-1/job-1823613_9",
+    "seed": 42,
+    "stage": "tune",
+    "tuning_candidate": {
+      "batch_size": 16,
+      "drop_path": 0.1,
+      "index": 1,
+      "label": "neighboring_historical_grid",
+      "learning_rate": 0.0001,
+      "rationale": "Resource-bounded validation-only comparison using neighboring paper-grid LR/WD; drop_path and author batch remain fixed.",
+      "weight_decay": 0.0
+    },
+    "warmup_epochs": 10,
+    "weight_decay": 0.0
+  },
+  "selected_run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/lora/candidate-1/job-1823613_9",
+  "selected_validation_accuracy_percent": 71.0,
+  "selection_metric": "validation accuracy at the paper-fixed final epoch among training-stable candidates",
+  "status": "PASS",
+  "test_data_used": false,
+  "tie_break": "lower candidate index (author start)",
+  "timestamp": "2026-09-27T10:10:24Z",
+  "training_stability_rejections": [],
+  "validation_only_ranking": [
+    1,
+    0
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "aggregation_python": "3.12.3",
-  "aggregation_timestamp": "2026-08-28T16:12:48Z",
+  "aggregation_timestamp": "2026-09-27T10:32:51Z",
   "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/checkpoints/imagenet21k/ViT-B_16.npz",
   "checkpoint_sha256": "ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d",
   "data_root": "/home/woody/rlvl/rlvl177v/datasets/vtab",

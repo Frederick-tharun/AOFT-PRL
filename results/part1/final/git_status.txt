@@ -1,29 +1,49 @@
- M REPRODUCTION_PROTOCOL.md
- M results/vtab/legacy_builder_preflight.json
- M scripts/preflight_vtab_builders.py
- M scripts/prepare_vtab_data.py
- M scripts/validate_vtab_data.py
- M tests/test_table2_framework.py
- M tests/test_vtab_data_pipeline.py
-?? AOFTDatasets/__pycache__/
-?? REPRODUCTION_PROTOCOL.md.orig
-?? model/__pycache__/
-?? part1_current_state_review.tar.gz
-?? part1_final_review.tar.gz
-?? results/part1/
-?? scripts/__pycache__/
-?? scripts/part1_config.py
-?? scripts/part1_config.py.orig
-?? scripts/part1_data.py
-?? scripts/part1_evaluate.py
-?? scripts/part1_evaluate.py.orig
-?? scripts/part1_train.py
-?? scripts/part1_utils.py
-?? scripts/part1_utils.py.orig
-?? scripts/run_part1.py
-?? scripts/run_part1.py.orig
-?? scripts/run_part1_data.sbatch
-?? scripts/run_part1_legacy_preflight.sbatch
-?? scripts/run_part1_training.sbatch
-?? tests/__pycache__/
-?? tests/test_table2_framework.py.orig
+ M results/part1/figures/accuracy_difference_vs_paper.png
+ M results/part1/figures/category_average_accuracy.png
+ M results/part1/figures/mean_accuracy_by_method.png
+ M results/part1/figures/per_dataset_grouped_accuracy.png
+ M results/part1/figures/runtime_comparison.png
+ M results/part1/figures/trainable_parameter_comparison.png
+ D results/part1/final/PART1_COMPLETE_WITH_EXTERNAL_BLOCKERS
+ M results/part1/final/completion_status.json
+ M results/part1/final/dataset_status.json
+ M results/part1/final/environment.json
+ M results/part1/final/execution_summary.md
+ M results/part1/final/experiment_status.json
+ M results/part1/final/figures/accuracy_difference_vs_paper.png
+ M results/part1/final/figures/category_average_accuracy.png
+ M results/part1/final/figures/mean_accuracy_by_method.png
+ M results/part1/final/figures/per_dataset_grouped_accuracy.png
+ M results/part1/final/figures/runtime_comparison.png
+ M results/part1/final/figures/trainable_parameter_comparison.png
+ M results/part1/final/final_validation.json
+ M results/part1/final/git_status.txt
+ M results/part1/final/logs_index.json
+ M results/part1/final/manifest.json
+ M results/part1/final/table2_reproduction.csv
+ M results/part1/final/table2_reproduction.json
+ M results/part1/final/table2_reproduction.md
+ M results/part1/final/test_access_summary.json
+ M results/part1/final_validation.json
+ M results/part1/overnight/jobs.jsonl
+ M results/part1/overnight/state.json
+ M results/part1/overnight/validation_log.jsonl
+ M results/part1/table2_reproduction.csv
+ M results/part1/table2_reproduction.json
+ M results/part1/table2_reproduction.md
+ M results/part1/test_access_log.jsonl
+?? PP-Master.pptx
+?? dr_extract.log
+?? dr_prepare.log
+?? presentation/
+?? results/part1/final/PART1_COMPLETE
+?? results/part1/runs/final_train/diabetic_retinopathy/
+?? results/part1/runs/final_train/dmlab/
+?? results/part1/runs/final_train/resisc45/
+?? results/part1/runs/tune/diabetic_retinopathy/
+?? results/part1/runs/tune/dmlab/
+?? results/part1/runs/tune/resisc45/
+?? results/part1/selected_hyperparameters/diabetic_retinopathy/
+?? results/part1/selected_hyperparameters/dmlab/
+?? results/part1/selected_hyperparameters/resisc45/
+?? scripts/claude.md

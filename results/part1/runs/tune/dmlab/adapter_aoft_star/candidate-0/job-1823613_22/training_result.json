@@ -1,0 +1,32 @@
+{
+  "best_epoch": 23,
+  "best_validation_accuracy": 45.0,
+  "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/dmlab/adapter_aoft_star/candidate-0/job-1823613_22/trainable_checkpoint.pt",
+  "configuration_hash": "a4b712892e318b0970203062fcdcab18e8aafedfc2527bc548aeb60a9525fef8",
+  "dataset": "dmlab",
+  "epochs": 100,
+  "final_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77",
+  "final_trainable_digest": "5a50d3f4a8c8009c1047edec7c4cee7783d259520a1b5e70ea150818f8343d2f",
+  "gpu_type": "NVIDIA GeForce RTX 3080",
+  "head_parameters": 4614,
+  "initial_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77",
+  "initial_trainable_digest": "2ddb0dd9e0745b5ba95e639ee89da21b7f70e46c5c4f2426161f39ff06a17d42",
+  "method": "adapter_aoft_star",
+  "peak_gpu_memory_bytes": 3317856256,
+  "runtime_seconds": 447.904292154999,
+  "stage": "tune",
+  "status": "PASS",
+  "step_diagnostic": {
+    "finite_forward": true,
+    "finite_gradients": true,
+    "first_step_nonzero_gradient_parameters": 2,
+    "head_changed": true,
+    "head_changed_after_first_step": true,
+    "peft_changed": true,
+    "peft_changed_after_first_step": false,
+    "steps_until_peft_change": 2
+  },
+  "timestamp": "2026-09-27T10:09:20Z",
+  "total_trainable_parameters": 23142,
+  "trainable_peft_parameters": 18528
+}
