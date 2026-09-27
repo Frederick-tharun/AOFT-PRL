@@ -1,0 +1,46 @@
+{
+  "status": "complete",
+  "dataset": "cifar",
+  "tfds_builder": "cifar100:3.0.2",
+  "tfds_version": "3.0.2",
+  "tfds_split_counts": {
+    "train": 50000,
+    "test": 10000
+  },
+  "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567",
+  "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+  "split_expressions": {
+    "train800": "train[:800]",
+    "val200": "train[45000:45200]",
+    "train800val200": "train[:800]+train[45000:45200]",
+    "test": "test"
+  },
+  "counts": {
+    "train800": 800,
+    "val200": 200,
+    "test": 10000,
+    "train800val200": 1000
+  },
+  "provenance_file": "source_provenance.json",
+  "protocol": {
+    "preparation_schema_version": 2,
+    "task": "cifar",
+    "tfds_builder": "cifar100:3.0.2",
+    "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567",
+    "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+    "split_scheme": "train_percent",
+    "split_expressions": {
+      "train800": "train[:800]",
+      "val200": "train[45000:45200]",
+      "train800val200": "train[:800]+train[45000:45200]",
+      "test": "test"
+    },
+    "label_transformation": "label",
+    "image_preprocessing": "rgb_uint8_v1",
+    "source_identity": "native_unique_id_or_label_scoped_filename_else_base_position_v2",
+    "excluded_sources": [],
+    "num_classes": 100
+  },
+  "protocol_fingerprint": "d6334d107c991698d59db917cb606bcf7dd42543794cbf991bef5b3be9ae9263",
+  "created_utc": "2026-08-23T07:51:47.321933+00:00"
+}

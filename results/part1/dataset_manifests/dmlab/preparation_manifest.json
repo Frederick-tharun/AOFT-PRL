@@ -1,0 +1,80 @@
+{
+  "dataset": "dmlab",
+  "tfds_builder": "dmlab:2.0.1",
+  "tfds_version": "2.0.1",
+  "tfds_split_counts": {
+    "test": 22735,
+    "train": 65550,
+    "validation": 22628
+  },
+  "tfds_split_counts_source": "TFDS builder metadata only; no TFDS examples were read",
+  "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567",
+  "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+  "split_expressions": {
+    "train800": "train[:800]",
+    "val200": "validation[:200]",
+    "train800val200": "train[:800]+validation[:200]",
+    "test": "test"
+  },
+  "provenance_file": "source_provenance.json",
+  "protocol": {
+    "preparation_schema_version": 2,
+    "task": "dmlab",
+    "tfds_builder": "dmlab:2.0.1",
+    "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567",
+    "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+    "split_scheme": "standard",
+    "split_expressions": {
+      "train800": "train[:800]",
+      "val200": "validation[:200]",
+      "train800val200": "train[:800]+validation[:200]",
+      "test": "test"
+    },
+    "label_transformation": "label",
+    "image_preprocessing": "verbatim_prepared_release_image_v1",
+    "source_identity": "prepared_release_member_path_v1",
+    "excluded_sources": [],
+    "num_classes": 6,
+    "source_release": {
+      "source": "huggingface.co/datasets/anhth/vtab",
+      "filename": "vtab-1k-combined.tar.gz",
+      "sha256": "dca579dac0ac3d285ec8d898033795f2eb55fe83cbd8d0c10b074455a9d2aa1c",
+      "size_bytes": 4399950016
+    }
+  },
+  "protocol_fingerprint": "2d88d6bab16d94e19679eda533cf1bf9af0008f54e42f9e7c701528ac71b9dfe",
+  "exclusion_log": [],
+  "source_acquisition": {
+    "mode": "PREPARED_VTAB_RELEASE_WITH_PROVENANCE_LIMITATION",
+    "equivalence_audit": "EQUIVALENT_WITH_PROVENANCE_LIMITATION",
+    "target_tfds_builder": "dmlab:2.0.1",
+    "source": "huggingface.co/datasets/anhth/vtab",
+    "url": "https://huggingface.co/datasets/anhth/vtab/resolve/main/vtab-1k-combined.tar.gz",
+    "filename": "vtab-1k-combined.tar.gz",
+    "sha256": "dca579dac0ac3d285ec8d898033795f2eb55fe83cbd8d0c10b074455a9d2aa1c",
+    "size_bytes": 4399950016,
+    "archive_path": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources/dmlab_candidates/anhth/vtab-1k-combined.tar.gz",
+    "member_prefix": "vtab-1k/dmlab/",
+    "byte_identical_to_historical_archive": false,
+    "native_filenames_available": false,
+    "provenance_limitations": [
+      "outer packaging differs from the historical dmlab.tar.gz; not byte-identical",
+      "images are JPEG re-encodings exported by the release author",
+      "native TFDS filenames are unavailable; images are renumbered by the release",
+      "train800 and test were independently cross-checked against clip-benchmark/wds_vtab-dmlab (labels exact, pixel MAD < 1/255)",
+      "val200 equivalence is supported indirectly (release generator matches 7 independently prepared tasks) rather than independently established"
+    ],
+    "import_notes": [
+      "train800, val200 and test lists and image bytes are taken verbatim from the release",
+      "the release train800val200 list uses a different order; it was verified to be exactly the train800/val200 content+label multiset and is exported as train800 followed by val200"
+    ]
+  },
+  "status": "complete",
+  "counts": {
+    "train800": 800,
+    "val200": 200,
+    "test": 22735,
+    "train800val200": 1000
+  },
+  "created_utc": "2026-09-27T08:06:30.333998+00:00"
+}

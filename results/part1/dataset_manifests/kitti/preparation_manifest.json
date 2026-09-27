@@ -1,0 +1,51 @@
+{
+  "status": "complete",
+  "dataset": "kitti",
+  "tfds_builder": "kitti:3.2.0",
+  "tfds_version": "3.2.0",
+  "tfds_split_counts": {
+    "train": 6347,
+    "validation": 423,
+    "test": 711
+  },
+  "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567",
+  "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+  "split_expressions": {
+    "train800": "train[:800]",
+    "val200": "validation[:200]",
+    "train800val200": "train[:800]+validation[:200]",
+    "test": "test"
+  },
+  "counts": {
+    "train800": 800,
+    "val200": 200,
+    "test": 711,
+    "train800val200": 1000
+  },
+  "provenance_file": "source_provenance.json",
+  "protocol": {
+    "preparation_schema_version": 2,
+    "task": "kitti",
+    "tfds_builder": "kitti:3.2.0",
+    "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567",
+    "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+    "split_scheme": "standard",
+    "split_expressions": {
+      "train800": "train[:800]",
+      "val200": "validation[:200]",
+      "train800val200": "train[:800]+validation[:200]",
+      "test": "test"
+    },
+    "label_transformation": "kitti_closest_vehicle_distance",
+    "image_preprocessing": "rgb_uint8_v1",
+    "source_identity": "native_unique_id_or_label_scoped_filename_else_base_position_v2",
+    "excluded_sources": [],
+    "num_classes": 4
+  },
+  "protocol_fingerprint": "82f21bea49eaeea997ce7b20cc098385cfecd03b479af4e32d29ffa050a337f2",
+  "exclusion_log": [],
+  "source_acquisition": {
+    "mode": "TFDS_PINNED_BUILDER_SOURCE"
+  },
+  "created_utc": "2026-08-24T20:42:38.694290+00:00"
+}

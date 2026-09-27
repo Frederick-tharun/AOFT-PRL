@@ -1,0 +1,47 @@
+{
+  "status": "complete",
+  "dataset": "dtd",
+  "tfds_builder": "dtd:3.0.1",
+  "tfds_version": "3.0.1",
+  "tfds_split_counts": {
+    "train": 1880,
+    "test": 1880,
+    "validation": 1880
+  },
+  "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567",
+  "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+  "split_expressions": {
+    "train800": "train[:800]",
+    "val200": "validation[:200]",
+    "train800val200": "train[:800]+validation[:200]",
+    "test": "test"
+  },
+  "counts": {
+    "train800": 800,
+    "val200": 200,
+    "test": 1880,
+    "train800val200": 1000
+  },
+  "provenance_file": "source_provenance.json",
+  "protocol": {
+    "preparation_schema_version": 2,
+    "task": "dtd",
+    "tfds_builder": "dtd:3.0.1",
+    "vpt_commit": "4410440ec1b489f24f66b9fad3d9b10ff3443567",
+    "task_adaptation_commit": "d7630d3c43ba052b5a35546b312d9454a9f2c96b",
+    "split_scheme": "standard",
+    "split_expressions": {
+      "train800": "train[:800]",
+      "val200": "validation[:200]",
+      "train800val200": "train[:800]+validation[:200]",
+      "test": "test"
+    },
+    "label_transformation": "label",
+    "image_preprocessing": "rgb_uint8_v1",
+    "source_identity": "native_unique_id_or_label_scoped_filename_else_base_position_v2",
+    "excluded_sources": [],
+    "num_classes": 47
+  },
+  "protocol_fingerprint": "a5052d1b031f0b7437fe6ad8af692bfcbf7408b46eba0bc3b7ff38f8792565d7",
+  "created_utc": "2026-08-24T07:04:16.121082+00:00"
+}
