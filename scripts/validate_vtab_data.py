@@ -12,6 +12,7 @@ from typing import Any
 from PIL import Image, UnidentifiedImageError
 
 try:
+    from .part1_config import PREPARED_RELEASE_MODE, PREPARED_RELEASE_SOURCES
     from .vtab_tasks import (
         SPLIT_FILES,
         TASKS,
@@ -21,6 +22,7 @@ try:
         source_positions,
     )
 except ImportError:  # Direct script execution.
+    from part1_config import PREPARED_RELEASE_MODE, PREPARED_RELEASE_SOURCES
     from vtab_tasks import (
         SPLIT_FILES,
         TASKS,
@@ -45,6 +47,32 @@ BUILDER_EXCLUSION_SPLITS = (
     "builder_test",
 )
 VALID_EXCLUSION_SPLITS = LOGICAL_EXCLUSION_SPLITS + BUILDER_EXCLUSION_SPLITS
+PREPARED_RELEASE_PIN_KEYS = ("source", "filename", "sha256", "size_bytes")
+
+
+def expected_protocol(
+    spec: Any, split_counts: Any, source_acquisition: Any = None
+) -> dict[str, Any]:
+    """Return the protocol an export must record for its declared source."""
+
+    protocol = protocol_record(spec, split_counts)
+    if not (
+        isinstance(source_acquisition, dict)
+        and source_acquisition.get("mode") == PREPARED_RELEASE_MODE
+    ):
+        return protocol
+    release = PREPARED_RELEASE_SOURCES.get(spec.name)
+    if release is None:
+        raise ValueError(f"{spec.name} has no registered prepared release")
+    for key in PREPARED_RELEASE_PIN_KEYS:
+        if source_acquisition.get(key) != release[key]:
+            raise ValueError(f"prepared release {key} does not match the registered pin")
+    protocol.update(
+        source_identity="prepared_release_member_path_v1",
+        image_preprocessing="verbatim_prepared_release_image_v1",
+        source_release={key: release[key] for key in PREPARED_RELEASE_PIN_KEYS},
+    )
+    return protocol
 
 
 def _parse_list(
@@ -250,18 +278,20 @@ def validate_dataset(data_root: Path, dataset: str) -> dict[str, Any]:
             errors.append("manifest tfds_split_counts must be an object")
         else:
             try:
-                expected_protocol = protocol_record(spec, split_counts)
+                required_protocol = expected_protocol(
+                    spec, split_counts, manifest.get("source_acquisition")
+                )
             except (KeyError, TypeError, ValueError) as error:
                 errors.append(f"cannot resolve current protocol: {error}")
             else:
-                expected_fingerprint = protocol_fingerprint(expected_protocol)
-                if manifest.get("protocol") != expected_protocol:
+                expected_fingerprint = protocol_fingerprint(required_protocol)
+                if manifest.get("protocol") != required_protocol:
                     errors.append("stale or incompatible protocol record")
                 if manifest.get("protocol_fingerprint") != expected_fingerprint:
                     errors.append("stale or invalid protocol fingerprint")
                 if (
                     manifest.get("split_expressions")
-                    != expected_protocol["split_expressions"]
+                    != required_protocol["split_expressions"]
                 ):
                     errors.append("manifest split expressions do not match protocol")
                 exclusion_log = manifest.get("exclusion_log", [])
@@ -295,7 +325,7 @@ def validate_dataset(data_root: Path, dataset: str) -> dict[str, Any]:
                     errors.append("manifest exclusion_log does not exactly match task protocol")
                 if spec.excluded_sources and isinstance(manifest.get("counts"), dict):
                     for logical_name in ("train800", "val200", "test"):
-                        expression = expected_protocol["split_expressions"][logical_name]
+                        expression = required_protocol["split_expressions"][logical_name]
                         raw_count = sum(
                             1 for _ in source_positions(expression, split_counts)
                         )

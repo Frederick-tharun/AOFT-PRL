@@ -76,6 +76,37 @@ VERIFIED_SOURCE_FALLBACKS = {
     },
 }
 
+PREPARED_RELEASE_MODE = "PREPARED_VTAB_RELEASE_WITH_PROVENANCE_LIMITATION"
+# Used only when the historical archive above is absent; never byte-identical to it.
+PREPARED_RELEASE_SOURCES = {
+    "dmlab": {
+        "classification": PREPARED_RELEASE_MODE,
+        "equivalence_audit": "EQUIVALENT_WITH_PROVENANCE_LIMITATION",
+        "target_tfds_builder": "dmlab:2.0.1",
+        "source": "huggingface.co/datasets/anhth/vtab",
+        "url": (
+            "https://huggingface.co/datasets/anhth/vtab/resolve/main/"
+            "vtab-1k-combined.tar.gz"
+        ),
+        "filename": "vtab-1k-combined.tar.gz",
+        "relative_path": "dmlab_candidates/anhth/vtab-1k-combined.tar.gz",
+        "sha256": "dca579dac0ac3d285ec8d898033795f2eb55fe83cbd8d0c10b074455a9d2aa1c",
+        "size_bytes": 4_399_950_016,
+        "member_prefix": "vtab-1k/dmlab/",
+        "counts": {"train800": 800, "val200": 200, "train800val200": 1000, "test": 22_735},
+        "image_size": [480, 360],
+        "provenance_limitations": [
+            "outer packaging differs from the historical dmlab.tar.gz; not byte-identical",
+            "images are JPEG re-encodings exported by the release author",
+            "native TFDS filenames are unavailable; images are renumbered by the release",
+            "train800 and test were independently cross-checked against "
+            "clip-benchmark/wds_vtab-dmlab (labels exact, pixel MAD < 1/255)",
+            "val200 equivalence is supported indirectly (release generator matches "
+            "7 independently prepared tasks) rather than independently established",
+        ],
+    },
+}
+
 PAPER_TABLE2_SOURCE = "https://arxiv.org/pdf/2507.13260"
 PAPER_TABLE2_DATASET_ORDER = (
     "cifar", "caltech101", "dtd", "oxford_flowers102",

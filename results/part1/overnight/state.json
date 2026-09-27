@@ -1,8 +1,6 @@
 {
   "blocked_external_items": {
-    "diabetic_retinopathy": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight.",
-    "dmlab": "Provide the official historical dmlab.tar.gz matching size 3017022789 and SHA-256 638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4 in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/.",
-    "resisc45": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight."
+    "diabetic_retinopathy": "Place the official TFDS-required manual archive/files in /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/downloads/manual and rerun preflight."
   },
   "completed_items": [
     "orthogonality:complete_frozen",
@@ -1874,7 +1872,7 @@
     "1796652"
   ],
   "start_commit": "9535247",
-  "updated_at": "2026-08-28T15:20:38Z",
+  "updated_at": "2026-09-26T21:03:39Z",
   "validation_state": {
     "completion_signal": "PART1_COMPLETE_WITH_EXTERNAL_BLOCKERS",
     "discrepancy_audit": "PASS_NO_BLOCKING_SYSTEMIC_BUG",

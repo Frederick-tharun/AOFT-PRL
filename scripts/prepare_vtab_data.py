@@ -5,8 +5,11 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+import hashlib
+import io
 import json
 import os
+import tarfile
 import types
 from datetime import datetime, timezone
 from pathlib import Path
@@ -16,8 +19,12 @@ import numpy as np
 from PIL import Image
 
 try:
-    from .part1_config import VERIFIED_SOURCE_FALLBACKS
-    from .validate_vtab_data import validate_dataset
+    from .part1_config import (
+        PREPARED_RELEASE_MODE,
+        PREPARED_RELEASE_SOURCES,
+        VERIFIED_SOURCE_FALLBACKS,
+    )
+    from .validate_vtab_data import expected_protocol, validate_dataset
     from .vtab_tasks import (
         TASKS,
         TASK_ADAPTATION_COMMIT,
@@ -31,8 +38,12 @@ try:
         split_expressions,
     )
 except ImportError:  # Direct script execution.
-    from part1_config import VERIFIED_SOURCE_FALLBACKS
-    from validate_vtab_data import validate_dataset
+    from part1_config import (
+        PREPARED_RELEASE_MODE,
+        PREPARED_RELEASE_SOURCES,
+        VERIFIED_SOURCE_FALLBACKS,
+    )
+    from validate_vtab_data import expected_protocol, validate_dataset
     from vtab_tasks import (
         TASKS,
         TASK_ADAPTATION_COMMIT,
@@ -345,15 +356,17 @@ def _is_complete(data_root: Path, spec: TaskSpec) -> bool:
     if not isinstance(split_counts, dict):
         return False
     try:
-        expected_protocol = protocol_record(spec, split_counts)
+        required_protocol = expected_protocol(
+            spec, split_counts, manifest.get("source_acquisition")
+        )
     except (KeyError, TypeError, ValueError):
         return False
-    expected_fingerprint = protocol_fingerprint(expected_protocol)
+    expected_fingerprint = protocol_fingerprint(required_protocol)
     if (
-        manifest.get("protocol") != expected_protocol
+        manifest.get("protocol") != required_protocol
         or manifest.get("protocol_fingerprint") != expected_fingerprint
         or manifest.get("split_expressions")
-        != expected_protocol["split_expressions"]
+        != required_protocol["split_expressions"]
     ):
         return False
     return validate_dataset(data_root, spec.name)["status"] == "PASS"
@@ -599,6 +612,7 @@ def prepare_dataset(
     *,
     force: bool,
     verified_source_archive: Optional[Path] = None,
+    prepared_release_archive: Optional[Path] = None,
 ) -> dict[str, Any]:
     """Download/prepare one pinned task and export its four lists."""
 
@@ -608,6 +622,13 @@ def prepare_dataset(
     source_acquisition = _validated_source_record(
         spec, verified_source_archive
     )
+    release = None
+    if prepared_release_archive is not None:
+        if verified_source_archive is not None:
+            raise RuntimeError("use either a verified archive or a prepared release")
+        release = PREPARED_RELEASE_SOURCES.get(spec.name)
+        if release is None:
+            raise RuntimeError(f"{spec.name} has no registered prepared release")
     if spec.manual:
         ready, message = manual_source_status(spec.name, source_root)
         if not ready:
@@ -628,6 +649,19 @@ def prepare_dataset(
     tfds_root = source_root / "tfds"
     tfds_root.mkdir(parents=True, exist_ok=True)
     builder = tfds.builder(spec.tfds_builder, data_dir=str(tfds_root))
+    if release is not None:
+        metadata_version = str(builder.info.version)
+        if metadata_version != spec.tfds_builder.rsplit(":", 1)[1]:
+            raise RuntimeError(f"TFDS version mismatch for {spec.name}: {metadata_version}")
+        return prepare_from_prepared_release(
+            data_root,
+            spec,
+            Path(prepared_release_archive),
+            release,
+            {name: int(info.num_examples) for name, info in builder.info.splits.items()},
+            metadata_version,
+            force=force,
+        )
     if source_acquisition is not None:
         _install_local_source(
             builder, spec, Path(source_acquisition["archive_path"]), tfds
@@ -741,6 +775,37 @@ def prepare_dataset(
         )
 
 
+    manifest = {
+        "status": "complete",
+        "dataset": spec.name,
+        "tfds_builder": spec.tfds_builder,
+        "tfds_version": actual_version,
+        "tfds_split_counts": split_counts,
+        "prepared_tfds_split_counts": prepared_split_counts,
+        "vpt_commit": VPT_COMMIT,
+        "task_adaptation_commit": TASK_ADAPTATION_COMMIT,
+        "split_expressions": expressions,
+        "provenance_file": PROVENANCE_NAME,
+        "protocol": protocol,
+        "protocol_fingerprint": protocol_fingerprint(protocol),
+        "exclusion_log": exclusion_log,
+        "source_acquisition": source_acquisition or {
+            "mode": "TFDS_PINNED_BUILDER_SOURCE"
+        },
+    }
+    return _write_export(data_root, spec, exported, provenance, manifest)
+
+
+def _write_export(
+    data_root: Path,
+    spec: TaskSpec,
+    exported: dict[str, list[tuple[str, int]]],
+    provenance: dict[str, list[dict[str, Any]]],
+    manifest: dict[str, Any],
+) -> dict[str, Any]:
+    """Write lists, provenance and manifest, then require strict validation."""
+
+    task_dir = data_root / spec.name
     exported["train800val200"] = exported["train800"] + exported["val200"]
     provenance["train800val200"] = (
         provenance["train800"] + provenance["val200"]
@@ -752,27 +817,12 @@ def prepare_dataset(
         task_dir / PROVENANCE_NAME,
         json.dumps({"schema_version": 1, "splits": provenance}, indent=2) + "\n",
     )
-
-    manifest = {
-        "status": "complete",
-        "dataset": spec.name,
-        "tfds_builder": spec.tfds_builder,
-        "tfds_version": actual_version,
-        "tfds_split_counts": split_counts,
-        "prepared_tfds_split_counts": prepared_split_counts,
-        "vpt_commit": VPT_COMMIT,
-        "task_adaptation_commit": TASK_ADAPTATION_COMMIT,
-        "split_expressions": expressions,
-        "counts": {key: len(value) for key, value in exported.items()},
-        "provenance_file": PROVENANCE_NAME,
-        "protocol": protocol,
-        "protocol_fingerprint": protocol_fingerprint(protocol),
-        "exclusion_log": exclusion_log,
-        "source_acquisition": source_acquisition or {
-            "mode": "TFDS_PINNED_BUILDER_SOURCE"
-        },
-        "created_utc": datetime.now(timezone.utc).isoformat(),
-    }
+    manifest = dict(
+        manifest,
+        status="complete",
+        counts={key: len(value) for key, value in exported.items()},
+        created_utc=datetime.now(timezone.utc).isoformat(),
+    )
     _atomic_text(task_dir / MANIFEST_NAME, json.dumps(manifest, indent=2) + "\n")
     report = validate_dataset(data_root, spec.name)
     if report["status"] != "PASS":
@@ -782,12 +832,221 @@ def prepare_dataset(
     return {"dataset": spec.name, "status": "PREPARED", "validation": report}
 
 
+def _sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for block in iter(lambda: handle.read(1 << 24), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def _release_pixel_sha256(data: bytes, member: str, size: tuple[int, int]) -> str:
+    with Image.open(io.BytesIO(data)) as image:
+        image.load()
+        if image.mode != "RGB" or image.size != size:
+            raise RuntimeError(
+                f"{member}: expected RGB {size}, got {image.mode} {image.size}"
+            )
+        return hashlib.sha256(image.tobytes()).hexdigest()
+
+
+def prepare_from_prepared_release(
+    data_root: Path,
+    spec: TaskSpec,
+    archive: Path,
+    release: dict[str, Any],
+    split_counts: dict[str, int],
+    tfds_version: str,
+    *,
+    force: bool,
+) -> dict[str, Any]:
+    """Import a registered, audited prepared VTAB release into the export layout.
+
+    Images are copied byte-for-byte; identities are release members, never
+    reconstructed TFDS-native filenames.
+    """
+
+    archive = archive.resolve()
+    if archive.name != release["filename"] or not archive.is_file():
+        raise RuntimeError(
+            f"prepared release archive must be {release['filename']}: {archive}"
+        )
+    size = archive.stat().st_size
+    if size != release["size_bytes"]:
+        raise RuntimeError(
+            f"prepared release size mismatch: expected {release['size_bytes']}, "
+            f"observed {size}"
+        )
+    observed_sha256 = _sha256_file(archive)
+    if observed_sha256 != release["sha256"]:
+        raise RuntimeError(
+            f"prepared release SHA-256 mismatch: expected {release['sha256']}, "
+            f"observed {observed_sha256}"
+        )
+    if split_counts.get("test") != release["counts"]["test"]:
+        raise RuntimeError(
+            "prepared release test count pin disagrees with TFDS metadata: "
+            f"{release['counts']['test']} vs {split_counts.get('test')}"
+        )
+
+    exported_splits = ("train800", "val200", "test")
+    prefix = release["member_prefix"]
+    image_size = tuple(release["image_size"])
+    physical_images, relative_prefix = image_store(data_root, spec)
+    lists: dict[str, str] = {}
+    pixel_sha256: dict[str, str] = {}
+    member_sha256: dict[str, str] = {}
+    with tarfile.open(archive, mode="r|gz") as stream:
+        for member in stream:
+            if not member.isfile() or not member.name.startswith(prefix):
+                continue
+            relative = member.name[len(prefix):]
+            data = stream.extractfile(member).read()
+            if relative.endswith(".txt") and "/" not in relative:
+                lists[relative[:-4]] = data.decode("utf-8")
+                continue
+            parts = relative.split("/")
+            if len(parts) != 3 or parts[0] != "images":
+                raise RuntimeError(f"unexpected prepared release member: {member.name}")
+            pixel_sha256[relative] = _release_pixel_sha256(data, member.name, image_size)
+            member_sha256[relative] = hashlib.sha256(data).hexdigest()
+            if parts[1] in exported_splits:
+                target = physical_images / parts[1] / parts[2]
+                if force or not target.is_file():
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    temporary = target.with_name(target.name + ".partial")
+                    temporary.write_bytes(data)
+                    temporary.replace(target)
+
+    rows: dict[str, list[tuple[str, int]]] = {}
+    for split_name, expected_count in release["counts"].items():
+        if split_name not in lists:
+            raise RuntimeError(f"prepared release is missing {split_name}.txt")
+        parsed = []
+        for line_number, line in enumerate(lists[split_name].splitlines(), start=1):
+            if not line.strip():
+                continue
+            fields = line.split()
+            if len(fields) != 2:
+                raise RuntimeError(f"{split_name}.txt:{line_number}: malformed row")
+            path, label = fields[0], int(fields[1])
+            if not 0 <= label < spec.num_classes:
+                raise RuntimeError(
+                    f"{split_name}.txt:{line_number}: label {label} outside "
+                    f"[0, {spec.num_classes - 1}]"
+                )
+            if path not in pixel_sha256:
+                raise RuntimeError(f"{split_name}.txt:{line_number}: missing image {path}")
+            if split_name in exported_splits and not path.startswith(f"images/{split_name}/"):
+                raise RuntimeError(f"{split_name}.txt:{line_number}: foreign split path {path}")
+            parsed.append((path, label))
+        if len(parsed) != expected_count:
+            raise RuntimeError(
+                f"{split_name}.txt: expected {expected_count} rows, found {len(parsed)}"
+            )
+        if len({path for path, _label in parsed}) != len(parsed):
+            raise RuntimeError(f"{split_name}.txt: duplicate image paths")
+        rows[split_name] = parsed
+
+    labels = {label for entries in rows.values() for _path, label in entries}
+    if labels != set(range(spec.num_classes)):
+        raise RuntimeError(
+            f"expected labels exactly 0..{spec.num_classes - 1}, observed {sorted(labels)}"
+        )
+    content = {
+        split_name: [pixel_sha256[path] for path, _label in rows[split_name]]
+        for split_name in exported_splits
+    }
+    for split_name, hashes in content.items():
+        if len(set(hashes)) != len(hashes):
+            raise RuntimeError(f"{split_name}: duplicate image content")
+    if set(content["train800"]) & set(content["val200"]):
+        raise RuntimeError("train800/val200 image-content overlap")
+    if set(content["test"]) & (set(content["train800"]) | set(content["val200"])):
+        raise RuntimeError("test/train-val image-content overlap")
+    union = Counter(
+        (pixel_sha256[path], label)
+        for split_name in ("train800", "val200")
+        for path, label in rows[split_name]
+    )
+    if Counter((pixel_sha256[path], label) for path, label in rows["train800val200"]) != union:
+        raise RuntimeError(
+            "release train800val200 is not exactly the train800/val200 content+label union"
+        )
+
+    exported: dict[str, list[tuple[str, int]]] = {}
+    provenance: dict[str, list[dict[str, Any]]] = {}
+    for split_name in exported_splits:
+        entries = []
+        source_entries = []
+        for index, (path, label) in enumerate(rows[split_name]):
+            relative = relative_prefix + path[len("images"):]
+            entries.append((relative, label))
+            source_entries.append(
+                {
+                    "path": relative,
+                    "label": label,
+                    "source_id": f"{release['source']}:{prefix}{path}",
+                    "source_position": f"prepared_release:{split_name}:{index}",
+                    "identity_kind": "prepared_release_member",
+                    "native_key": None,
+                    "native_value": None,
+                    "release_member_sha256": member_sha256[path],
+                }
+            )
+        exported[split_name] = entries
+        provenance[split_name] = source_entries
+
+    source_acquisition = {
+        "mode": PREPARED_RELEASE_MODE,
+        "equivalence_audit": release["equivalence_audit"],
+        "target_tfds_builder": release["target_tfds_builder"],
+        "source": release["source"],
+        "url": release["url"],
+        "filename": release["filename"],
+        "sha256": observed_sha256,
+        "size_bytes": size,
+        "archive_path": str(archive),
+        "member_prefix": prefix,
+        "byte_identical_to_historical_archive": False,
+        "native_filenames_available": False,
+        "provenance_limitations": list(release["provenance_limitations"]),
+        "import_notes": [
+            "train800, val200 and test lists and image bytes are taken verbatim "
+            "from the release",
+            "the release train800val200 list uses a different order; it was "
+            "verified to be exactly the train800/val200 content+label multiset "
+            "and is exported as train800 followed by val200",
+        ],
+    }
+    protocol = expected_protocol(spec, split_counts, source_acquisition)
+    manifest = {
+        "dataset": spec.name,
+        "tfds_builder": spec.tfds_builder,
+        "tfds_version": tfds_version,
+        "tfds_split_counts": split_counts,
+        "tfds_split_counts_source": (
+            "TFDS builder metadata only; no TFDS examples were read"
+        ),
+        "vpt_commit": VPT_COMMIT,
+        "task_adaptation_commit": TASK_ADAPTATION_COMMIT,
+        "split_expressions": protocol["split_expressions"],
+        "provenance_file": PROVENANCE_NAME,
+        "protocol": protocol,
+        "protocol_fingerprint": protocol_fingerprint(protocol),
+        "exclusion_log": [],
+        "source_acquisition": source_acquisition,
+    }
+    return _write_export(data_root, spec, exported, provenance, manifest)
+
+
 def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dataset", required=True, choices=tuple(TASKS))
     parser.add_argument("--data-root", required=True, type=Path)
     parser.add_argument("--source-root", required=True, type=Path)
     parser.add_argument("--verified-source-archive", type=Path)
+    parser.add_argument("--prepared-release-archive", type=Path)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--audit-structured-output", type=Path)
@@ -821,6 +1080,7 @@ def main() -> int:
             spec,
             force=args.force,
             verified_source_archive=args.verified_source_archive,
+            prepared_release_archive=args.prepared_release_archive,
         )
     except (RuntimeError, ValueError) as error:
         print(f"FAIL {spec.name}: {error}")

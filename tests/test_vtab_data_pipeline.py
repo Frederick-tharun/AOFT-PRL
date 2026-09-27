@@ -1,7 +1,9 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import io
+import tarfile
 import tempfile
 import unittest
 from pathlib import Path
@@ -14,14 +16,19 @@ from scripts.prepare_vtab_data import (
     _configured_exclusion, _historical_vpt_label, _is_complete, _label,
     _native_identity,
     _preprocess_image, _sun_archive_without_configured_sources,
-    _validated_source_record)
-from scripts.part1_config import VERIFIED_SOURCE_FALLBACKS
+    _validated_source_record, prepare_from_prepared_release)
+from scripts.part1_config import (
+    PREPARED_RELEASE_MODE,
+    PREPARED_RELEASE_SOURCES,
+    VERIFIED_SOURCE_FALLBACKS,
+)
 from scripts.run_part1 import _archive_verification_matches
 from scripts.validate_vtab_data import (
     BUILDER_EXCLUSION_SPLITS,
     LOGICAL_EXCLUSION_SPLITS,
     MANIFEST_NAME,
     PROVENANCE_NAME,
+    expected_protocol,
     validate_dataset,
 )
 from scripts.vtab_tasks import (
@@ -410,6 +417,187 @@ class VtabValidatorTests(unittest.TestCase):
             self.assertEqual(report["status"], "FAIL")
             self.assertTrue(any("duplicate" in error for error in report["errors"]))
             self.assertTrue(any("unreadable" in error for error in report["errors"]))
+
+
+def _png_bytes(index: int) -> bytes:
+    array = np.zeros((6, 8, 3), dtype=np.uint8)
+    array[0, 0] = (index % 256, index // 256, 7)
+    buffer = io.BytesIO()
+    Image.fromarray(array, mode="RGB").save(buffer, format="PNG")
+    return buffer.getvalue()
+
+
+def _synthetic_release(root: Path, tamper: str = "") -> tuple[Path, dict]:
+    """Build a tiny prepared release shaped like the audited DMLab release."""
+
+    prefix = "vtab-1k/dmlab/"
+    sizes = {"train800": 800, "val200": 200, "test": 12}
+    members: dict[str, bytes] = {}
+    lists: dict[str, list[str]] = {}
+    content_index = 0
+    by_split: dict[str, list[tuple[int, int]]] = {}
+    for split, count in sizes.items():
+        rows = []
+        for row in range(count):
+            label = content_index % 6
+            rows.append((content_index, label))
+            content_index += 1
+        by_split[split] = rows
+    if tamper == "test_leak":
+        by_split["test"][0] = by_split["train800"][0]
+    if tamper == "bad_label":
+        by_split["val200"][0] = (by_split["val200"][0][0], 6)
+    for split, rows in by_split.items():
+        lists[split] = []
+        for row, (content, label) in enumerate(rows):
+            path = f"images/{split}/{row:06d}.png"
+            members[path] = _png_bytes(content)
+            lists[split].append(f"{path} {label}")
+    union = by_split["val200"] + by_split["train800"]
+    if tamper == "broken_union":
+        union[0] = (union[0][0], (union[0][1] + 1) % 6)
+    lists["train800val200"] = []
+    for row, (content, label) in enumerate(union):
+        path = f"images/train800val200/{row:06d}.png"
+        members[path] = _png_bytes(content)
+        lists["train800val200"].append(f"{path} {label}")
+    archive = root / "fake-release.tar.gz"
+    with tarfile.open(archive, "w:gz") as bundle:
+        payloads = dict(members)
+        payloads.update(
+            {f"{name}.txt": ("\n".join(rows) + "\n").encode() for name, rows in lists.items()}
+        )
+        for name, data in payloads.items():
+            info = tarfile.TarInfo(prefix + name)
+            info.size = len(data)
+            bundle.addfile(info, io.BytesIO(data))
+    record = dict(
+        PREPARED_RELEASE_SOURCES["dmlab"],
+        source="test/fake-release",
+        filename=archive.name,
+        sha256=hashlib.sha256(archive.read_bytes()).hexdigest(),
+        size_bytes=archive.stat().st_size,
+        counts={"train800": 800, "val200": 200, "train800val200": 1000, "test": 12},
+        image_size=[8, 6],
+    )
+    if tamper == "wrong_hash":
+        record["sha256"] = "0" * 64
+    return archive, record
+
+
+SYNTHETIC_SPLIT_COUNTS = {"train": 1000, "validation": 300, "test": 12}
+
+
+class PreparedReleaseTests(unittest.TestCase):
+    def test_prepared_release_record_is_distinct_and_fully_pinned(self) -> None:
+        record = PREPARED_RELEASE_SOURCES["dmlab"]
+        self.assertEqual(set(PREPARED_RELEASE_SOURCES), {"dmlab"})
+        self.assertEqual(record["classification"], PREPARED_RELEASE_MODE)
+        self.assertEqual(
+            PREPARED_RELEASE_MODE, "PREPARED_VTAB_RELEASE_WITH_PROVENANCE_LIMITATION"
+        )
+        self.assertNotEqual(record["classification"], "CHECKSUM_VERIFIED_IMMUTABLE_MIRROR")
+        self.assertEqual(record["equivalence_audit"], "EQUIVALENT_WITH_PROVENANCE_LIMITATION")
+        self.assertEqual(record["source"], "huggingface.co/datasets/anhth/vtab")
+        self.assertEqual(record["filename"], "vtab-1k-combined.tar.gz")
+        self.assertEqual(
+            record["sha256"],
+            "dca579dac0ac3d285ec8d898033795f2eb55fe83cbd8d0c10b074455a9d2aa1c",
+        )
+        self.assertEqual(record["size_bytes"], 4_399_950_016)
+        self.assertEqual(record["target_tfds_builder"], get_task("dmlab").tfds_builder)
+        self.assertEqual(
+            record["counts"],
+            {"train800": 800, "val200": 200, "train800val200": 1000, "test": 22_735},
+        )
+        self.assertNotEqual(record["sha256"], VERIFIED_SOURCE_FALLBACKS["dmlab"]["sha256"])
+        limitations = " ".join(record["provenance_limitations"])
+        self.assertIn("not byte-identical", limitations)
+        self.assertIn("val200 equivalence is supported indirectly", limitations)
+
+    def test_prepared_release_import_passes_strict_validation(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            archive, record = _synthetic_release(root)
+            data_root = root / "data"
+            with mock.patch.dict(PREPARED_RELEASE_SOURCES, {"dmlab": record}):
+                result = prepare_from_prepared_release(
+                    data_root, get_task("dmlab"), archive, record,
+                    SYNTHETIC_SPLIT_COUNTS, "2.0.1", force=False,
+                )
+                self.assertEqual(result["status"], "PREPARED")
+                self.assertEqual(validate_dataset(data_root, "dmlab")["status"], "PASS")
+                self.assertTrue(_is_complete(data_root, get_task("dmlab")))
+            task = data_root / "dmlab"
+            manifest = json.loads((task / MANIFEST_NAME).read_text())
+            acquisition = manifest["source_acquisition"]
+            self.assertEqual(acquisition["mode"], PREPARED_RELEASE_MODE)
+            self.assertIs(acquisition["byte_identical_to_historical_archive"], False)
+            self.assertIs(acquisition["native_filenames_available"], False)
+            self.assertEqual(acquisition["sha256"], record["sha256"])
+            self.assertEqual(
+                manifest["protocol"]["source_identity"], "prepared_release_member_path_v1"
+            )
+            plain = protocol_record(get_task("dmlab"), SYNTHETIC_SPLIT_COUNTS)
+            self.assertNotEqual(manifest["protocol_fingerprint"], protocol_fingerprint(plain))
+            provenance = json.loads((task / PROVENANCE_NAME).read_text())["splits"]
+            first = provenance["train800"][0]
+            self.assertEqual(
+                first["source_id"],
+                "test/fake-release:vtab-1k/dmlab/images/train800/000000.png",
+            )
+            self.assertEqual(first["identity_kind"], "prepared_release_member")
+            self.assertIsNone(first["native_value"])
+            self.assertEqual((task / first["path"]).read_bytes(), _png_bytes(0))
+            self.assertEqual(
+                (task / "train800val200.txt").read_text(),
+                (task / "train800.txt").read_text() + (task / "val200.txt").read_text(),
+            )
+
+    def test_prepared_release_rejects_tampering(self) -> None:
+        for tamper in ("wrong_hash", "test_leak", "broken_union", "bad_label"):
+            with self.subTest(tamper=tamper), tempfile.TemporaryDirectory() as temporary:
+                root = Path(temporary)
+                archive, record = _synthetic_release(root, tamper)
+                with mock.patch.dict(PREPARED_RELEASE_SOURCES, {"dmlab": record}):
+                    with self.assertRaises(RuntimeError):
+                        prepare_from_prepared_release(
+                            root / "data", get_task("dmlab"), archive, record,
+                            SYNTHETIC_SPLIT_COUNTS, "2.0.1", force=False,
+                        )
+
+    def test_validator_rejects_unpinned_prepared_release_claims(self) -> None:
+        claim = {
+            "mode": PREPARED_RELEASE_MODE,
+            **{key: PREPARED_RELEASE_SOURCES["dmlab"][key]
+               for key in ("source", "filename", "sha256", "size_bytes")},
+        }
+        with self.assertRaises(ValueError):
+            expected_protocol(get_task("cifar"), {"train": 50000, "test": 10000}, claim)
+        with self.assertRaises(ValueError):
+            expected_protocol(
+                get_task("dmlab"), SYNTHETIC_SPLIT_COUNTS, dict(claim, sha256="0" * 64)
+            )
+        self.assertEqual(
+            expected_protocol(get_task("dmlab"), SYNTHETIC_SPLIT_COUNTS),
+            protocol_record(get_task("dmlab"), SYNTHETIC_SPLIT_COUNTS),
+        )
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            archive, record = _synthetic_release(root)
+            data_root = root / "data"
+            with mock.patch.dict(PREPARED_RELEASE_SOURCES, {"dmlab": record}):
+                prepare_from_prepared_release(
+                    data_root, get_task("dmlab"), archive, record,
+                    SYNTHETIC_SPLIT_COUNTS, "2.0.1", force=False,
+                )
+                manifest_path = data_root / "dmlab" / MANIFEST_NAME
+                manifest = json.loads(manifest_path.read_text())
+                manifest["source_acquisition"]["sha256"] = "0" * 64
+                manifest_path.write_text(json.dumps(manifest))
+                report = validate_dataset(data_root, "dmlab")
+            self.assertEqual(report["status"], "FAIL")
+            self.assertTrue(any("current protocol" in error for error in report["errors"]))
 
 
 if __name__ == "__main__":

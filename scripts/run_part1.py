@@ -28,6 +28,7 @@ from scripts.part1_config import (
     LEGACY_ENV,
     LOG_ROOT,
     OVERNIGHT_ROOT,
+    PREPARED_RELEASE_SOURCES,
     PRIMARY_METHODS,
     PROXY_URL,
     PYTHON_ALLOWLIST,
@@ -394,7 +395,13 @@ def prepare_one(dataset: str) -> Dict[str, Any]:
         if not ready:
             raise RuntimeError(message)
     environment = _legacy_environment()
-    source_acquisition = _ensure_verified_archive(dataset)
+    release = PREPARED_RELEASE_SOURCES.get(dataset)
+    historical = VERIFIED_SOURCE_FALLBACKS.get(dataset)
+    use_prepared_release = release is not None and not (
+        historical is not None
+        and (SOURCE_ROOT / "verified_archives" / historical["filename"]).is_file()
+    )
+    source_acquisition = {} if use_prepared_release else _ensure_verified_archive(dataset)
     import tensorflow_datasets as tfds
     from scripts.validate_vtab_data import validate_dataset
     from scripts.vtab_tasks import get_task, source_positions, split_expressions
@@ -416,6 +423,10 @@ def prepare_one(dataset: str) -> Dict[str, Any]:
     if source_acquisition:
         prepare.extend(
             ["--verified-source-archive", source_acquisition["archive_path"]]
+        )
+    if use_prepared_release:
+        prepare.extend(
+            ["--prepared-release-archive", str(SOURCE_ROOT / release["relative_path"])]
         )
     first = _run_checked(prepare)
     if "PREPARED {}".format(dataset) not in first.stdout and "SKIPPED_VALID {}".format(dataset) not in first.stdout:

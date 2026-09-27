@@ -1,0 +1,169 @@
+{
+  "actual_tfds_version": "2.0.1",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "dmlab",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 22735,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 6,
+  "counts": {
+    "test": 22735,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "dmlab",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [],
+  "exclusion_log": [],
+  "historical_builder_split_counts": {
+    "test": 22735,
+    "train": 65550,
+    "validation": 22628
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "2d88d6bab16d94e19679eda533cf1bf9af0008f54e42f9e7c701528ac71b9dfe",
+  "requested_tfds_builder": "dmlab:2.0.1",
+  "source_acquisition": {
+    "archive_path": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources/dmlab_candidates/anhth/vtab-1k-combined.tar.gz",
+    "byte_identical_to_historical_archive": false,
+    "equivalence_audit": "EQUIVALENT_WITH_PROVENANCE_LIMITATION",
+    "filename": "vtab-1k-combined.tar.gz",
+    "import_notes": [
+      "train800, val200 and test lists and image bytes are taken verbatim from the release",
+      "the release train800val200 list uses a different order; it was verified to be exactly the train800/val200 content+label multiset and is exported as train800 followed by val200"
+    ],
+    "member_prefix": "vtab-1k/dmlab/",
+    "mode": "PREPARED_VTAB_RELEASE_WITH_PROVENANCE_LIMITATION",
+    "native_filenames_available": false,
+    "provenance_limitations": [
+      "outer packaging differs from the historical dmlab.tar.gz; not byte-identical",
+      "images are JPEG re-encodings exported by the release author",
+      "native TFDS filenames are unavailable; images are renumbered by the release",
+      "train800 and test were independently cross-checked against clip-benchmark/wds_vtab-dmlab (labels exact, pixel MAD < 1/255)",
+      "val200 equivalence is supported indirectly (release generator matches 7 independently prepared tasks) rather than independently established"
+    ],
+    "sha256": "dca579dac0ac3d285ec8d898033795f2eb55fe83cbd8d0c10b074455a9d2aa1c",
+    "size_bytes": 4399950016,
+    "source": "huggingface.co/datasets/anhth/vtab",
+    "target_tfds_builder": "dmlab:2.0.1",
+    "url": "https://huggingface.co/datasets/anhth/vtab/resolve/main/vtab-1k-combined.tar.gz"
+  },
+  "split_expressions": {
+    "test": "test",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+validation[:200]",
+    "val200": "validation[:200]"
+  },
+  "status": "PASS",
+  "storage_bytes": 404362476,
+  "timestamp": "2026-09-27T08:08:37Z",
+  "validation": {
+    "class_range": [
+      0,
+      5
+    ],
+    "counts": {
+      "test.txt": 22735,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "dmlab",
+    "errors": [],
+    "label_max": 5,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 23735,
+    "unique_labels": 6,
+    "unique_source_ids": 23735,
+    "warnings": []
+  }
+}
