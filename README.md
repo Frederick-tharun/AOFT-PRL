@@ -7,18 +7,21 @@ two preregistered follow-up studies of AOFT under limited labeled data.
 
 ## Project status
 
-The implementation and every experiment that can run with the available data
-are complete. The current CPU validation suite passes all 87 tests.
+All planned experiments are complete. The CPU validation suite passes all 92
+tests.
 
 | Study | Execution status | Scientific outcome |
 |---|---|---|
-| Part 1: Table 2 reproduction | Complete with external data blockers | 16 of 19 VTAB datasets available; 64 final runs completed |
-| Part 2: low-data robustness | Complete, 180 of 180 rows | Frozen hypothesis not supported |
-| CR-AOFT follow-up | Complete, 72 of 72 final rows | Partial success; small consistency-specific gains |
+| Part 1: full 19-task VTAB-1k Table 2 reproduction | Complete: 19 of 19 datasets, 76 of 76 final evaluations | Mean differences from the paper: +2.20 (LoRA), +0.10 (LoRA+AOFT), +2.00 (Adapter), −0.42 (Adapter+AOFT*) points; 62 of 76 cells within ±5 points |
+| Part 2: low-data extension | Complete, 180 of 180 rows | Frozen robustness hypothesis not supported |
+| CR-AOFT: exploratory follow-up | Complete, 72 of 72 final rows | Partial success; most of the small gain comes from augmentation, the consistency-specific gain is small |
+| Orthogonality analysis | Complete | Pretrained ViT-B/16 weight-vector angles concentrate near 90° |
 
-Part 1 cannot cover `diabetic_retinopathy`, `dmlab`, or `resisc45` until the
-official manual archives are supplied. No runnable data or runnable experiment
-is missing. The exact external requirements are recorded in
+DMLab uses an audited prepared VTAB release because the historical archive is
+no longer available; its provenance limitation is recorded in the dataset
+manifest and in
+[`results/part1/data_validation/dmlab.json`](results/part1/data_validation/dmlab.json).
+Completion status is in
 [`results/part1/final/completion_status.json`](results/part1/final/completion_status.json).
 
 The negative and partial scientific outcomes are experimental findings, not
@@ -26,22 +29,38 @@ execution failures.
 
 ## Main results
 
-- Part 1: the leakage-free Table 2 pipeline passed its protocol audit on all
-  available datasets. See
+- Part 1: the leakage-free Table 2 pipeline completed all 76 dataset-method
+  evaluations and passed its protocol and test-access audits. See
+  [`results/part1/final/table2_reproduction.md`](results/part1/final/table2_reproduction.md)
+  and
   [`results/part1/final/execution_summary.md`](results/part1/final/execution_summary.md).
 - Part 2: AOFT greatly reduced trainable parameters and improved projection
   orthogonality, but did not improve aggregate low-data robustness on DTD,
   EuroSAT, and CLEVR Count. See
   [`results/part2/final/execution_summary.md`](results/part2/final/execution_summary.md).
 - CR-AOFT: two-view consistency added no trainable parameters and produced
-  modest mean gains. The preregistered classification is `PARTIAL_SUCCESS`.
+  modest mean gains, most of which the augmentation-only control also
+  achieves. The preregistered classification is `PARTIAL_SUCCESS`.
   See
   [`results/part2_improvement/final/execution_summary.md`](results/part2_improvement/final/execution_summary.md).
+- Orthogonality: layer-wise angle statistics for the pretrained ViT-B/16
+  weights are in [`results/orthogonality/`](results/orthogonality/).
+- Report figures: the corrected main-report versions of the Part 2
+  degradation and robustness-gain figures are in
+  [`results/report_figures/`](results/report_figures/) (regenerate with
+  `.venv/bin/python -m scripts.part2_evaluate --report-figures`). The older
+  versions in `results/part2/final/` are kept unchanged as part of the frozen
+  Part 2 package.
 
 ## Repository guide
 
 - `model/`: Table 2 LoRA, Adapter, AOFT, and AOFT* implementations.
-- `AOFTDatasets/`: original and reproduction data loaders.
+- `AOFTDatasets/`, `train_vtab.py`, `train_fgvc.py`, `utils.py`, `tool/`:
+  original AOFT release code, kept as the reference implementation; the
+  reproduction pipeline uses only `AOFTDatasets/VTABDataLoader.py` from it.
+- `scripts/prepare_vtab_data.py`, `scripts/validate_vtab_data.py`,
+  `scripts/vtab_tasks.py`: pinned VTAB-1k preparation and strict validation.
+- `scripts/analyze_orthogonality.py`: pretrained-weight angle analysis.
 - `scripts/part1_*`: Table 2 training, evaluation, configuration, and audit
   pipeline.
 - `scripts/part2_*`: deterministic low-data subsets, training, and analysis.
@@ -49,7 +68,8 @@ execution failures.
 - `scripts/run_part2_improvement.py`: idempotent CR-AOFT coordinator and
   analysis entry point.
 - `results/`: protocols, run records, test-access claims, aggregates, figures,
-  and manifests. Model checkpoints are intentionally excluded from Git.
+  and manifests. Model checkpoints and datasets are intentionally excluded from
+  Git.
 - `tests/`: framework, data, low-data, and consistency-regression tests.
 
 ## Environment

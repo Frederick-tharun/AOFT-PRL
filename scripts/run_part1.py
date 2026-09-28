@@ -88,11 +88,13 @@ def _assert_repository() -> None:
 
 
 def _python_inventory() -> List[str]:
-    return sorted(
-        path.relative_to(REPO_ROOT).as_posix()
-        for path in REPO_ROOT.rglob("*.py")
-        if ".git" not in path.parts and ".venv" not in path.parts
-    )
+    # Tracked plus untracked-but-not-ignored files: new ad-hoc scripts are still
+    # caught, while git-ignored virtual environments and local files are not.
+    listed = subprocess.check_output(
+        ["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", "*.py"],
+        cwd=str(REPO_ROOT),
+    ).decode("utf-8")
+    return sorted(path for path in listed.split("\0") if path)
 
 
 def initialize() -> Dict[str, Any]:

@@ -95,11 +95,12 @@ than 30 percentage points from its own peak while final training loss exceeds
 both three times its own minimum and 1.0. The gate reads neither validation nor
 test metrics and does not alter the model, optimizer, schedule, data, or method.
 
-The workflow has been executed for every runnable dataset. Sixteen of the 19
-VTAB tasks were available; `diabetic_retinopathy`, `dmlab`, and `resisc45`
-remain externally blocked by unavailable official manual archives. The final
-status is `PASS_WITH_EXTERNAL_BLOCKERS`, with no missing runnable experiment.
-The execution record and exact archive requirements are in
+The workflow has been executed for all 19 VTAB tasks, giving 76 final
+evaluations; the final status is `PART1_COMPLETE`. `diabetic_retinopathy` and
+`resisc45` were prepared from their official manual sources. `dmlab` was
+prepared from an audited prepared VTAB release because the historical archive
+is no longer available, and is classified
+`EQUIVALENT_WITH_PROVENANCE_LIMITATION`. The execution record is in
 `results/part1/final/completion_status.json`.
 
 Dataset preparation, guarded training and evaluation, aggregation, and Slurm

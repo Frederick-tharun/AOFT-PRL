@@ -345,3 +345,37 @@ check, CPU `[4, 3, 224, 224]` DataLoader checks for all four lists, and
 an identical second preparation invocation returned `SKIPPED_VALID`.
 SVHN used only `train` and `test`; `extra` was not selected.
 <!-- B3_BATCH1_END -->
+
+## Final status: remaining three datasets
+
+All 19/19 VTAB-1k datasets are now prepared and pass strict validation
+(including the AOFT `ImageFilelist` loader check and the idempotent second
+preparation run). The last three were completed as follows. Per-dataset
+evidence is in `results/part1/data_validation/<dataset>.json`, and the
+preparation manifests are preserved in `results/part1/dataset_manifests/`.
+
+| Dataset | Builder / target | Classes | train800 | val200 | train800val200 | test | Strict validation |
+|---|---|---:|---:|---:|---:|---:|---|
+| `resisc45` | `resisc45:3.0.0` | 45 | 800 | 200 | 1,000 | 6,300 | PASS |
+| `diabetic_retinopathy` | `diabetic_retinopathy_detection/btgraham-300:3.0.0` | 5 | 800 | 200 | 1,000 | 42,670 | PASS |
+| `dmlab` | `dmlab:2.0.1` | 6 | 800 | 200 | 1,000 | 22,735 | PASS |
+
+- **RESISC45:** official NWPU-RESISC45 archive (45 class folders, 31,500 JPEG
+  source images), extracted unmodified into the TFDS manual directory.
+- **Diabetic Retinopathy:** Kaggle `diabetic-retinopathy-detection`
+  competition data; acquisition requires a Kaggle account and acceptance of the
+  competition rules. The multi-part `train.zip`/`test.zip` archives were
+  reassembled and extracted with `trainLabels.csv` and the `sample/` images
+  into the TFDS manual directory.
+- **DMLab:** the historical `dmlab.tar.gz` (3,017,022,789 bytes, SHA-256
+  `638b18fa69a5d61bbc310cd0b87ac603a39f41de0fdb07b6e77de274a24480a4`) is no
+  longer accessible. The final source is the pinned prepared VTAB release
+  `anhth/vtab` (`vtab-1k-combined.tar.gz`, 4,399,950,016 bytes, SHA-256
+  `dca579dac0ac3d285ec8d898033795f2eb55fe83cbd8d0c10b074455a9d2aa1c`),
+  classified `EQUIVALENT_WITH_PROVENANCE_LIMITATION`. It is not byte-identical
+  to the historical archive, its images are JPEG re-encodings, and the
+  original TFDS filenames are lost, so provenance identities are release
+  member paths. `train800` and `test` were independently cross-checked
+  image-by-image and label-by-label against `clip-benchmark/wds_vtab-dmlab`;
+  `val200` is supported only indirectly, because the release's split generator
+  reproduces seven independently prepared tasks exactly.

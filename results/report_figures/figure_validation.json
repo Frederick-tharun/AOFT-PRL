@@ -1,0 +1,204 @@
+{
+  "figures": [
+    {
+      "caption_note": "Error bars: sample standard deviation over 9 dataset x seed observations (3 datasets x 3 seeds) per method and budget.",
+      "figure": "accuracy_drop_vs_budget",
+      "files": [
+        {
+          "path": "results/report_figures/accuracy_drop_vs_budget.png",
+          "sha256": "0e8fc55a225870fc63a112ed9ebdeb44ed0b91b39c8c5c378d3a458dd58996f2",
+          "size_bytes": 226777
+        },
+        {
+          "path": "results/report_figures/accuracy_drop_vs_budget.pdf",
+          "sha256": "351f00f7c5ba9e8a04a61b80819cc577fb34076c2413a2535761c84f41bc4ecf",
+          "size_bytes": 17669
+        }
+      ],
+      "plotted_values": {
+        "adapter": {
+          "100": {
+            "mean_drop": 23.129023728219945,
+            "std_drop": 12.856656698891141
+          },
+          "1000": {
+            "mean_drop": 0.0,
+            "std_drop": 0.0
+          },
+          "250": {
+            "mean_drop": 9.88171438578058,
+            "std_drop": 6.18219943755718
+          },
+          "50": {
+            "mean_drop": 34.592463006741966,
+            "std_drop": 13.859670906919243
+          },
+          "500": {
+            "mean_drop": 4.070293319324053,
+            "std_drop": 2.94935594768168
+          }
+        },
+        "adapter_aoft_star": {
+          "100": {
+            "mean_drop": 24.80129585850626,
+            "std_drop": 8.33307220961664
+          },
+          "1000": {
+            "mean_drop": 0.0,
+            "std_drop": 0.0
+          },
+          "250": {
+            "mean_drop": 9.90475790211015,
+            "std_drop": 5.356933089470171
+          },
+          "50": {
+            "mean_drop": 36.226782243236144,
+            "std_drop": 7.37608759012571
+          },
+          "500": {
+            "mean_drop": 4.190267051921897,
+            "std_drop": 2.104216542636445
+          }
+        },
+        "lora": {
+          "100": {
+            "mean_drop": 23.477903861308118,
+            "std_drop": 13.04542601660942
+          },
+          "1000": {
+            "mean_drop": 0.0,
+            "std_drop": 0.0
+          },
+          "250": {
+            "mean_drop": 9.140211890377373,
+            "std_drop": 5.460017322903947
+          },
+          "50": {
+            "mean_drop": 34.897061553279045,
+            "std_drop": 13.73361182712104
+          },
+          "500": {
+            "mean_drop": 5.312568076350581,
+            "std_drop": 3.6140948287574286
+          }
+        },
+        "lora_aoft": {
+          "100": {
+            "mean_drop": 29.536888188424832,
+            "std_drop": 7.151213950774525
+          },
+          "1000": {
+            "mean_drop": 0.0,
+            "std_drop": 0.0
+          },
+          "250": {
+            "mean_drop": 13.291748533403378,
+            "std_drop": 6.8100879911122005
+          },
+          "50": {
+            "mean_drop": 40.521299360826546,
+            "std_drop": 5.24591484086109
+          },
+          "500": {
+            "mean_drop": 5.519168198931791,
+            "std_drop": 3.6755934631022775
+          }
+        }
+      }
+    },
+    {
+      "caption_note": "Points: paired robustness gain (baseline drop \u2212 AOFT drop); whiskers: stored 95% deterministic bootstrap interval from hypothesis_results.json (9 paired dataset-seed observations per budget). Points are offset horizontally for legibility.",
+      "figure": "aoft_robustness_gain",
+      "files": [
+        {
+          "path": "results/report_figures/aoft_robustness_gain.png",
+          "sha256": "76433be8dea1324c06a55466946abc947229bf9954957cbd3544092f3c23436b",
+          "size_bytes": 145883
+        },
+        {
+          "path": "results/report_figures/aoft_robustness_gain.pdf",
+          "sha256": "92c6650e5a250c37e88ee711e68586589ad9ac5700c21aaf5c523651dc5eac97",
+          "size_bytes": 20150
+        }
+      ],
+      "plotted_values": {
+        "Adapter+AOFT* \u2212 Adapter": {
+          "overall": {
+            "ci_high": 0.7292579458891508,
+            "ci_low": -2.4714810436914445,
+            "gain": -0.8624021539269767
+          },
+          "per_budget": {
+            "100": {
+              "ci_high": 1.6041134751773047,
+              "ci_low": -4.777646440767011,
+              "gain": -1.6722721302863155
+            },
+            "250": {
+              "ci_high": 2.1576499430872937,
+              "ci_low": -2.084959285526665,
+              "gain": -0.023043516329569986
+            },
+            "50": {
+              "ci_high": 3.2378250591016555,
+              "ci_low": -6.01849049995622,
+              "gain": -1.634319236494176
+            },
+            "500": {
+              "ci_high": 1.865034585412837,
+              "ci_low": -1.5539760091060277,
+              "gain": -0.119973732597845
+            }
+          }
+        },
+        "LoRA+AOFT \u2212 LoRA": {
+          "overall": {
+            "ci_high": -1.9126819017599166,
+            "ci_low": -6.41269109535067,
+            "gain": -4.010339725067858
+          },
+          "per_budget": {
+            "100": {
+              "ci_high": -1.1239873916469634,
+              "ci_low": -11.2768146396988,
+              "gain": -6.058984327116715
+            },
+            "250": {
+              "ci_high": -1.4296331319499203,
+              "ci_low": -6.720721477979161,
+              "gain": -4.151536643026006
+            },
+            "50": {
+              "ci_high": 0.3653743104806924,
+              "ci_low": -12.463127572016461,
+              "gain": -5.6242378075475
+            },
+            "500": {
+              "ci_high": 0.8198038700639153,
+              "ci_low": -1.1296296296296287,
+              "gain": -0.20660012258121047
+            }
+          }
+        }
+      }
+    }
+  ],
+  "palette": {
+    "adapter": "#54A24B",
+    "adapter_aoft_star": "#E45756",
+    "lora": "#4C78A8",
+    "lora_aoft": "#F58518"
+  },
+  "sources": [
+    {
+      "path": "results/part2/final/all_runs.json",
+      "sha256": "45e4c02c3a7ac8e34a318847cbd96015c3d3e06c558c3bc6506beba3a999a846"
+    },
+    {
+      "path": "results/part2/final/hypothesis_results.json",
+      "sha256": "09d3e0933b1e58e1e38cd6802112bc92ab0bb3534abc7f4b70b73750cbf9788a"
+    }
+  ],
+  "status": "PASS",
+  "timestamp": "2026-09-28T12:22:26Z"
+}

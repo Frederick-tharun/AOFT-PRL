@@ -658,14 +658,7 @@ def generate_figures(
 
     plt.figure(figsize=(7.2, 4.8))
     for method in PART2_METHODS:
-        means, errors = [], []
-        for budget in budgets:
-            values = [
-                row["accuracy_drop"] for row in rows
-                if row["method"] == method and row["budget"] == budget
-            ]
-            means.append(statistics.mean(values))
-            errors.append(statistics.stdev(values))
+        means, errors = _mean_std_by_budget(rows, "accuracy_drop", method, budgets)
         plt.errorbar(budgets, means, yerr=errors, marker="o", capsize=3,
                      color=colors[method], label=METHOD_LABELS[method])
     plt.xscale("log", base=2)
@@ -766,6 +759,179 @@ def generate_figures(
         "files": files,
     }
     atomic_write_json(FINAL_ROOT / "figure_validation.json", payload)
+    return payload
+
+
+REPORT_FIGURES_ROOT = RESULTS_ROOT.parent / "report_figures"
+# Same colours as the Part-1 figures so each method keeps one colour across the report.
+REPORT_METHOD_COLORS = {
+    "lora": "#4C78A8",
+    "lora_aoft": "#F58518",
+    "adapter": "#54A24B",
+    "adapter_aoft_star": "#E45756",
+}
+DROP_ERROR_BARS = (
+    "sample standard deviation over 9 dataset x seed observations "
+    "(3 datasets x 3 seeds) per method and budget"
+)
+GAIN_INTERVALS = (
+    "stored 95% deterministic bootstrap interval from hypothesis_results.json "
+    "(9 paired dataset-seed observations per budget)"
+)
+
+
+def _mean_std_by_budget(
+    rows: Sequence[Mapping[str, Any]], field: str, method: str, budgets: Sequence[int]
+) -> Tuple[List[float], List[float]]:
+    means, errors = [], []
+    for budget in budgets:
+        values = [
+            row[field] for row in rows
+            if row["method"] == method and row["budget"] == budget
+        ]
+        means.append(statistics.mean(values))
+        errors.append(statistics.stdev(values))
+    return means, errors
+
+
+def generate_report_figures() -> Dict[str, Any]:
+    """Redraw the two main-report Part-2 figures from the frozen result tables.
+
+    Reads all_runs.json and hypothesis_results.json without modifying them and
+    writes only to REPORT_FIGURES_ROOT, so results/part2 stays byte-identical.
+    """
+
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    runs_path = FINAL_ROOT / "all_runs.json"
+    hypothesis_path = FINAL_ROOT / "hypothesis_results.json"
+    rows = json.loads(runs_path.read_text(encoding="utf-8"))["rows"]
+    hypothesis = json.loads(hypothesis_path.read_text(encoding="utf-8"))["rows"]
+    if len(rows) != len(PART2_DATASETS) * len(BUDGETS) * len(PART2_METHODS) * len(TRAINING_SEEDS):
+        raise RuntimeError(f"unexpected Part 2 row count: {len(rows)}")
+    REPORT_FIGURES_ROOT.mkdir(parents=True, exist_ok=True)
+    budgets = [50, 100, 250, 500, 1000]
+    records: List[Dict[str, Any]] = []
+
+    def save(name: str, description: str, plotted: Mapping[str, Any]) -> None:
+        plt.tight_layout()
+        outputs = []
+        for suffix in ("png", "pdf"):
+            path = REPORT_FIGURES_ROOT / f"{name}.{suffix}"
+            metadata = (
+                {"Description": description} if suffix == "png"
+                else {"Subject": description}
+            )
+            plt.savefig(
+                path, dpi=300 if suffix == "png" else None,
+                bbox_inches="tight", metadata=metadata,
+            )
+            outputs.append({
+                "path": str(path.relative_to(RESULTS_ROOT.parent.parent)),
+                "sha256": sha256_file(path),
+                "size_bytes": path.stat().st_size,
+            })
+        plt.close()
+        records.append({
+            "figure": name, "caption_note": description,
+            "files": outputs, "plotted_values": plotted,
+        })
+
+    plt.figure(figsize=(7.2, 4.8))
+    drop_values: Dict[str, Any] = {}
+    for method in PART2_METHODS:
+        means, errors = _mean_std_by_budget(rows, "accuracy_drop", method, budgets)
+        plt.errorbar(budgets, means, yerr=errors, marker="o", capsize=3,
+                     color=REPORT_METHOD_COLORS[method], label=METHOD_LABELS[method])
+        drop_values[method] = {
+            str(budget): {"mean_drop": mean, "std_drop": error}
+            for budget, mean, error in zip(budgets, means, errors)
+        }
+    plt.xscale("log", base=2)
+    plt.xticks(budgets, budgets)
+    plt.axhline(0, color="black", linewidth=0.8)
+    plt.xlabel("Labeled training examples")
+    plt.ylabel("Accuracy drop from budget 1000 (points)")
+    plt.title("Accuracy degradation averaged across datasets")
+    plt.grid(alpha=0.25)
+    plt.legend()
+    save("accuracy_drop_vs_budget", f"Error bars: {DROP_ERROR_BARS}.", drop_values)
+
+    plt.figure(figsize=(7.2, 4.8))
+    gain_values: Dict[str, Any] = {}
+    families = (
+        ("LoRA", "lora_aoft", "LoRA+AOFT − LoRA", 0.96),
+        ("Adapter", "adapter_aoft_star", "Adapter+AOFT* − Adapter", 1.04),
+    )
+    for family, aoft_method, label, dodge in families:
+        selected = sorted(
+            [row for row in hypothesis if row["family"] == family and isinstance(row["budget"], int)],
+            key=lambda row: row["budget"],
+        )
+        overall = next(
+            row for row in hypothesis
+            if row["family"] == family and row["scope"] == "overall_reduced_budgets"
+        )
+        x = [row["budget"] * dodge for row in selected]
+        y = [row["robustness_gain_mean"] for row in selected]
+        yerr = [
+            [row["robustness_gain_mean"] - row["bootstrap_ci_low"] for row in selected],
+            [row["bootstrap_ci_high"] - row["robustness_gain_mean"] for row in selected],
+        ]
+        plt.errorbar(
+            x, y, yerr=yerr, marker="o", capsize=3,
+            color=REPORT_METHOD_COLORS[aoft_method],
+            label=(
+                f"{label} (overall {overall['robustness_gain_mean']:+.2f}, "
+                f"95% CI [{overall['bootstrap_ci_low']:+.2f}, {overall['bootstrap_ci_high']:+.2f}])"
+            ),
+        )
+        gain_values[label] = {
+            "per_budget": {
+                str(row["budget"]): {
+                    "gain": row["robustness_gain_mean"],
+                    "ci_low": row["bootstrap_ci_low"],
+                    "ci_high": row["bootstrap_ci_high"],
+                }
+                for row in selected
+            },
+            "overall": {
+                "gain": overall["robustness_gain_mean"],
+                "ci_low": overall["bootstrap_ci_low"],
+                "ci_high": overall["bootstrap_ci_high"],
+            },
+        }
+    plt.xscale("log", base=2)
+    plt.xticks([50, 100, 250, 500], [50, 100, 250, 500])
+    plt.axhline(0, color="black", linewidth=1.0)
+    plt.xlabel("Labeled training examples")
+    plt.ylabel("AOFT robustness gain (points)")
+    plt.title("Paired AOFT low-data robustness gain")
+    plt.grid(alpha=0.25)
+    plt.legend(fontsize=8)
+    save(
+        "aoft_robustness_gain",
+        f"Points: paired robustness gain (baseline drop − AOFT drop); "
+        f"whiskers: {GAIN_INTERVALS}. Points are offset horizontally for legibility.",
+        gain_values,
+    )
+
+    payload = {
+        "status": "PASS",
+        "timestamp": utc_timestamp(),
+        "palette": REPORT_METHOD_COLORS,
+        "sources": [
+            {
+                "path": str(path.relative_to(RESULTS_ROOT.parent.parent)),
+                "sha256": sha256_file(path),
+            }
+            for path in (runs_path, hypothesis_path)
+        ],
+        "figures": records,
+    }
+    atomic_write_json(REPORT_FIGURES_ROOT / "figure_validation.json", payload)
     return payload
 
 
@@ -1287,6 +1453,7 @@ def main() -> int:
     parser.add_argument("--aggregate", action="store_true")
     parser.add_argument("--orthogonality", action="store_true")
     parser.add_argument("--finalize", action="store_true")
+    parser.add_argument("--report-figures", action="store_true")
     parser.add_argument("--config", type=Path)
     parser.add_argument("--checkpoint", type=Path)
     args = parser.parse_args()
@@ -1298,6 +1465,9 @@ def main() -> int:
         return 0
     if args.finalize:
         print(json.dumps(final_validation(), indent=2, sort_keys=True))
+        return 0
+    if args.report_figures:
+        print(json.dumps(generate_report_figures(), indent=2, sort_keys=True))
         return 0
     if args.config is None or args.checkpoint is None:
         parser.error("--config and --checkpoint are required for final evaluation")

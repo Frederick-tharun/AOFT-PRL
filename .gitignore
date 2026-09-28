@@ -24,3 +24,24 @@ __pycache__/
 *.ckpt
 *.npz
 .nfs*
+
+# Local-only / personal files (never part of the submission)
+presentation/
+PP-Master.pptx
+scripts/claude.md
+dr_extract.log
+dr_prepare.log
+
+# Editor and OS clutter
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
+
+# Credentials and secrets
+.env
+.env.*
+kaggle.json
+.kaggle/
+access_token
