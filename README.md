@@ -12,6 +12,7 @@ Paths mirror the repository layout, so the files can be laid over a checkout.
 | `AOFT_Part2_FINAL_REVIEW.tar.gz`, `AOFT_LowData_Improvement_FINAL_REVIEW.tar.gz` | Review packages of the Part 2 and CR-AOFT studies. |
 | `dr_extract.log`, `dr_prepare.log` | Diabetic Retinopathy extraction and preparation logs. |
 | `scripts/*.orig`, `tests/*.orig` | Pre-patch versions of files changed during Part 2. |
+| `hpc_snapshots/aoft_baseline_snapshot/` | Result-tree SHA-256 list, test-access log and job wrappers captured before the final resisc45, diabetic_retinopathy and dmlab runs. |
 
 Not stored anywhere in Git: the Python environments (rebuild from the lock
 files), the pretrained ViT-B/16 checkpoint (download link and SHA-256 in the
