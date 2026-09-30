@@ -29,6 +29,8 @@ __pycache__/
 presentation/
 PP-Master.pptx
 scripts/claude.md
+Report/
+.claude/
 dr_extract.log
 dr_prepare.log
 
