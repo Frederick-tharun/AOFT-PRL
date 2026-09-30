@@ -28,9 +28,7 @@ __pycache__/
 # Local-only / personal files (never part of the submission)
 presentation/
 PP-Master.pptx
-scripts/claude.md
 Report/
-.claude/
 dr_extract.log
 dr_prepare.log
 

@@ -6,18 +6,20 @@
 #SBATCH --cpus-per-task=8
 #SBATCH --time=12:00:00
 #SBATCH --gres=gpu:1
-#SBATCH --chdir=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
-#SBATCH --output=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/logs/vtab-b3-batch1-%j.out
-#SBATCH --error=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/logs/vtab-b3-batch1-%j.err
+#SBATCH --output=logs/vtab-b3-batch1-%j.out
+#SBATCH --error=logs/vtab-b3-batch1-%j.err
 
 set -Eeuo pipefail
 
-readonly REPO_ROOT=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
-readonly LEGACY_PYTHON=/home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python
-readonly PYTORCH_PYTHON=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python
-readonly DATA_ROOT=/home/woody/rlvl/rlvl177v/datasets/vtab
-readonly SOURCE_ROOT=/home/woody/rlvl/rlvl177v/datasets/vtab_sources
-readonly EVIDENCE_PATH=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/vtab/b3_batch1_validation.json
+readonly REPO_ROOT="${AOFT_REPO_ROOT:-${SLURM_SUBMIT_DIR:-$PWD}}"
+readonly WORK_ROOT="${AOFT_WORK_ROOT:-/home/woody/rlvl/rlvl177v}"
+readonly LEGACY_PYTHON="${AOFT_LEGACY_ENV:-$WORK_ROOT/envs/vtab-legacy}/bin/python"
+readonly PYTORCH_PYTHON="$REPO_ROOT/.venv/bin/python"
+readonly DATA_ROOT="${AOFT_DATA_ROOT:-$WORK_ROOT/datasets/vtab}"
+readonly SOURCE_ROOT="${AOFT_SOURCE_ROOT:-$WORK_ROOT/datasets/vtab_sources}"
+readonly EVIDENCE_PATH="$REPO_ROOT/results/vtab/b3_batch1_validation.json"
+
+cd "$REPO_ROOT"
 
 export CUDA_VISIBLE_DEVICES=""
 export http_proxy=http://proxy.nhr.fau.de:80

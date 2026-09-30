@@ -115,13 +115,22 @@ are intentionally not added to the PyTorch lock.
 
 ## Commands
 
+The commands use the `AOFT_DATA_ROOT` and `AOFT_SOURCE_ROOT` variables
+described in the README. Export them first; on NHR@FAU they correspond to the
+locations above:
+
+```bash
+export AOFT_DATA_ROOT=/path/to/datasets/vtab
+export AOFT_SOURCE_ROOT=/path/to/datasets/vtab_sources
+```
+
 Dry run:
 
 ```bash
 .vtab-data-venv/bin/python scripts/prepare_vtab_data.py \
   --dataset cifar \
-  --data-root /home/woody/rlvl/rlvl177v/datasets/vtab \
-  --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources \
+  --data-root "$AOFT_DATA_ROOT" \
+  --source-root "$AOFT_SOURCE_ROOT" \
   --dry-run
 ```
 
@@ -130,8 +139,8 @@ Prepare CIFAR only:
 ```bash
 TF_CPP_MIN_LOG_LEVEL=2 .vtab-data-venv/bin/python scripts/prepare_vtab_data.py \
   --dataset cifar \
-  --data-root /home/woody/rlvl/rlvl177v/datasets/vtab \
-  --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+  --data-root "$AOFT_DATA_ROOT" \
+  --source-root "$AOFT_SOURCE_ROOT"
 ```
 
 Validate and write a machine-readable report:
@@ -139,8 +148,8 @@ Validate and write a machine-readable report:
 ```bash
 .vtab-data-venv/bin/python scripts/validate_vtab_data.py \
   --dataset cifar \
-  --data-root /home/woody/rlvl/rlvl177v/datasets/vtab \
-  --json-report /home/woody/rlvl/rlvl177v/datasets/vtab/cifar/validation_report.json
+  --data-root "$AOFT_DATA_ROOT" \
+  --json-report "$AOFT_DATA_ROOT"/cifar/validation_report.json
 ```
 
 The exporter is resumable: an existing valid export with a matching manifest is

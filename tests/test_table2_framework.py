@@ -397,7 +397,9 @@ class CheckpointForwardAndGradientTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
         if not CHECKPOINT.is_file():
-            raise AssertionError(f"validated checkpoint is missing: {CHECKPOINT}")
+            raise unittest.SkipTest(
+                f"pretrained checkpoint not found at {CHECKPOINT}; see README 'Pretrained checkpoint'"
+            )
 
     def _dispose(self, model) -> None:
         del model

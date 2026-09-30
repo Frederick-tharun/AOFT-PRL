@@ -1,3 +1,5 @@
+# torch/torchvision/triton +cu124 builds are served from the PyTorch index, not PyPI.
+--extra-index-url https://download.pytorch.org/whl/cu124
 absl-py==2.5.0
 certifi==2026.7.22
 charset-normalizer==3.5.1

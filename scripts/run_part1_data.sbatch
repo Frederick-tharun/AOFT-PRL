@@ -9,8 +9,9 @@
 
 set -euo pipefail
 
-REPO_ROOT=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
-LEGACY_PYTHON=/home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python
+REPO_ROOT="${AOFT_REPO_ROOT:-${SLURM_SUBMIT_DIR:-$PWD}}"
+WORK_ROOT="${AOFT_WORK_ROOT:-/home/woody/rlvl/rlvl177v}"
+LEGACY_PYTHON="${AOFT_LEGACY_ENV:-$WORK_ROOT/envs/vtab-legacy}/bin/python"
 PYTORCH_PYTHON="$REPO_ROOT/.venv/bin/python"
 
 cd "$REPO_ROOT"

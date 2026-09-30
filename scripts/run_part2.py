@@ -13,6 +13,7 @@ from typing import Any, Dict, Iterable, List, Mapping
 from scripts.part1_config import (
     ALPHA,
     CHECKPOINT_SHA256,
+    DATA_ROOT,
     IMAGE_SIZE,
     MINIMUM_LEARNING_RATE,
     RANK,
@@ -248,7 +249,7 @@ def audit_and_materialize_part1_reuse() -> Dict[str, Any]:
     records = []
     for dataset in PART2_DATASETS:
         canonical_rows = []
-        for line in (Path("/home/woody/rlvl/rlvl177v/datasets/vtab") / dataset / "train800val200.txt").read_text(encoding="utf-8").splitlines():
+        for line in (DATA_ROOT / dataset / "train800val200.txt").read_text(encoding="utf-8").splitlines():
             path, label = line.split()
             canonical_rows.append((path, int(label)))
         part2_rows = [(row["path"], row["label"]) for row in read_subset(dataset, 1000)]

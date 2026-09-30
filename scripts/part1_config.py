@@ -7,6 +7,7 @@ PyTorch imports so the same registry can be used by both validated runtimes.
 from __future__ import annotations
 
 from dataclasses import dataclass
+import os
 from pathlib import Path
 from typing import Any, Dict, Mapping, Tuple
 
@@ -15,10 +16,24 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 START_COMMIT = "9535247"
 CHECKPOINT = REPO_ROOT / "checkpoints" / "imagenet21k" / "ViT-B_16.npz"
 CHECKPOINT_SHA256 = "ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d"
-DATA_ROOT = Path("/home/woody/rlvl/rlvl177v/datasets/vtab")
-SOURCE_ROOT = Path("/home/woody/rlvl/rlvl177v/datasets/vtab_sources")
-CALTECH_PROOF_ROOT = Path("/home/woody/rlvl/rlvl177v/datasets/vtab_legacy_proof/caltech101")
-LEGACY_ENV = Path("/home/woody/rlvl/rlvl177v/envs/vtab-legacy")
+
+
+def _env_path(name: str, default: str) -> Path:
+    """Return a storage path, overridable through an environment variable.
+
+    Defaults are the NHR@FAU locations used for the recorded runs.
+    """
+    value = os.environ.get(name)
+    return Path(value).expanduser() if value else Path(default)
+
+
+WORK_ROOT = _env_path("AOFT_WORK_ROOT", "/home/woody/rlvl/rlvl177v")
+DATA_ROOT = _env_path("AOFT_DATA_ROOT", str(WORK_ROOT / "datasets" / "vtab"))
+SOURCE_ROOT = _env_path("AOFT_SOURCE_ROOT", str(WORK_ROOT / "datasets" / "vtab_sources"))
+CALTECH_PROOF_ROOT = _env_path(
+    "AOFT_CALTECH_PROOF_ROOT", str(WORK_ROOT / "datasets" / "vtab_legacy_proof" / "caltech101")
+)
+LEGACY_ENV = _env_path("AOFT_LEGACY_ENV", str(WORK_ROOT / "envs" / "vtab-legacy"))
 PYTORCH_ENV = REPO_ROOT / ".venv"
 RESULTS_ROOT = REPO_ROOT / "results" / "part1"
 OVERNIGHT_ROOT = RESULTS_ROOT / "overnight"

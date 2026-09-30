@@ -9,9 +9,10 @@
 
 set -euo pipefail
 
-REPO_ROOT=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
-LEGACY_PYTHON=/home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python
-PREFLIGHT_ROOT=/home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/preflight
+REPO_ROOT="${AOFT_REPO_ROOT:-${SLURM_SUBMIT_DIR:-$PWD}}"
+WORK_ROOT="${AOFT_WORK_ROOT:-/home/woody/rlvl/rlvl177v}"
+LEGACY_PYTHON="${AOFT_LEGACY_ENV:-$WORK_ROOT/envs/vtab-legacy}/bin/python"
+PREFLIGHT_ROOT="${AOFT_SOURCE_ROOT:-$WORK_ROOT/datasets/vtab_sources}/tfds/preflight"
 
 cd "$REPO_ROOT"
 test "$(git branch --show-current)" = reproduction

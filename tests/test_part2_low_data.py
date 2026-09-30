@@ -78,7 +78,13 @@ def test_class_aware_order_is_deterministic_and_covers_classes_early():
 
 
 @pytest.mark.parametrize("dataset", PART2_DATASETS)
+def _require_prepared_dataset(dataset):
+    if not (DATA_ROOT / dataset).is_dir():
+        raise unittest.SkipTest(f"prepared VTAB data not found at {DATA_ROOT / dataset}; set AOFT_DATA_ROOT")
+
+
 def test_saved_subsets_have_exact_nested_membership_and_source_pool(dataset):
+    _require_prepared_dataset(dataset)
     subsets = {budget: read_subset(dataset, budget) for budget in BUDGETS}
     for budget, rows in subsets.items():
         assert len(rows) == budget
@@ -98,6 +104,7 @@ def test_saved_subsets_have_exact_nested_membership_and_source_pool(dataset):
 
 @pytest.mark.parametrize("dataset", PART2_DATASETS)
 def test_subsets_have_valid_labels_images_and_no_test_overlap(dataset):
+    _require_prepared_dataset(dataset)
     provenance = json.loads((DATA_ROOT / dataset / "source_provenance.json").read_text(encoding="utf-8"))
     test_ids = {row["source_id"] for row in provenance["splits"]["test"]}
     for budget in BUDGETS:

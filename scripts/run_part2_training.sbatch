@@ -9,7 +9,7 @@
 
 set -euo pipefail
 
-REPO_ROOT=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+REPO_ROOT="${AOFT_REPO_ROOT:-${SLURM_SUBMIT_DIR:-$PWD}}"
 PYTHON="$REPO_ROOT/.venv/bin/python"
 
 cd "$REPO_ROOT"

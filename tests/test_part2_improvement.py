@@ -167,6 +167,9 @@ class FrozenSubsetTests(unittest.TestCase):
             self.assertEqual(len(rows_fingerprint(validation_rows)), 64)
 
     def test_tuning_membership_excludes_part2_test_membership(self):
+        missing = [dataset for dataset in DATASETS if not (DATA_ROOT / dataset).is_dir()]
+        if missing:
+            self.skipTest(f"prepared VTAB data not found under {DATA_ROOT}; set AOFT_DATA_ROOT")
         for dataset in DATASETS:
             provenance = json.loads(
                 (DATA_ROOT / dataset / "source_provenance.json").read_text(encoding="utf-8")
