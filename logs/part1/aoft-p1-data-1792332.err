@@ -1,0 +1,106 @@
+2026-08-24 20:43:41.834342: W tensorflow/core/platform/cloud/google_auth_provider.cc:184] All attempts to get a Google authentication bearer token failed, returning an empty token. Retrieving token from files failed with "NOT_FOUND: Could not locate the credentials file.". Retrieving token from GCE failed with "ABORTED: All 10 retry attempts failed. The last failure: Error executing an HTTP request: HTTP response code 503 with body '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<meta type="copyright" content="Copyright (C) 1996-2021 The Squid Software Foundation and contributors">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>ERROR: The requested URL could not be retrieved</title>
+<style type="text/css"><!-- 
+ /*
+ * Copyright (C) 1996-2025 The Squid Software Foundation and contributors
+ *
+ * Squid software is distributed under GPLv2+ lice'".
+2026-08-24 20:43:55.940054: W tensorflow/core/platform/cloud/google_auth_provider.cc:184] All attempts to get a Google authentication bearer token failed, returning an empty token. Retrieving token from files failed with "NOT_FOUND: Could not locate the credentials file.". Retrieving token from GCE failed with "ABORTED: All 10 retry attempts failed. The last failure: Error executing an HTTP request: HTTP response code 503 with body '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<meta type="copyright" content="Copyright (C) 1996-2021 The Squid Software Foundation and contributors">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>ERROR: The requested URL could not be retrieved</title>
+<style type="text/css"><!-- 
+ /*
+ * Copyright (C) 1996-2025 The Squid Software Foundation and contributors
+ *
+ * Squid software is distributed under GPLv2+ lice'".
+
+Dl Completed...: 0 url [00:00, ? url/s]
+
+Dl Size...: 0 MiB [00:00, ? MiB/s][A
+
+
+Extraction completed...: 0 file [00:00, ? file/s][A[A
+Dl Completed...:   0%|          | 0/1 [00:00<?, ? url/s]
+
+Dl Size...: 0 MiB [00:00, ? MiB/s][A
+
+
+Extraction completed...: 0 file [00:00, ? file/s][A[A
+Dl Completed...:   0%|          | 0/2 [00:00<?, ? url/s]
+
+Dl Size...: 0 MiB [00:00, ? MiB/s][A
+
+
+Extraction completed...: 0 file [00:00, ? file/s][A[A
+Extraction completed...: 0 file [00:00, ? file/s]
+
+Dl Size...: 0 MiB [00:00, ? MiB/s]
+
+Dl Completed...:   0%|          | 0/2 [00:00<?, ? url/s]
+Traceback (most recent call last):
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py", line 401, in <module>
+    raise SystemExit(main())
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py", line 391, in main
+    force=args.force,
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py", line 232, in prepare_dataset
+    builder.download_and_prepare()
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/dataset_builder.py", line 463, in download_and_prepare
+    download_config=download_config,
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/dataset_builder.py", line 1157, in _download_and_prepare
+    dl_manager, **optional_pipeline_kwargs)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/image_classification/sun.py", line 233, in _split_generators
+    _SUN397_URL + "download/Partitions.zip",
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/download_manager.py", line 634, in download_and_extract
+    return _map_promise(self._download_extract, url_or_urls)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/download_manager.py", line 767, in _map_promise
+    res = tf.nest.map_structure(lambda p: p.get(), all_promises)  # Wait promises
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow/python/util/nest.py", line 869, in map_structure
+    structure[0], [func(*x) for x in entries],
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow/python/util/nest.py", line 869, in <listcomp>
+    structure[0], [func(*x) for x in entries],
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/download_manager.py", line 767, in <lambda>
+    res = tf.nest.map_structure(lambda p: p.get(), all_promises)  # Wait promises
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/promise/promise.py", line 512, in get
+    return self._target_settled_value(_raise=True)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/promise/promise.py", line 516, in _target_settled_value
+    return self._target()._settled_value(_raise)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/promise/promise.py", line 226, in _settled_value
+    reraise(type(raise_val), raise_val, self._traceback)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/six.py", line 724, in reraise
+    raise value
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/promise/promise.py", line 844, in handle_future_result
+    resolve(future.result())
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/concurrent/futures/_base.py", line 428, in result
+    return self.__get_result()
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/concurrent/futures/_base.py", line 384, in __get_result
+    raise self._exception
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/concurrent/futures/thread.py", line 57, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/downloader.py", line 216, in _sync_download
+    with _open_url(url, verify=verify) as (response, iter_content):
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/contextlib.py", line 112, in __enter__
+    return next(self.gen)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/downloader.py", line 278, in _open_with_requests
+    _assert_status(response)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/downloader.py", line 310, in _assert_status
+    response.url, response.status_code))
+tensorflow_datasets.core.download.downloader.DownloadError: Failed to get url https://www.cs.princeton.edu/research/areas/gravisprojects/2010/SUN/SUN397.tar.gz. HTTP code: 404.
+Traceback (most recent call last):
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 458, in <module>
+    raise SystemExit(main())
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 446, in main
+    result = prepare_one(args.dataset)
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 300, in prepare_one
+    first = _run_checked(prepare)
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 250, in _run_checked
+    raise RuntimeError("command exited {}: {}".format(result.returncode, " ".join(command)))
+RuntimeError: command exited 1: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset sun397 --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources

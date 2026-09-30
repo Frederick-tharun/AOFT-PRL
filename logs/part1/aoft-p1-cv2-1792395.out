@@ -1,0 +1,322 @@
+### Starting TaskPrologue of job 1792395 on tg080 at Mon Aug 24 21:47:32 CEST 2026
+Running on cores 0-1,16-17,32-33,48-49 with governor powersave
+Mon Aug 24 21:47:32 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:1A:00.0 Off |                  N/A |
+| 30%   33C    P8             18W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Collecting opencv-python-headless==4.5.5.64
+  Downloading opencv_python_headless-4.5.5.64-cp36-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (47.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 47.8/47.8 MB 19.7 MB/s eta 0:00:00
+Installing collected packages: opencv-python-headless
+Successfully installed opencv-python-headless-4.5.5.64
+VERSIONS_OK 3.7.12 2.7.4 4.4.0+nightly 4.5.5
+{
+  "builders": [
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "caltech101:3.0.1",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "3.0.1",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "cifar100:3.0.2",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "3.0.2",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "dtd:3.0.1",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "3.0.1",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {
+        "scipy.io": true
+      },
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "oxford_flowers102:2.1.1",
+      "required_dependencies": [
+        "scipy.io"
+      ],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "2.1.1",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "oxford_iiit_pet:3.2.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "3.2.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "svhn_cropped:3.0.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "3.0.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {
+        "cv2": true
+      },
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "sun397/tfds:4.0.0",
+      "required_dependencies": [
+        "cv2"
+      ],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "4.0.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "patch_camelyon:2.0.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "2.0.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "eurosat/rgb:2.0.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "2.0.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "objects.pixel_coords": true,
+        "objects.size": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "clevr:3.1.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "objects.size",
+        "objects.pixel_coords"
+      ],
+      "resolved_version": "3.1.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "dmlab:2.0.1",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "2.0.1",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "objects.location": true,
+        "objects.type": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "kitti:3.2.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "objects.type",
+        "objects.location"
+      ],
+      "resolved_version": "3.2.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label_orientation": true,
+        "label_x_position": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "dsprites:2.0.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label_x_position",
+        "label_orientation"
+      ],
+      "resolved_version": "2.0.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label_azimuth": true,
+        "label_elevation": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "smallnorb:2.0.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label_azimuth",
+        "label_elevation"
+      ],
+      "resolved_version": "2.0.0",
+      "status": "PASS"
+    }
+  ],
+  "data_dir": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/preflight",
+  "download_and_prepare_called": false,
+  "overall_status": "PASS",
+  "python": "3.7.12",
+  "tensorflow": "2.7.4",
+  "tensorflow_datasets": "4.4.0+nightly"
+}
+PREFLIGHT_OK
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+=== JOB_STATISTICS ===
+=== current date     : Mon Aug 24 09:48:41 PM CEST 2026
+= Job-ID             : 1792395 on tinygpu
+= Job-Name           : aoft-p1-cv2
+= Job-Command        : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1_legacy_preflight.sbatch
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 00:30:00
+= Elapsed runtime    : 00:01:10
+= Total RAM usage    : 0.5 GiB of requested  GiB (%)   
+= Node list          : tg080
+= Subm/Elig/Start/End: 2026-08-24T21:47:31 / 2026-08-24T21:47:31 / 2026-08-24T21:47:31 / 2026-08-24T21:48:41
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc              52.4G   104.9G   209.7G        N/A     164K     500K   1,000K        N/A    
+    /home/woody           140.0G  1000.0G  1500.0G        N/A     331K   5,000K   7,500K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

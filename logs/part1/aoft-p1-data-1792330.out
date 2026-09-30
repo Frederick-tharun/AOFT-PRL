@@ -1,0 +1,58 @@
+### Starting TaskPrologue of job 1792330 on tg082 at Mon Aug 24 20:43:00 CEST 2026
+Running on cores 2-3,18-19,34-35,50-51 with governor powersave
+Mon Aug 24 20:43:00 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:1B:00.0 Off |                  N/A |
+| 30%   34C    P8             15W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_DATA_BATCH=batch2
+SLURM_JOB_ID=1792330
+HOSTNAME=tg082
+CUDA_VISIBLE_DEVICES=
+===== PREPARE_AND_VALIDATE eurosat =====
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset eurosat --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+Downloading and preparing dataset 89.91 MiB (download: 89.91 MiB, generated: Unknown size, total: 89.91 MiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/eurosat/rgb/2.0.0...
+=== JOB_STATISTICS ===
+=== current date     : Mon Aug 24 08:44:57 PM CEST 2026
+= Job-ID             : 1792330 on tinygpu
+= Job-Name           : aoft-p1-data
+= Job-Command        : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1_data.sbatch
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 00:01:58
+= Total RAM usage    : 0.5 GiB of requested  GiB (%)   
+= Node list          : tg082
+= Subm/Elig/Start/End: 2026-08-24T20:42:59 / 2026-08-24T20:42:59 / 2026-08-24T20:42:59 / 2026-08-24T20:44:57
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody            19.3G  1000.0G  1500.0G        N/A     148K   5,000K   7,500K        N/A    
+    /home/hpc              52.2G   104.9G   209.7G        N/A     164K     500K   1,000K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

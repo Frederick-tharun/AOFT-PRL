@@ -1,0 +1,113 @@
+### Starting TaskPrologue of job 1796275 on tg085 at Fri Aug 28 09:50:42 CEST 2026
+Running on cores 12-13,28-29,44-45,60-61 with governor powersave
+Fri Aug 28 09:50:42 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:DA:00.0 Off |                  N/A |
+| 30%   41C    P8             15W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_TRAINING_STAGE=scientific_tune
+SLURM_JOB_ID=1796275
+SLURM_ARRAY_JOB_ID=1796271
+SLURM_ARRAY_TASK_ID=3
+HOSTNAME=tg085
+DATASET=kitti
+METHOD=lora
+RUN_DIR=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora/candidate-5/job-1796271_3
+NVIDIA GeForce RTX 3080, 10240 MiB
+{
+  "batch_size": 32,
+  "dataset": "kitti",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora/candidate-5/job-1796271_3",
+  "seed": 42,
+  "stage": "tune",
+  "warmup_epochs": 10,
+  "weight_decay": 0.005
+}
+{"best_epoch": 7, "best_validation_accuracy": 83.0, "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora/candidate-5/job-1796271_3/trainable_checkpoint.pt", "configuration_hash": "f0e695d8b7089a028c6cb35947430f81c314342fe84091b6134a43f9f2df3978", "dataset": "kitti", "epochs": 100, "final_frozen_digest": "929ffc68cb0c4059d3fc5b63c283e5700e0cb822f2be85c0ee231748420eb547", "final_trainable_digest": "5a5e4a83ded9f29e16cbf4aa2f88b2399f35de13f3dcf93f050a9da958809f5e", "gpu_type": "NVIDIA GeForce RTX 3080", "head_parameters": 3076, "initial_frozen_digest": "929ffc68cb0c4059d3fc5b63c283e5700e0cb822f2be85c0ee231748420eb547", "initial_trainable_digest": "74c253526a6c1010acc7b08965b632915e8d934fa62bb0b72468a60a3f94a48e", "method": "lora", "peak_gpu_memory_bytes": 3627466752, "runtime_seconds": 695.412268276792, "stage": "tune", "status": "PASS", "step_diagnostic": {"finite_forward": true, "finite_gradients": true, "first_step_nonzero_gradient_parameters": 2, "head_changed": true, "head_changed_after_first_step": true, "peft_changed": true, "peft_changed_after_first_step": false, "steps_until_peft_change": 2}, "timestamp": "2026-08-28T08:03:26Z", "total_trainable_parameters": 297988, "trainable_peft_parameters": 294912}
+{
+  "best_validation_accuracy": 83.0,
+  "checkpoint_sha256": "f227325010a0922b9ba49db0a2c6fac2dce8e324647937c9c65e70a3223e6870",
+  "configuration_hash": "f0e695d8b7089a028c6cb35947430f81c314342fe84091b6134a43f9f2df3978",
+  "dataset": "kitti",
+  "epochs": 100,
+  "final_validation_accuracy": 74.0,
+  "final_validation_loss": 2.086573257446289,
+  "method": "lora",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3627466752,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora/candidate-5/job-1796271_3",
+  "runtime_seconds": 695.412268276792,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-28T08:03:29Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 100.0,
+    "final_train_loss": 0.0008053724467754364,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.00032611817121505735,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_TRAINING_COMPLETE=scientific_tune/kitti/lora
+=== JOB_STATISTICS ===
+=== current date     : Fri Aug 28 10:03:56 AM CEST 2026
+= Job-ID             : 1796275 on tinygpu
+= Job-Name           : aoft-p1-train
+= Job-Command        : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1_training.sbatch
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 04:00:00
+= Elapsed runtime    : 00:13:15
+= Total RAM usage    : 3.8 GiB of requested  GiB (%)   
+= Node list          : tg085
+= Subm/Elig/Start/End: 2026-08-28T09:50:39 / 2026-08-28T09:50:40 / 2026-08-28T09:50:40 / 2026-08-28T10:03:55
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc              56.4G   104.9G   209.7G        N/A     185K     500K   1,000K        N/A    
+    /home/woody           170.7G  1000.0G  1500.0G        N/A     444K   5,000K   7,500K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 3080, 00000000:DA:00.0, 1820483, 41 %, 30 %, 4288 MiB, 701597 ms

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part2_consistency.py", line 883, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part2_consistency.py", line 858, in main
+    else train(args.config)
+         ^^^^^^^^^^^^^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part2_consistency.py", line 580, in train
+    metrics = _train_epoch_consistency(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part2_consistency.py", line 492, in _train_epoch_consistency
+    raise FloatingPointError("invalid trainable gradients")
+FloatingPointError: invalid trainable gradients

@@ -1,0 +1,121 @@
+### Starting TaskPrologue of job 1784866 on tg066 at Thu Aug 20 14:36:34 CEST 2026
+Running on cores 2-3,10-11,18-19,26-27 with governor ondemand
+Thu Aug 20 14:36:34 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:3B:00.0 Off |                  N/A |
+| 28%   38C    P0             83W /  250W |       1MiB /  11264MiB |     24%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Wq block=0: pairs=294528 mean=90.0126486582 median=89.9868545532 pct_80_100=81.0449261191
+Wq block=1: pairs=294528 mean=89.9840884080 median=90.0029602051 pct_80_100=90.8973000869
+Wq block=2: pairs=294528 mean=89.9957879869 median=89.9984359741 pct_80_100=96.0659088440
+Wq block=3: pairs=294528 mean=90.0196762397 median=90.0255126953 pct_80_100=97.9862695567
+Wq block=4: pairs=294528 mean=90.0077117426 median=90.0098114014 pct_80_100=98.5254373099
+Wq block=5: pairs=294528 mean=90.0004751435 median=89.9962234497 pct_80_100=98.5359626249
+Wq block=6: pairs=294528 mean=89.9973829521 median=90.0046691895 pct_80_100=98.9209854411
+Wq block=7: pairs=294528 mean=89.9920925816 median=89.9843292236 pct_80_100=99.0849766406
+Wq block=8: pairs=294528 mean=89.9871321161 median=89.9974517822 pct_80_100=99.3311332030
+Wq block=9: pairs=294528 mean=90.0032724059 median=90.0056838989 pct_80_100=99.6981611256
+Wq block=10: pairs=294528 mean=89.9939209455 median=90.0027008057 pct_80_100=99.7035935463
+Wq block=11: pairs=294528 mean=89.9989044195 median=90.0028839111 pct_80_100=99.7847403303
+Wk block=0: pairs=294528 mean=90.0149482994 median=89.9984741211 pct_80_100=78.3616498262
+Wk block=1: pairs=294528 mean=89.9838865313 median=89.9937591553 pct_80_100=87.5454965233
+Wk block=2: pairs=294528 mean=90.0039995411 median=90.0042648315 pct_80_100=93.5293079096
+Wk block=3: pairs=294528 mean=90.0080419607 median=90.0039215088 pct_80_100=96.0957871578
+Wk block=4: pairs=294528 mean=90.0020827682 median=89.9969329834 pct_80_100=97.6959745763
+Wk block=5: pairs=294528 mean=89.9985045445 median=89.9930114746 pct_80_100=98.9063858105
+Wk block=6: pairs=294528 mean=89.9881189035 median=89.9953079224 pct_80_100=99.2761299435
+Wk block=7: pairs=294528 mean=89.9955865915 median=89.9972686768 pct_80_100=99.3973408301
+Wk block=8: pairs=294528 mean=89.9878336590 median=89.9882049561 pct_80_100=99.5918893959
+Wk block=9: pairs=294528 mean=90.0026871542 median=90.0031738281 pct_80_100=99.7698011734
+Wk block=10: pairs=294528 mean=89.9989809269 median=89.9972686768 pct_80_100=99.8499293785
+Wk block=11: pairs=294528 mean=89.9995180290 median=89.9916381836 pct_80_100=96.7103297479
+Wv block=0: pairs=294528 mean=89.9972388061 median=89.9999847412 pct_80_100=97.9404335072
+Wv block=1: pairs=294528 mean=90.0004857447 median=90.0010986328 pct_80_100=98.6846751412
+Wv block=2: pairs=294528 mean=89.9929823012 median=90.0013504028 pct_80_100=98.5026890482
+Wv block=3: pairs=294528 mean=90.0038511606 median=89.9999008179 pct_80_100=98.7834772925
+Wv block=4: pairs=294528 mean=89.9988057130 median=90.0014801025 pct_80_100=99.1742720556
+Wv block=5: pairs=294528 mean=89.9899717292 median=89.9945220947 pct_80_100=99.5083659279
+Wv block=6: pairs=294528 mean=89.9948678874 median=89.9935913086 pct_80_100=99.7915308561
+Wv block=7: pairs=294528 mean=89.9996094533 median=89.9976196289 pct_80_100=99.8733566927
+Wv block=8: pairs=294528 mean=89.9976103202 median=89.9988250732 pct_80_100=99.9616335289
+Wv block=9: pairs=294528 mean=90.0010980910 median=90.0016708374 pct_80_100=99.9898142112
+Wv block=10: pairs=294528 mean=90.0031620110 median=90.0126647949 pct_80_100=99.9983023685
+Wv block=11: pairs=294528 mean=90.0064990977 median=90.0076293945 pct_80_100=99.9820051065
+Wo block=0: pairs=294528 mean=90.0575373959 median=90.0567626953 pct_80_100=98.2300494350
+Wo block=1: pairs=294528 mean=90.0677885437 median=90.0742645264 pct_80_100=99.6523250761
+Wo block=2: pairs=294528 mean=90.0715745768 median=90.0745773315 pct_80_100=99.8309159061
+Wo block=3: pairs=294528 mean=90.0726308313 median=90.0751113892 pct_80_100=99.9419410039
+Wo block=4: pairs=294528 mean=90.0731639798 median=90.0737991333 pct_80_100=99.9616335289
+Wo block=5: pairs=294528 mean=90.0735894747 median=90.0777282715 pct_80_100=99.9857398957
+Wo block=6: pairs=294528 mean=90.0736891129 median=90.0758361816 pct_80_100=99.9955861582
+Wo block=7: pairs=294528 mean=90.0736982536 median=90.0701904297 pct_80_100=99.9959256845
+Wo block=8: pairs=294528 mean=90.0739022206 median=90.0711059570 pct_80_100=99.9942280530
+Wo block=9: pairs=294528 mean=90.0738188459 median=90.0763702393 pct_80_100=99.9949071056
+Wo block=10: pairs=294528 mean=90.0735249348 median=90.0731964111 pct_80_100=99.9891351586
+Wo block=11: pairs=294528 mean=90.0737853617 median=90.0731353760 pct_80_100=99.9901537375
+WFC1 block=0: pairs=4717056 mean=86.6826028164 median=87.6862945557 pct_80_100=88.9480854160
+WFC1 block=1: pairs=4717056 mean=86.9893108550 median=87.5035476685 pct_80_100=93.3384085328
+WFC1 block=2: pairs=4717056 mean=87.5896975115 median=87.7930908203 pct_80_100=96.9020507707
+WFC1 block=3: pairs=4717056 mean=87.3518364469 median=87.5230560303 pct_80_100=97.3963845246
+WFC1 block=4: pairs=4717056 mean=87.1733142512 median=87.3183517456 pct_80_100=97.5947285765
+WFC1 block=5: pairs=4717056 mean=86.7359917913 median=86.8241958618 pct_80_100=97.5262748630
+WFC1 block=6: pairs=4717056 mean=86.5984532943 median=86.6432800293 pct_80_100=97.9811984424
+WFC1 block=7: pairs=4717056 mean=86.4910215830 median=86.5012512207 pct_80_100=98.5299941319
+WFC1 block=8: pairs=4717056 mean=86.1664206972 median=86.1524047852 pct_80_100=98.7883756309
+WFC1 block=9: pairs=4717056 mean=85.4972117796 median=85.4378356934 pct_80_100=98.6724770704
+WFC1 block=10: pairs=4717056 mean=85.4975114701 median=85.3704910278 pct_80_100=99.0372596806
+WFC1 block=11: pairs=4717056 mean=87.8371443179 median=87.8307037354 pct_80_100=99.6840190153
+WFC2 block=0: pairs=294528 mean=90.0664159721 median=90.0693511963 pct_80_100=98.3566927423
+WFC2 block=1: pairs=294528 mean=90.0686354848 median=90.0697937012 pct_80_100=99.6570784442
+WFC2 block=2: pairs=294528 mean=90.0696803616 median=90.0695953369 pct_80_100=99.9140998479
+WFC2 block=3: pairs=294528 mean=90.0707338986 median=90.0740661621 pct_80_100=99.9731774229
+WFC2 block=4: pairs=294528 mean=90.0717249608 median=90.0686492920 pct_80_100=99.9877770535
+WFC2 block=5: pairs=294528 mean=90.0725154141 median=90.0716247559 pct_80_100=99.9949071056
+WFC2 block=6: pairs=294528 mean=90.0729213029 median=90.0728073120 pct_80_100=99.9966047371
+WFC2 block=7: pairs=294528 mean=90.0733019137 median=90.0709991455 pct_80_100=99.9966047371
+WFC2 block=8: pairs=294528 mean=90.0733704384 median=90.0739898682 pct_80_100=99.9966047371
+WFC2 block=9: pairs=294528 mean=90.0733684834 median=90.0712280273 pct_80_100=99.9962652108
+WFC2 block=10: pairs=294528 mean=90.0725419123 median=90.0739212036 pct_80_100=99.9925304216
+WFC2 block=11: pairs=294528 mean=90.0732491850 median=90.0715789795 pct_80_100=99.9470338983
+Saved /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/orthogonality/orthogonality_summary.csv
+Saved /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/orthogonality/figure1_Wq_Wv.png
+Saved /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/orthogonality/figure8_all_matrices.png
+ORTHOGONALITY ANALYSIS PASS
+=== JOB_STATISTICS ===
+=== current date     : Thu Aug 20 02:36:51 PM CEST 2026
+= Job-ID             : 1784866 on tinygpu
+= Job-Name           : aoft-orthogonality
+= Job-Command        : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_orthogonality.sbatch
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 00:30:00
+= Elapsed runtime    : 00:00:18
+= Total RAM usage    : 0.4 GiB of requested  GiB (%)   
+= Node list          : tg066
+= Subm/Elig/Start/End: 2026-08-20T14:18:54 / 2026-08-20T14:18:54 / 2026-08-20T14:36:33 / 2026-08-20T14:36:51
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody             4.0K  1000.0G  1500.0G        N/A      14    5,000K   7,500K        N/A    
+    /home/hpc              49.0G   104.9G   209.7G        N/A     136K     500K   1,000K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

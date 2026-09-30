@@ -1,0 +1,83 @@
+### Starting TaskPrologue of job 1792367 on tg080 at Mon Aug 24 21:19:46 CEST 2026
+Running on cores 4-5,20-21,36-37,52-53 with governor powersave
+Mon Aug 24 21:19:46 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:3D:00.0 Off |                  N/A |
+| 30%   41C    P8             18W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_TRAINING_STAGE=pilot_tune
+SLURM_JOB_ID=1792367
+SLURM_ARRAY_JOB_ID=1792364
+SLURM_ARRAY_TASK_ID=2
+HOSTNAME=tg080
+DATASET=dtd
+METHOD=adapter
+RUN_DIR=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/dtd/adapter/job-1792364_2
+NVIDIA GeForce RTX 3080, 10240 MiB
+{
+  "batch_size": 32,
+  "dataset": "dtd",
+  "drop_path": 0.2,
+  "epochs": 2,
+  "learning_rate": 0.003,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/dtd/adapter/job-1792364_2",
+  "seed": 42,
+  "stage": "pilot_tune",
+  "warmup_epochs": 1,
+  "weight_decay": 0.0005
+}
+{"best_epoch": 1, "best_validation_accuracy": 52.0, "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/pilot_tune/dtd/adapter/job-1792364_2/trainable_checkpoint.pt", "configuration_hash": "fede91c63af632eb98017611029d7b830b22c10b14ca5af57d4662b02d1fa038", "dataset": "dtd", "epochs": 2, "final_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77", "final_trainable_digest": "cbe5724e6e99c2eb776bad94e1e877a11dcd7595921421aaa9634a2992bed25c", "gpu_type": "NVIDIA GeForce RTX 3080", "head_parameters": 36143, "initial_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77", "initial_trainable_digest": "19e41fde284c07ae1289b7b9478c9cdef40f8b098a9e1596fb66f83157d10487", "method": "adapter", "peak_gpu_memory_bytes": 3300499968, "runtime_seconds": 11.812938226386905, "stage": "pilot_tune", "status": "PASS", "step_diagnostic": {"finite_forward": true, "finite_gradients": true, "first_step_nonzero_gradient_parameters": 2, "head_changed": true, "head_changed_after_first_step": true, "peft_changed": true, "peft_changed_after_first_step": false, "steps_until_peft_change": 2}, "timestamp": "2026-08-24T19:20:20Z", "total_trainable_parameters": 192911, "trainable_peft_parameters": 156768}
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_PILOT_TUNE_COMPLETE=dtd/adapter
+=== JOB_STATISTICS ===
+=== current date     : Mon Aug 24 09:20:27 PM CEST 2026
+= Job-ID             : 1792367 on tinygpu
+= Job-Name           : aoft-p1-train
+= Job-Command        : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1_training.sbatch
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 04:00:00
+= Elapsed runtime    : 00:00:43
+= Total RAM usage    : 3.4 GiB of requested  GiB (%)   
+= Node list          : tg080
+= Subm/Elig/Start/End: 2026-08-24T21:18:12 / 2026-08-24T21:19:43 / 2026-08-24T21:19:43 / 2026-08-24T21:20:26
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc              52.3G   104.9G   209.7G        N/A     164K     500K   1,000K        N/A    
+    /home/woody            94.1G  1000.0G  1500.0G        N/A     282K   5,000K   7,500K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 3080, 00000000:3D:00.0, 3110790, 31 %, 22 %, 3920 MiB, 16685 ms

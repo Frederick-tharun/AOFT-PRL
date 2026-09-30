@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 426, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 402, in main
+    result = train(args.config)
+             ^^^^^^^^^^^^^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 317, in train
+    training = _train_epoch(
+               ^^^^^^^^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 179, in _train_epoch
+    _assert_gradient_safety(
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 246, in _assert_gradient_safety
+    raise FloatingPointError("non-finite trainable gradients")
+FloatingPointError: non-finite trainable gradients

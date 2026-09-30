@@ -1,0 +1,380 @@
+### Starting TaskPrologue of job 1792361 on tg080 at Mon Aug 24 21:15:43 CEST 2026
+Running on cores 0-1,16-17,32-33,48-49 with governor powersave
+Mon Aug 24 21:15:43 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:1A:00.0 Off |                  N/A |
+| 30%   33C    P8             17W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_DATA_BATCH=batch2
+SLURM_JOB_ID=1792361
+HOSTNAME=tg080
+CUDA_VISIBLE_DEVICES=
+===== PREPARE_AND_VALIDATE eurosat =====
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset eurosat --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources --verified-source-archive /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/EuroSAT.zip
+Downloading and preparing dataset 89.91 MiB (download: 89.91 MiB, generated: Unknown size, total: 89.91 MiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/eurosat/rgb/2.0.0...
+Dataset eurosat downloaded and prepared to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/eurosat/rgb/2.0.0. Subsequent calls will reuse this data.
+PREPARED eurosat
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset eurosat --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "eurosat", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 5400, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset eurosat --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources --verified-source-archive /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/EuroSAT.zip
+SKIPPED_VALID eurosat
+{
+  "actual_tfds_version": "2.0.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "eurosat",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 5400,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 10,
+  "counts": {
+    "test": 5400,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "eurosat",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [],
+  "exclusion_log": [],
+  "historical_builder_split_counts": {
+    "train": 27000
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "a3b40aca3599ea7c5057f50bd1c3c173f1a6001fae587d0cfc24b7c4908cf6e8",
+  "requested_tfds_builder": "eurosat/rgb:2.0.0",
+  "source_acquisition": {
+    "archive_mtime_ns": 1787598660046339649,
+    "archive_path": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/EuroSAT.zip",
+    "dataset": "eurosat",
+    "expected_sha256": "8ebea626349354c5328b142b96d0430e647051f26efc2dc974c843f25ecf70bd",
+    "expected_size_bytes": 94280567,
+    "mode": "VERIFIED_LOCAL_ARCHIVE",
+    "observed_sha256": "8ebea626349354c5328b142b96d0430e647051f26efc2dc974c843f25ecf70bd",
+    "observed_size_bytes": 94280567,
+    "original_source_failure": "Pinned DFKI HTTP URL returned proxy HTTP 503; DFKI HTTPS timed out. The author-documented Zenodo v2 archive is not byte-identical.",
+    "source_classification": "CHECKSUM_VERIFIED_IMMUTABLE_MIRROR",
+    "source_url": "https://huggingface.co/datasets/torchgeo/eurosat/resolve/c877bcd43f099cd0196738f714544e355477f3fd/EuroSAT.zip?download=true",
+    "status": "VERIFIED",
+    "verified_at": "2026-08-24T19:11:00Z"
+  },
+  "split_expressions": {
+    "test": "train[21600:]",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+train[16200:16400]",
+    "val200": "train[16200:16400]"
+  },
+  "status": "PASS",
+  "storage_bytes": 45027472,
+  "timestamp": "2026-08-24T19:18:04Z",
+  "validation": {
+    "class_range": [
+      0,
+      9
+    ],
+    "counts": {
+      "test.txt": 5400,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "eurosat",
+    "errors": [],
+    "label_max": 9,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 6400,
+    "unique_labels": 10,
+    "unique_source_ids": 6400,
+    "warnings": []
+  }
+}
+===== PREPARE_AND_VALIDATE patch_camelyon =====
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset patch_camelyon --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+Downloading and preparing dataset 7.48 GiB (download: 7.48 GiB, generated: Unknown size, total: 7.48 GiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/patch_camelyon/2.0.0...
+Dataset patch_camelyon downloaded and prepared to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/patch_camelyon/2.0.0. Subsequent calls will reuse this data.
+PREPARED patch_camelyon
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset patch_camelyon --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "patch_camelyon", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 32768, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset patch_camelyon --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID patch_camelyon
+{
+  "actual_tfds_version": "2.0.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "patch_camelyon",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 32768,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 2,
+  "counts": {
+    "test": 32768,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "patch_camelyon",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [],
+  "exclusion_log": [],
+  "historical_builder_split_counts": {
+    "test": 32768,
+    "train": 262144,
+    "validation": 32768
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "d9df1379e143458a5c6d01f2c0d24d8f02258f858b691e84c8f0941b5ca6a7bd",
+  "requested_tfds_builder": "patch_camelyon:2.0.0",
+  "source_acquisition": {
+    "mode": "TFDS_PINNED_BUILDER_SOURCE"
+  },
+  "split_expressions": {
+    "test": "test",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+validation[:200]",
+    "val200": "validation[:200]"
+  },
+  "status": "PASS",
+  "storage_bytes": 783090991,
+  "timestamp": "2026-08-24T19:36:02Z",
+  "validation": {
+    "class_range": [
+      0,
+      1
+    ],
+    "counts": {
+      "test.txt": 32768,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "patch_camelyon",
+    "errors": [],
+    "label_max": 1,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 33768,
+    "unique_labels": 2,
+    "unique_source_ids": 33768,
+    "warnings": []
+  }
+}
+===== PREPARE_AND_VALIDATE dmlab =====
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset dmlab --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+Downloading and preparing dataset 2.81 GiB (download: 2.81 GiB, generated: 3.13 GiB, total: 5.94 GiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/dmlab/2.0.1...
+=== JOB_STATISTICS ===
+=== current date     : Mon Aug 24 09:36:41 PM CEST 2026
+= Job-ID             : 1792361 on tinygpu
+= Job-Name           : aoft-p1-data
+= Job-Command        : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1_data.sbatch
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 00:21:00
+= Total RAM usage    : 17.2 GiB of requested  GiB (%)   
+= Node list          : tg080
+= Subm/Elig/Start/End: 2026-08-24T21:15:41 / 2026-08-24T21:15:41 / 2026-08-24T21:15:41 / 2026-08-24T21:36:41
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc              52.3G   104.9G   209.7G        N/A     164K     500K   1,000K        N/A    
+    /home/woody           138.2G  1000.0G  1500.0G        N/A     327K   5,000K   7,500K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

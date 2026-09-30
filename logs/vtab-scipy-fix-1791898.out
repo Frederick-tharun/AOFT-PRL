@@ -1,0 +1,130 @@
+### Starting TaskPrologue of job 1791898 on tg081 at Mon Aug 24 12:06:41 CEST 2026
+Running on cores 2-3,18-19,34-35,50-51 with governor powersave
+Mon Aug 24 12:06:41 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:1B:00.0 Off |                  N/A |
+| 30%   34C    P8             15W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+=== BEFORE ===
+Name: numpy
+Version: 1.21.6
+Summary: NumPy is the fundamental package for array computing with Python.
+Home-page: https://www.numpy.org
+Author: Travis E. Oliphant et al.
+Author-email: 
+License: BSD
+Location: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages
+Requires: 
+Required-by: h5py, Keras-Preprocessing, opt-einsum, tensorboard, tensorflow-cpu, tfds-nightly
+---
+Name: tensorflow-cpu
+Version: 2.7.4
+Summary: TensorFlow is an open source machine learning framework for everyone.
+Home-page: https://www.tensorflow.org/
+Author: Google Inc.
+Author-email: packages@tensorflow.org
+License: Apache 2.0
+Location: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages
+Requires: absl-py, astunparse, flatbuffers, gast, google-pasta, grpcio, h5py, keras, keras-preprocessing, libclang, numpy, opt-einsum, protobuf, six, tensorboard, tensorflow-estimator, tensorflow-io-gcs-filesystem, termcolor, typing-extensions, wheel, wrapt
+Required-by: 
+---
+Name: tfds-nightly
+Version: 4.4.0.dev202201080107
+Summary: tensorflow/datasets is a library of datasets ready to use with TensorFlow.
+Home-page: https://github.com/tensorflow/datasets
+Author: Google Inc.
+Author-email: packages@tensorflow.org
+License: Apache 2.0
+Location: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages
+Requires: absl-py, dill, importlib-resources, numpy, promise, protobuf, requests, six, tensorflow-metadata, termcolor, tqdm, typing-extensions
+Required-by: 
+---
+Name: protobuf
+Version: 3.19.6
+Summary: Protocol Buffers
+Home-page: https://developers.google.com/protocol-buffers/
+Author: 
+Author-email: 
+License: 3-Clause BSD License
+Location: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages
+Requires: 
+Required-by: googleapis-common-protos, tensorboard, tensorflow-cpu, tensorflow-metadata, tfds-nightly
+SciPy not installed before repair
+=== INSTALL ===
+Collecting scipy==1.7.3
+  Downloading scipy-1.7.3-cp37-cp37m-manylinux_2_12_x86_64.manylinux2010_x86_64.whl (38.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 38.1/38.1 MB 53.1 MB/s eta 0:00:00
+Installing collected packages: scipy
+Successfully installed scipy-1.7.3
+=== AFTER ===
+Name: numpy
+Version: 1.21.6
+Summary: NumPy is the fundamental package for array computing with Python.
+Home-page: https://www.numpy.org
+Author: Travis E. Oliphant et al.
+Author-email: 
+License: BSD
+Location: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages
+Requires: 
+Required-by: h5py, Keras-Preprocessing, opt-einsum, scipy, tensorboard, tensorflow-cpu, tfds-nightly
+---
+Name: scipy
+Version: 1.7.3
+Summary: SciPy: Scientific Library for Python
+Home-page: https://www.scipy.org
+Author: 
+Author-email: 
+License: BSD
+Location: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages
+Requires: numpy
+Required-by: 
+---
+Name: tensorflow-cpu
+Version: 2.7.4
+Summary: TensorFlow is an open source machine learning framework for everyone.
+Home-page: https://www.tensorflow.org/
+Author: Google Inc.
+Author-email: packages@tensorflow.org
+License: Apache 2.0
+Location: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages
+Requires: absl-py, astunparse, flatbuffers, gast, google-pasta, grpcio, h5py, keras, keras-preprocessing, libclang, numpy, opt-einsum, protobuf, six, tensorboard, tensorflow-estimator, tensorflow-io-gcs-filesystem, termcolor, typing-extensions, wheel, wrapt
+Required-by: 
+---
+Name: tfds-nightly
+Version: 4.4.0.dev202201080107
+Summary: tensorflow/datasets is a library of datasets ready to use with TensorFlow.
+Home-page: https://github.com/tensorflow/datasets
+Author: Google Inc.
+Author-email: packages@tensorflow.org
+License: Apache 2.0
+Location: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages
+Requires: absl-py, dill, importlib-resources, numpy, promise, protobuf, requests, six, tensorflow-metadata, termcolor, tqdm, typing-extensions
+Required-by: 
+---
+Name: protobuf
+Version: 3.19.6
+Summary: Protocol Buffers
+Home-page: https://developers.google.com/protocol-buffers/
+Author: 
+Author-email: 
+License: 3-Clause BSD License
+Location: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages
+Requires: 
+Required-by: googleapis-common-protos, tensorboard, tensorflow-cpu, tensorflow-metadata, tfds-nightly
+ENVIRONMENT_AND_SCIPY_IO_ROUNDTRIP=PASS
+No broken requirements found.

@@ -1,0 +1,281 @@
+### Starting TaskPrologue of job 1791906 on tg081 at Mon Aug 24 12:13:54 CEST 2026
+Running on cores 0-1,16-17,32-33,48-49 with governor powersave
+Mon Aug 24 12:13:54 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:1A:00.0 Off |                  N/A |
+| 30%   41C    P8             19W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+LEGACY ENVIRONMENT {"cuda_visible_devices": "", "hostname": "tg081", "python": "3.7.12", "scipy": "1.7.3", "tensorflow": "2.7.4", "tensorflow_datasets": "4.4.0+nightly", "tfds_nightly_distribution": "4.4.0.dev202201080107", "visible_gpus": []}
+B3_ENVIRONMENT_ASSERTION=PASS
+{
+  "builders": [
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "caltech101:3.0.1",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "3.0.1",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {},
+      "instantiated": false,
+      "reason": "ParseError: Failed to parse splits field: Message type \"tensorflow_datasets.SplitInfo\" has no field named \"filepathTemplate\".\n Available Fields(except extensions): ['name', 'numShards', 'shardLengths', 'numBytes', 'statistics'].",
+      "requested": "cifar100:3.0.2",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": null,
+      "status": "BLOCKED"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "dtd:3.0.1",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "3.0.1",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {
+        "scipy.io": true
+      },
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "oxford_flowers102:2.1.1",
+      "required_dependencies": [
+        "scipy.io"
+      ],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "2.1.1",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "oxford_iiit_pet:3.2.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "3.2.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "svhn_cropped:3.0.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "3.0.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "sun397/tfds:4.0.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "4.0.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "patch_camelyon:2.0.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "2.0.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "eurosat/rgb:2.0.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "2.0.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "objects.pixel_coords": true,
+        "objects.size": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "clevr:3.1.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "objects.size",
+        "objects.pixel_coords"
+      ],
+      "resolved_version": "3.1.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "dmlab:2.0.1",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label"
+      ],
+      "resolved_version": "2.0.1",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "objects.location": true,
+        "objects.type": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "kitti:3.2.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "objects.type",
+        "objects.location"
+      ],
+      "resolved_version": "3.2.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label_orientation": true,
+        "label_x_position": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "dsprites:2.0.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label_x_position",
+        "label_orientation"
+      ],
+      "resolved_version": "2.0.0",
+      "status": "PASS"
+    },
+    {
+      "dependency_availability": {},
+      "feature_availability": {
+        "image": true,
+        "label_azimuth": true,
+        "label_elevation": true
+      },
+      "instantiated": true,
+      "reason": null,
+      "requested": "smallnorb:2.0.0",
+      "required_dependencies": [],
+      "required_features": [
+        "image",
+        "label_azimuth",
+        "label_elevation"
+      ],
+      "resolved_version": "2.0.0",
+      "status": "PASS"
+    }
+  ],
+  "data_dir": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds",
+  "download_and_prepare_called": false,
+  "overall_status": "BLOCKED",
+  "python": "3.7.12",
+  "tensorflow": "2.7.4",
+  "tensorflow_datasets": "4.4.0+nightly"
+}

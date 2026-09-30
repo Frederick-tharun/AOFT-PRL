@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 426, in <module>
+    "traceback": traceback.format_exc(),
+     ^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 402, in main
+    atomic_write_json(output_dir / "exit_status.json", {"exit_code": 0, "status": "PASS", "timestamp": utc_timestamp()})
+                 ^^^^^^^^^^^^^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 317, in train
+    warmup_steps = run.warmup_epochs * steps_per_epoch
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 179, in _train_epoch
+    nonzero_gradient_parameters += int(bool(torch.count_nonzero(parameter.grad).item()))
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 246, in _assert_gradient_safety
+    
+FloatingPointError: non-finite trainable gradients

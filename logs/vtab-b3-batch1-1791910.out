@@ -1,0 +1,114 @@
+### Starting TaskPrologue of job 1791910 on tg081 at Mon Aug 24 12:18:05 CEST 2026
+Running on cores 0-1,16-17,32-33,48-49 with governor powersave
+Mon Aug 24 12:18:05 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:1A:00.0 Off |                  N/A |
+| 30%   34C    P8             18W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+B3_BATCH1_JOB_ID=1791910
+B3_BATCH1_HOST=tg081
+B3_BATCH1_STARTED_UTC=2026-08-24T10:18:05Z
+LEGACY ENVIRONMENT {"cuda_visible_devices": "", "hostname": "tg081", "python": "3.7.12", "scipy": "1.7.3", "tensorflow": "2.7.4", "tensorflow_datasets": "4.4.0+nightly", "tfds_nightly_distribution": "4.4.0.dev202201080107", "visible_gpus": []}
+
+===== B3 DATASET dtd =====
+RESOLVED VPT SPLITS {"test": "test", "train800": "train[:800]", "train800val200": "train[:800]+validation[:200]", "val200": "validation[:200]"}
+VERSION ASSERT dtd requested=dtd:3.0.1 actual=3.0.1
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset dtd --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID dtd
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/validate_vtab_data.py --dataset dtd --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+PASS dtd: train800=800, val200=200, train800val200=1000, test=1880
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset dtd --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "dtd", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 1880, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset dtd --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID dtd
+DATASET PASS dtd storage={"download_cache_added_bytes": 0, "download_cache_after_bytes": 2303379489, "download_cache_before_bytes": 2303379489, "exported_dataset_bytes": 1088750591, "exported_images": 2880, "human_readable": {"download_cache_added_bytes": "0.00 B", "download_cache_after_bytes": "2.15 GiB", "download_cache_before_bytes": "2.15 GiB", "exported_dataset_bytes": "1.01 GiB", "prepared_tfds_record_bytes": "603.09 MiB", "total_additional_bytes": "0.00 B"}, "measurement": "apparent file bytes; per-task additions are before/after deltas", "prepared_tfds_record_bytes": 632388143, "total_additional_bytes": 0}
+
+===== B3 DATASET oxford_flowers102 =====
+RESOLVED VPT SPLITS {"test": "test", "train800": "train[:800]", "train800val200": "train[:800]+validation[:200]", "val200": "validation[:200]"}
+VERSION ASSERT oxford_flowers102 requested=oxford_flowers102:2.1.1 actual=2.1.1
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset oxford_flowers102 --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+Downloading and preparing dataset 328.90 MiB (download: 328.90 MiB, generated: 331.34 MiB, total: 660.25 MiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/oxford_flowers102/2.1.1...
+Dataset oxford_flowers102 downloaded and prepared to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/oxford_flowers102/2.1.1. Subsequent calls will reuse this data.
+PREPARED oxford_flowers102
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/validate_vtab_data.py --dataset oxford_flowers102 --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+PASS oxford_flowers102: train800=800, val200=200, train800val200=1000, test=6149
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset oxford_flowers102 --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "oxford_flowers102", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 6149, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset oxford_flowers102 --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID oxford_flowers102
+DATASET PASS oxford_flowers102 storage={"download_cache_added_bytes": 0, "download_cache_after_bytes": 2303379489, "download_cache_before_bytes": 2303379489, "exported_dataset_bytes": 2934223905, "exported_images": 7149, "human_readable": {"download_cache_added_bytes": "0.00 B", "download_cache_after_bytes": "2.15 GiB", "download_cache_before_bytes": "2.15 GiB", "exported_dataset_bytes": "2.73 GiB", "prepared_tfds_record_bytes": "331.47 MiB", "total_additional_bytes": "3.06 GiB"}, "measurement": "apparent file bytes; per-task additions are before/after deltas", "prepared_tfds_record_bytes": 347576227, "total_additional_bytes": 3281800132}
+
+===== B3 DATASET oxford_iiit_pet =====
+RESOLVED VPT SPLITS {"test": "test", "train800": "train[:800]", "train800val200": "train[:800]+train[2944:3144]", "val200": "train[2944:3144]"}
+VERSION ASSERT oxford_iiit_pet requested=oxford_iiit_pet:3.2.0 actual=3.2.0
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset oxford_iiit_pet --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+Downloading and preparing dataset 773.52 MiB (download: 773.52 MiB, generated: 774.69 MiB, total: 1.51 GiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/oxford_iiit_pet/3.2.0...
+Dataset oxford_iiit_pet downloaded and prepared to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/oxford_iiit_pet/3.2.0. Subsequent calls will reuse this data.
+PREPARED oxford_iiit_pet
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/validate_vtab_data.py --dataset oxford_iiit_pet --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+PASS oxford_iiit_pet: train800=800, val200=200, train800val200=1000, test=3669
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset oxford_iiit_pet --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "oxford_iiit_pet", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 3669, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset oxford_iiit_pet --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID oxford_iiit_pet
+DATASET PASS oxford_iiit_pet storage={"download_cache_added_bytes": 1630364037, "download_cache_after_bytes": 3933743526, "download_cache_before_bytes": 2303379489, "exported_dataset_bytes": 1450087204, "exported_images": 4669, "human_readable": {"download_cache_added_bytes": "1.52 GiB", "download_cache_after_bytes": "3.66 GiB", "download_cache_before_bytes": "2.15 GiB", "exported_dataset_bytes": "1.35 GiB", "prepared_tfds_record_bytes": "774.81 MiB", "total_additional_bytes": "3.63 GiB"}, "measurement": "apparent file bytes; per-task additions are before/after deltas", "prepared_tfds_record_bytes": 812448454, "total_additional_bytes": 3892899695}
+
+===== B3 DATASET svhn =====
+RESOLVED VPT SPLITS {"test": "test", "train800": "train[:800]", "train800val200": "train[:800]+train[65931:66131]", "val200": "train[65931:66131]"}
+VERSION ASSERT svhn requested=svhn_cropped:3.0.0 actual=3.0.0
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset svhn --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+Downloading and preparing dataset 1.47 GiB (download: 1.47 GiB, generated: Unknown size, total: 1.47 GiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/svhn_cropped/3.0.0...
+Dataset svhn_cropped downloaded and prepared to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/svhn_cropped/3.0.0. Subsequent calls will reuse this data.
+PREPARED svhn
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/validate_vtab_data.py --dataset svhn --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+PASS svhn: train800=800, val200=200, train800val200=1000, test=26032
+SVHN EXTRA SPLIT NOT USED
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset svhn --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "svhn", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 26032, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset svhn --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID svhn
+DATASET PASS svhn storage={"download_cache_added_bytes": 1575595629, "download_cache_after_bytes": 5509339155, "download_cache_before_bytes": 3933743526, "exported_dataset_bytes": 52546761, "exported_images": 27032, "human_readable": {"download_cache_added_bytes": "1.47 GiB", "download_cache_after_bytes": "5.13 GiB", "download_cache_before_bytes": "3.66 GiB", "exported_dataset_bytes": "50.11 MiB", "prepared_tfds_record_bytes": "1.08 GiB", "total_additional_bytes": "2.60 GiB"}, "measurement": "apparent file bytes; per-task additions are before/after deltas", "prepared_tfds_record_bytes": 1164203364, "total_additional_bytes": 2792345754}
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m unittest -v tests.test_vtab_data_pipeline
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m unittest discover -s tests -v
+COMMAND git diff --check
+B3 BATCH 1 COMPLETE
+B3_BATCH1_FINISHED_UTC=2026-08-24T10:54:02Z
+B3_BATCH1_EXIT_STATUS=0
+=== JOB_STATISTICS ===
+=== current date     : Mon Aug 24 12:54:02 PM CEST 2026
+= Job-ID             : 1791910 on tinygpu
+= Job-Name           : aoft-vtab-b3-batch1
+= Job-Command        : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_vtab_b3_batch1.sbatch
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 00:35:58
+= Total RAM usage    : 9.4 GiB of requested  GiB (%)   
+= Node list          : tg081
+= Subm/Elig/Start/End: 2026-08-24T12:18:03 / 2026-08-24T12:18:03 / 2026-08-24T12:18:04 / 2026-08-24T12:54:02
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc              52.0G   104.9G   209.7G        N/A     164K     500K   1,000K        N/A    
+    /home/woody            17.4G  1000.0G  1500.0G        N/A     148K   5,000K   7,500K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

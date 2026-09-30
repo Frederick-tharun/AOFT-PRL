@@ -1,0 +1,70 @@
+### Starting TaskPrologue of job 1791770 on tg081 at Mon Aug 24 08:59:09 CEST 2026
+Running on cores 14-15,30-31,46-47,62-63 with governor powersave
+Mon Aug 24 08:59:10 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:DB:00.0 Off |                  N/A |
+| 30%   35C    P8             14W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+HTTP/1.1 200 Connection established
+
+HTTP/2 301 
+date: Mon, 24 Aug 2026 06:59:10 GMT
+server: Apache/2.4.18 (Ubuntu)
+location: https://thor.robots.ox.ac.uk/dtd/dtd-r1.0.1.tar.gz
+content-type: text/html; charset=iso-8859-1
+x-content-type-options: nosniff
+x-frame-options: sameorigin
+referrer-policy: same-origin
+permissions-policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()
+strict-transport-security: max-age=300
+
+HTTP/1.1 200 Connection established
+
+HTTP/1.1 200 OK
+Server: nginx/1.14.2
+Date: Mon, 24 Aug 2026 06:59:10 GMT
+Content-Type: application/octet-stream
+Content-Length: 625239812
+Last-Modified: Wed, 17 Dec 2014 17:16:48 GMT
+Connection: keep-alive
+ETag: "5491ba80-25446704"
+Accept-Ranges: bytes
+
+=== JOB_STATISTICS ===
+=== current date     : Mon Aug 24 08:59:10 AM CEST 2026
+= Job-ID             : 1791770 on tinygpu
+= Job-Name           : b3-dtd-proxy-test
+= Job-Command        : (null)
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 00:05:00
+= Elapsed runtime    : 00:00:03
+= Total RAM usage    : 0.0 GiB of requested  GiB (%)   
+= Node list          : tg081
+= Subm/Elig/Start/End: 2026-08-24T08:59:06 / 2026-08-24T08:59:06 / 2026-08-24T08:59:07 / 2026-08-24T08:59:10
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc              53.9G   104.9G   209.7G        N/A     171K     500K   1,000K        N/A    
+    /home/woody          3738.6M  1000.0G  1500.0G        N/A      71K   5,000K   7,500K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

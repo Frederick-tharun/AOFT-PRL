@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 410, in <module>
+    output_dir / "exit_status.json",
+         ^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 386, in main
+    "final_trainable_digest": final_trainable_digest,
+             ^^^^^^^^^^^^^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 301, in train
+    validation_loader = None
+               ^^^^^^^^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/part1_train.py", line 180, in _train_epoch
+    finite_gradients=finite_gradients,
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FloatingPointError: trainable gradient diagnostic failed

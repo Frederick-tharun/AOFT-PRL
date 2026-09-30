@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part2_improvement.py", line 2111, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part2_improvement.py", line 2089, in main
+    result = {"path": str(materialize_plan_row(args.plan, args.task_id))}
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part2_improvement.py", line 457, in materialize_plan_row
+    if not 0 <= task_id < len(rows) or int(rows[task_id]["task_id"]) != task_id:
+                                           ~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'task_id'

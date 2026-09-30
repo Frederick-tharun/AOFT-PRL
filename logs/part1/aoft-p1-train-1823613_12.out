@@ -1,0 +1,103 @@
+### Starting TaskPrologue of job 1823629 on tg084 at Sun Sep 27 11:50:52 AM CEST 2026
+Running on cores 12-13,28-29,44-45,60-61 with governor powersave
+Sun Sep 27 11:50:52 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:DA:00.0 Off |                  N/A |
+| 37%   68C    P0            146W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+PART1_TRAINING_STAGE=tune DATASET=diabetic_retinopathy METHOD=adapter CANDIDATE=0 RUN_DIR=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/adapter/candidate-0/job-1823613_12 HOST=tg084
+NVIDIA GeForce RTX 3080, 10240 MiB
+{
+  "batch_size": 16,
+  "dataset": "diabetic_retinopathy",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.0003,
+  "method": "adapter",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/adapter/candidate-0/job-1823613_12",
+  "seed": 42,
+  "stage": "tune",
+  "tuning_candidate": {
+    "batch_size": 16,
+    "drop_path": 0.1,
+    "index": 0,
+    "label": "author_start",
+    "learning_rate": 0.0003,
+    "rationale": "Exact original AOFT per-dataset VTABConfig starting point.",
+    "weight_decay": 0.0005
+  },
+  "warmup_epochs": 10,
+  "weight_decay": 0.0005
+}
+{"best_epoch": 23, "best_validation_accuracy": 77.5, "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/adapter/candidate-0/job-1823613_12/trainable_checkpoint.pt", "configuration_hash": "0d247df57a60c87eeed2fb8c6e7f474ef0d6fd85b25bf4162718df16dfe7eb7f", "dataset": "diabetic_retinopathy", "epochs": 100, "final_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77", "final_trainable_digest": "5d07e68fbb0aa9abff8ce67c915e4c0f763342b1946ea99e3dc3b13f873ce8f3", "gpu_type": "NVIDIA GeForce RTX 3080", "head_parameters": 3845, "initial_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77", "initial_trainable_digest": "489d3acfc0fd15cf12a4081efad6f0c70dfd0b98dc18598f0790f7c833c5b9a4", "method": "adapter", "peak_gpu_memory_bytes": 1915757056, "runtime_seconds": 491.6235697311349, "stage": "tune", "status": "PASS", "step_diagnostic": {"finite_forward": true, "finite_gradients": true, "first_step_nonzero_gradient_parameters": 2, "head_changed": true, "head_changed_after_first_step": true, "peft_changed": true, "peft_changed_after_first_step": false, "steps_until_peft_change": 2}, "timestamp": "2026-09-27T09:59:18Z", "total_trainable_parameters": 160613, "trainable_peft_parameters": 156768}
+{
+  "best_validation_accuracy": 77.5,
+  "checkpoint_sha256": "e620f4057dd6cfe7b14c489cb40fe44e0d2fa0c9fc359bf690f090bf814b840a",
+  "configuration_hash": "0d247df57a60c87eeed2fb8c6e7f474ef0d6fd85b25bf4162718df16dfe7eb7f",
+  "dataset": "diabetic_retinopathy",
+  "epochs": 100,
+  "final_validation_accuracy": 73.5,
+  "final_validation_loss": 1.3481566143035888,
+  "method": "adapter",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 1915757056,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/diabetic_retinopathy/adapter/candidate-0/job-1823613_12",
+  "runtime_seconds": 491.6235697311349,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-09-27T09:59:20Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 98.5,
+    "final_train_loss": 0.06948211908340454,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.06318223714828491,
+    "peak_train_accuracy_percent": 99.125,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.625,
+    "uses_validation_or_test_metrics": false
+  }
+}
+PART1_TRAINING_COMPLETE=tune/diabetic_retinopathy/adapter/candidate-0
+=== JOB_STATISTICS ===
+=== current date     : Sun Sep 27 11:59:20 AM CEST 2026
+= Job-ID             : 1823629 on tinygpu
+= Job-Name           : aoft-p1-train
+= Job-Command        : (null)
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 04:00:00
+= Elapsed runtime    : 00:08:28
+= Total RAM usage    : 2.4 GiB of requested  GiB (%)   
+= Node list          : tg084
+= Subm/Elig/Start/End: 2026-09-27T11:42:39 / 2026-09-27T11:42:40 / 2026-09-27T11:50:52 / 2026-09-27T11:59:20
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody           389.9G  1000.0G  1500.0G        N/A     778K   5,000K   7,500K        N/A    
+    /home/hpc              53.8G   104.9G   209.7G        N/A     172K     500K   1,000K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 3080, 00000000:DA:00.0, 3191930, 56 %, 36 %, 2742 MiB, 496453 ms

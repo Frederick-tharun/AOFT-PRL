@@ -1,0 +1,1163 @@
+### Starting TaskPrologue of job 1792331 on tg082 at Mon Aug 24 20:43:07 CEST 2026
+Running on cores 6-7,22-23,38-39,54-55 with governor powersave
+Mon Aug 24 20:43:07 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:3E:00.0 Off |                  N/A |
+| 30%   33C    P8             18W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_DATA_BATCH=batch3
+SLURM_JOB_ID=1792331
+HOSTNAME=tg082
+CUDA_VISIBLE_DEVICES=
+===== PREPARE_AND_VALIDATE clevr_count =====
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset clevr_count --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+### Starting TaskPrologue of job 1792331 on tg082 at Mon Aug 24 20:51:18 CEST 2026
+Running on cores 6-7,22-23,38-39,54-55 with governor powersave
+Mon Aug 24 20:51:18 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:3E:00.0 Off |                  N/A |
+| 30%   33C    P8             18W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Downloading and preparing dataset 17.72 GiB (download: 17.72 GiB, generated: 17.75 GiB, total: 35.47 GiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/clevr/3.1.0...
+Dataset clevr downloaded and prepared to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/clevr/3.1.0. Subsequent calls will reuse this data.
+PREPARED clevr_count
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset clevr_count --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "clevr_count", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 15000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset clevr_count --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID clevr_count
+{
+  "actual_tfds_version": "3.1.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "clevr_count",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 15000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 8,
+  "counts": {
+    "test": 15000,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "clevr_count",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [],
+  "exclusion_log": [],
+  "historical_builder_split_counts": {
+    "test": 15000,
+    "train": 70000,
+    "validation": 15000
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "88be5109cbc50d386925b68940a1112c6d8b6b04895b8f714fb8057bb38654ed",
+  "requested_tfds_builder": "clevr:3.1.0",
+  "split_expressions": {
+    "test": "validation",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+train[63000:63200]",
+    "val200": "train[63000:63200]"
+  },
+  "status": "PASS",
+  "storage_bytes": 5575558,
+  "timestamp": "2026-08-24T19:44:06Z",
+  "validation": {
+    "class_range": [
+      0,
+      7
+    ],
+    "counts": {
+      "test.txt": 15000,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "clevr_count",
+    "errors": [],
+    "label_max": 7,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 16000,
+    "unique_labels": 8,
+    "unique_source_ids": 16000,
+    "warnings": []
+  }
+}
+===== PREPARE_AND_VALIDATE clevr_dist =====
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset clevr_dist --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+PREPARED clevr_dist
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset clevr_dist --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "clevr_dist", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 15000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset clevr_dist --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID clevr_dist
+{
+  "actual_tfds_version": "3.1.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "clevr_dist",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 15000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 6,
+  "counts": {
+    "test": 15000,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "clevr_dist",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [],
+  "exclusion_log": [],
+  "historical_builder_split_counts": {
+    "test": 15000,
+    "train": 70000,
+    "validation": 15000
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "5a39b957e6e63eddc1c8a784cba798067411acaac30ebd2aa8a0905c350bcd4d",
+  "requested_tfds_builder": "clevr:3.1.0",
+  "source_acquisition": {
+    "mode": "TFDS_PINNED_BUILDER_SOURCE"
+  },
+  "split_expressions": {
+    "test": "validation",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+train[63000:63200]",
+    "val200": "train[63000:63200]"
+  },
+  "status": "PASS",
+  "storage_bytes": 5575627,
+  "timestamp": "2026-08-24T19:45:23Z",
+  "validation": {
+    "class_range": [
+      0,
+      5
+    ],
+    "counts": {
+      "test.txt": 15000,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "clevr_dist",
+    "errors": [],
+    "label_max": 5,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 16000,
+    "unique_labels": 6,
+    "unique_source_ids": 16000,
+    "warnings": []
+  }
+}
+===== PREPARE_AND_VALIDATE dsprites_loc =====
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset dsprites_loc --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+Downloading and preparing dataset 26.73 MiB (download: 26.73 MiB, generated: Unknown size, total: 26.73 MiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/dsprites/2.0.0...
+Dataset dsprites downloaded and prepared to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/dsprites/2.0.0. Subsequent calls will reuse this data.
+PREPARED dsprites_loc
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset dsprites_loc --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "dsprites_loc", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 73728, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset dsprites_loc --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID dsprites_loc
+{
+  "actual_tfds_version": "2.0.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "dsprites_loc",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 73728,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 16,
+  "counts": {
+    "test": 73728,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "dsprites_loc",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [],
+  "exclusion_log": [],
+  "historical_builder_split_counts": {
+    "train": 737280
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "0547f84fe848d892f4f3460f4c010f8282e0932689496b86d51c3b6b32982ea3",
+  "requested_tfds_builder": "dsprites:2.0.0",
+  "source_acquisition": {
+    "mode": "TFDS_PINNED_BUILDER_SOURCE"
+  },
+  "split_expressions": {
+    "test": "train[663552:]",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+train[589824:590024]",
+    "val200": "train[589824:590024]"
+  },
+  "status": "PASS",
+  "storage_bytes": 22023673,
+  "timestamp": "2026-08-24T20:01:32Z",
+  "validation": {
+    "class_range": [
+      0,
+      15
+    ],
+    "counts": {
+      "test.txt": 73728,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "dsprites_loc",
+    "errors": [],
+    "label_max": 15,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 74728,
+    "unique_labels": 16,
+    "unique_source_ids": 74728,
+    "warnings": []
+  }
+}
+===== PREPARE_AND_VALIDATE dsprites_ori =====
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset dsprites_ori --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+PREPARED dsprites_ori
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset dsprites_ori --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "dsprites_ori", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 73728, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset dsprites_ori --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID dsprites_ori
+{
+  "actual_tfds_version": "2.0.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "dsprites_ori",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 73728,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 16,
+  "counts": {
+    "test": 73728,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "dsprites_ori",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [],
+  "exclusion_log": [],
+  "historical_builder_split_counts": {
+    "train": 737280
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "6484cfae34eeebd680247eae3ba3db22d0ca77769bda5c536bed577d18aeae3c",
+  "requested_tfds_builder": "dsprites:2.0.0",
+  "source_acquisition": {
+    "mode": "TFDS_PINNED_BUILDER_SOURCE"
+  },
+  "split_expressions": {
+    "test": "train[663552:]",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+train[589824:590024]",
+    "val200": "train[589824:590024]"
+  },
+  "status": "PASS",
+  "storage_bytes": 22024064,
+  "timestamp": "2026-08-24T20:06:16Z",
+  "validation": {
+    "class_range": [
+      0,
+      15
+    ],
+    "counts": {
+      "test.txt": 73728,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "dsprites_ori",
+    "errors": [],
+    "label_max": 15,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 74728,
+    "unique_labels": 16,
+    "unique_source_ids": 74728,
+    "warnings": []
+  }
+}
+===== PREPARE_AND_VALIDATE smallnorb_azi =====
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset smallnorb_azi --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+Downloading and preparing dataset 250.60 MiB (download: 250.60 MiB, generated: Unknown size, total: 250.60 MiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/smallnorb/2.0.0...
+Dataset smallnorb downloaded and prepared to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/smallnorb/2.0.0. Subsequent calls will reuse this data.
+PREPARED smallnorb_azi
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset smallnorb_azi --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "smallnorb_azi", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 12150, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset smallnorb_azi --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID smallnorb_azi
+{
+  "actual_tfds_version": "2.0.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "smallnorb_azi",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 12150,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 18,
+  "counts": {
+    "test": 12150,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "smallnorb_azi",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [],
+  "exclusion_log": [],
+  "historical_builder_split_counts": {
+    "test": 24300,
+    "train": 24300
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "9d89c2da477a28a07bf3072e5e2ae021583469d172715b86bf2e36c0dfb1cb0f",
+  "requested_tfds_builder": "smallnorb:2.0.0",
+  "source_acquisition": {
+    "mode": "TFDS_PINNED_BUILDER_SOURCE"
+  },
+  "split_expressions": {
+    "test": "test[50%:]",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+test[:200]",
+    "val200": "test[:200]"
+  },
+  "status": "PASS",
+  "storage_bytes": 4112288,
+  "timestamp": "2026-08-24T20:09:42Z",
+  "validation": {
+    "class_range": [
+      0,
+      17
+    ],
+    "counts": {
+      "test.txt": 12150,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "smallnorb_azi",
+    "errors": [],
+    "label_max": 17,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 13150,
+    "unique_labels": 18,
+    "unique_source_ids": 13150,
+    "warnings": []
+  }
+}
+===== PREPARE_AND_VALIDATE smallnorb_ele =====
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset smallnorb_ele --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+PREPARED smallnorb_ele
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset smallnorb_ele --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "smallnorb_ele", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 12150, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset smallnorb_ele --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID smallnorb_ele
+{
+  "actual_tfds_version": "2.0.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "smallnorb_ele",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 12150,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 9,
+  "counts": {
+    "test": 12150,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "smallnorb_ele",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [],
+  "exclusion_log": [],
+  "historical_builder_split_counts": {
+    "test": 24300,
+    "train": 24300
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "8b94c3e024b2643ea35dc7b6c8ddf0a0340b259e5b18d3d5f659d5fad56e588c",
+  "requested_tfds_builder": "smallnorb:2.0.0",
+  "source_acquisition": {
+    "mode": "TFDS_PINNED_BUILDER_SOURCE"
+  },
+  "split_expressions": {
+    "test": "test[50%:]",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+test[:200]",
+    "val200": "test[:200]"
+  },
+  "status": "PASS",
+  "storage_bytes": 4099789,
+  "timestamp": "2026-08-24T20:10:42Z",
+  "validation": {
+    "class_range": [
+      0,
+      8
+    ],
+    "counts": {
+      "test.txt": 12150,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "smallnorb_ele",
+    "errors": [],
+    "label_max": 8,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 13150,
+    "unique_labels": 9,
+    "unique_source_ids": 13150,
+    "warnings": []
+  }
+}
+===== PREPARE_AND_VALIDATE kitti =====
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset kitti --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+Downloading and preparing dataset 11.71 GiB (download: 11.71 GiB, generated: 5.27 GiB, total: 16.98 GiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/kitti/3.2.0...
+Dataset kitti downloaded and prepared to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/kitti/3.2.0. Subsequent calls will reuse this data.
+PREPARED kitti
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset kitti --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "kitti", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 711, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset kitti --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+SKIPPED_VALID kitti
+{
+  "actual_tfds_version": "3.2.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "kitti",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 711,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 4,
+  "counts": {
+    "test": 711,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "kitti",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [],
+  "exclusion_log": [],
+  "historical_builder_split_counts": {
+    "test": 711,
+    "train": 6347,
+    "validation": 423
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "82f21bea49eaeea997ce7b20cc098385cfecd03b479af4e32d29ffa050a337f2",
+  "requested_tfds_builder": "kitti:3.2.0",
+  "source_acquisition": {
+    "mode": "TFDS_PINNED_BUILDER_SOURCE"
+  },
+  "split_expressions": {
+    "test": "test",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+validation[:200]",
+    "val200": "validation[:200]"
+  },
+  "status": "PASS",
+  "storage_bytes": 1259526778,
+  "timestamp": "2026-08-24T20:43:13Z",
+  "validation": {
+    "class_range": [
+      0,
+      3
+    ],
+    "counts": {
+      "test.txt": 711,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "kitti",
+    "errors": [],
+    "label_max": 3,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 1711,
+    "unique_labels": 4,
+    "unique_source_ids": 1711,
+    "warnings": []
+  }
+}
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_DATA_BATCH_COMPLETE=batch3
+=== JOB_STATISTICS ===
+=== current date     : Mon Aug 24 10:44:01 PM CEST 2026
+= Job-ID             : 1792331 on tinygpu
+= Job-Name           : aoft-p1-data
+= Job-Command        : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1_data.sbatch
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 02:00:55
+= Total RAM usage    : 20.7 GiB of requested  GiB (%)   
+= Node list          : tg082
+= Subm/Elig/Start/End: 2026-08-24T20:43:06 / 2026-08-24T20:43:06 / 2026-08-24T20:43:06 / 2026-08-24T22:44:01
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody           165.9G  1000.0G  1500.0G        N/A     422K   5,000K   7,500K        N/A    
+    /home/hpc              52.4G   104.9G   209.7G        N/A     164K     500K   1,000K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

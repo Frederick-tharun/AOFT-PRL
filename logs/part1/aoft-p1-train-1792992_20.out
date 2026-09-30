@@ -1,0 +1,131 @@
+### Starting TaskPrologue of job 1792993 on tg080 at Tue Aug 25 02:21:12 CEST 2026
+Running on cores 8-9,24-25,40-41,56-57 with governor powersave
+Tue Aug 25 02:21:13 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:B1:00.0 Off |                  N/A |
+| 30%   33C    P8             20W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_TRAINING_STAGE=final_train
+SLURM_JOB_ID=1792993
+SLURM_ARRAY_JOB_ID=1792992
+SLURM_ARRAY_TASK_ID=20
+HOSTNAME=tg080
+DATASET=svhn
+METHOD=lora
+RUN_DIR=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora/job-1792992_20
+NVIDIA GeForce RTX 3080, 10240 MiB
+{
+  "batch_size": 32,
+  "best_validation_accuracy": 90.5,
+  "dataset": "svhn",
+  "drop_path": 0.3,
+  "epochs": 100,
+  "learning_rate": 0.005,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora/job-1792992_20",
+  "seed": 42,
+  "selected_candidate_index": 0,
+  "selection_record": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/selected_hyperparameters/svhn/lora.json",
+  "stage": "final_train",
+  "warmup_epochs": 10,
+  "weight_decay": 5e-05
+}
+{"best_epoch": null, "best_validation_accuracy": null, "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora/job-1792992_20/trainable_checkpoint.pt", "configuration_hash": "c42fb7e7def90568d80850a63b0d10535329421b8b2396c5c1d731cd4310a4cc", "dataset": "svhn", "epochs": 100, "final_frozen_digest": "929ffc68cb0c4059d3fc5b63c283e5700e0cb822f2be85c0ee231748420eb547", "final_trainable_digest": "bb6b07d4c163e7041ac9ccb9db016819c7e01c3b6256424e31d20f14ce499fd9", "gpu_type": "NVIDIA GeForce RTX 3080", "head_parameters": 7690, "initial_frozen_digest": "929ffc68cb0c4059d3fc5b63c283e5700e0cb822f2be85c0ee231748420eb547", "initial_trainable_digest": "a90835d792da8e8cbed9fb101998c26ef51031aa2eef181ae9f84161adae386c", "method": "lora", "peak_gpu_memory_bytes": 3627540992, "runtime_seconds": 377.7631400767714, "stage": "final_train", "status": "PASS", "step_diagnostic": {"finite_forward": true, "finite_gradients": true, "first_step_nonzero_gradient_parameters": 2, "head_changed": true, "head_changed_after_first_step": true, "peft_changed": true, "peft_changed_after_first_step": false, "steps_until_peft_change": 2}, "timestamp": "2026-08-25T00:27:53Z", "total_trainable_parameters": 302602, "trainable_peft_parameters": 294912}
+{
+  "best_validation_accuracy": null,
+  "checkpoint_sha256": "7ea41a1d13077a2eb2b5c01bbadb0482b77739627d1d75c13a4b400057788435",
+  "configuration_hash": "c42fb7e7def90568d80850a63b0d10535329421b8b2396c5c1d731cd4310a4cc",
+  "dataset": "svhn",
+  "epochs": 100,
+  "method": "lora",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3627540992,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora/job-1792992_20",
+  "runtime_seconds": 377.7631400767714,
+  "stage": "final_train",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-25T00:27:55Z"
+}
+{"batch_size": 32, "best_validation_accuracy": 90.5, "category": "natural", "checkpoint_sha256": "ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d", "configuration_hash": "c42fb7e7def90568d80850a63b0d10535329421b8b2396c5c1d731cd4310a4cc", "dataset": "svhn", "drop_path": 0.3, "epochs": 100, "evaluation_runtime_seconds": 40.67107521602884, "final_test_accuracy": 19.69499078057775, "gpu_type": "NVIDIA GeForce RTX 3080", "head_parameters": 7690, "method": "lora", "peak_gpu_memory_bytes": 844491776, "reason": "FINAL_EVALUATION", "seed": 42, "selected_learning_rate": 0.005, "selected_weight_decay": 5e-05, "stage": "final_train", "status": "PASS", "test_examples": 26032, "test_loss": 2.2264665018654926, "timestamp": "2026-08-25T00:28:41Z", "total_trainable_parameters": 302602, "trainable_peft_parameters": 294912, "training_checkpoint_sha256": "7ea41a1d13077a2eb2b5c01bbadb0482b77739627d1d75c13a4b400057788435"}
+{
+  "configuration_hash": "c42fb7e7def90568d80850a63b0d10535329421b8b2396c5c1d731cd4310a4cc",
+  "dataset": "svhn",
+  "final_test_accuracy": 19.69499078057775,
+  "matching_test_accesses": 1,
+  "method": "lora",
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora/job-1792992_20",
+  "status": "PASS",
+  "test_examples": 26032,
+  "timestamp": "2026-08-25T00:28:42Z",
+  "training_validation": {
+    "best_validation_accuracy": null,
+    "checkpoint_sha256": "7ea41a1d13077a2eb2b5c01bbadb0482b77739627d1d75c13a4b400057788435",
+    "configuration_hash": "c42fb7e7def90568d80850a63b0d10535329421b8b2396c5c1d731cd4310a4cc",
+    "dataset": "svhn",
+    "epochs": 100,
+    "method": "lora",
+    "metric_rows": 100,
+    "peak_gpu_memory_bytes": 3627540992,
+    "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/final_train/svhn/lora/job-1792992_20",
+    "runtime_seconds": 377.7631400767714,
+    "stage": "final_train",
+    "status": "PASS",
+    "test_accessed": false,
+    "timestamp": "2026-08-25T00:28:42Z"
+  }
+}
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_TRAINING_COMPLETE=final_train/svhn/lora
+=== JOB_STATISTICS ===
+=== current date     : Tue Aug 25 02:28:47 AM CEST 2026
+= Job-ID             : 1792993 on tinygpu
+= Job-Name           : aoft-p1-train
+= Job-Command        : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1_training.sbatch
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 04:00:00
+= Elapsed runtime    : 00:07:36
+= Total RAM usage    : 2.1 GiB of requested  GiB (%)   
+= Node list          : tg080
+= Subm/Elig/Start/End: 2026-08-25T02:20:59 / 2026-08-25T02:21:11 / 2026-08-25T02:21:11 / 2026-08-25T02:28:47
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc              52.5G   104.9G   209.7G        N/A     165K     500K   1,000K        N/A    
+    /home/woody           170.7G  1000.0G  1500.0G        N/A     444K   5,000K   7,500K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 3080, 00000000:B1:00.0, 3406823, 85 %, 63 %, 4028 MiB, 383485 ms
+NVIDIA GeForce RTX 3080, 00000000:B1:00.0, 3407608, 87 %, 54 %, 1208 MiB, 39690 ms

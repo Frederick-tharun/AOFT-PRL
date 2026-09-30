@@ -1,0 +1,113 @@
+### Starting TaskPrologue of job 1796272 on tg067 at Fri Aug 28 09:50:41 CEST 2026
+Running on cores 2-3,10-11,18-19,26-27 with governor ondemand
+Fri Aug 28 09:50:41 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:3B:00.0 Off |                  N/A |
+| 29%   39C    P8             10W /  250W |       1MiB /  11264MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_TRAINING_STAGE=scientific_tune
+SLURM_JOB_ID=1796272
+SLURM_ARRAY_JOB_ID=1796271
+SLURM_ARRAY_TASK_ID=0
+HOSTNAME=tg067
+DATASET=kitti
+METHOD=lora
+RUN_DIR=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora/candidate-2/job-1796271_0
+NVIDIA GeForce RTX 2080 Ti, 11264 MiB
+{
+  "batch_size": 32,
+  "dataset": "kitti",
+  "drop_path": 0.1,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "method": "lora",
+  "num_workers": 6,
+  "output_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora/candidate-2/job-1796271_0",
+  "seed": 42,
+  "stage": "tune",
+  "warmup_epochs": 10,
+  "weight_decay": 0.001
+}
+{"best_epoch": 9, "best_validation_accuracy": 83.0, "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora/candidate-2/job-1796271_0/trainable_checkpoint.pt", "configuration_hash": "db38a710011f6b503651864bd4574b0f25a0c6c268e2dd9b4259dbe7c521e1f8", "dataset": "kitti", "epochs": 100, "final_frozen_digest": "929ffc68cb0c4059d3fc5b63c283e5700e0cb822f2be85c0ee231748420eb547", "final_trainable_digest": "f5f2e4a8c17b80297c2739ce5cd5dc5d963586fbe71743623d8c9aff8cced687", "gpu_type": "NVIDIA GeForce RTX 2080 Ti", "head_parameters": 3076, "initial_frozen_digest": "929ffc68cb0c4059d3fc5b63c283e5700e0cb822f2be85c0ee231748420eb547", "initial_trainable_digest": "74c253526a6c1010acc7b08965b632915e8d934fa62bb0b72468a60a3f94a48e", "method": "lora", "peak_gpu_memory_bytes": 3626975232, "runtime_seconds": 664.824372002855, "stage": "tune", "status": "PASS", "step_diagnostic": {"finite_forward": true, "finite_gradients": true, "first_step_nonzero_gradient_parameters": 2, "head_changed": true, "head_changed_after_first_step": true, "peft_changed": true, "peft_changed_after_first_step": false, "steps_until_peft_change": 2}, "timestamp": "2026-08-28T08:02:58Z", "total_trainable_parameters": 297988, "trainable_peft_parameters": 294912}
+{
+  "best_validation_accuracy": 83.0,
+  "checkpoint_sha256": "5fdb8f35ea220c94d8610d706681eb270398e1b0093261dc70cd5ac9aafc5a5a",
+  "configuration_hash": "db38a710011f6b503651864bd4574b0f25a0c6c268e2dd9b4259dbe7c521e1f8",
+  "dataset": "kitti",
+  "epochs": 100,
+  "final_validation_accuracy": 81.5,
+  "final_validation_loss": 1.21525897026062,
+  "method": "lora",
+  "metric_rows": 100,
+  "peak_gpu_memory_bytes": 3626975232,
+  "run_dir": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part1/runs/tune/kitti/lora/candidate-2/job-1796271_0",
+  "runtime_seconds": 664.824372002855,
+  "stage": "tune",
+  "status": "PASS",
+  "test_accessed": false,
+  "timestamp": "2026-08-28T08:03:00Z",
+  "training_curve_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 100.0,
+    "final_train_loss": 0.0006628291308879852,
+    "final_train_loss_limit": 1.0,
+    "minimum_train_loss": 0.0006097808480262756,
+    "peak_train_accuracy_percent": 100.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 0.0,
+    "uses_validation_or_test_metrics": false
+  }
+}
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_TRAINING_COMPLETE=scientific_tune/kitti/lora
+=== JOB_STATISTICS ===
+=== current date     : Fri Aug 28 10:03:11 AM CEST 2026
+= Job-ID             : 1796272 on tinygpu
+= Job-Name           : aoft-p1-train
+= Job-Command        : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1_training.sbatch
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 04:00:00
+= Elapsed runtime    : 00:12:31
+= Total RAM usage    : 3.6 GiB of requested  GiB (%)   
+= Node list          : tg067
+= Subm/Elig/Start/End: 2026-08-28T09:50:39 / 2026-08-28T09:50:40 / 2026-08-28T09:50:40 / 2026-08-28T10:03:11
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc              56.4G   104.9G   209.7G        N/A     185K     500K   1,000K        N/A    
+    /home/woody           170.7G  1000.0G  1500.0G        N/A     444K   5,000K   7,500K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 3040840, 54 %, 37 %, 4138 MiB, 672480 ms

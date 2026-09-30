@@ -1,0 +1,3 @@
+matrix_type,block,source_key,orientation,vector_dimension,num_vectors,num_pairs,mean_angle,median_angle,std_angle,percentage_80_to_100_degrees
+Wq,0,Transformer/encoderblock_0/MultiHeadDotProductAttention_1/query/kernel,npz-columns,768,768,294528,90.0126461466,89.9868469238,9.3668248548,81.0449261191
+Wv,0,Transformer/encoderblock_0/MultiHeadDotProductAttention_1/value/kernel,npz-columns,768,768,294528,89.9972362980,89.9999847412,3.7324062107,97.9404335072

@@ -1,0 +1,240 @@
+### Starting TaskPrologue of job 1792680 on tg060 at Mon Aug 24 22:21:37 CEST 2026
+Running on cores 0-1,8-9,17,21,24-25 with governor ondemand
+Mon Aug 24 22:21:37 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2080 Ti     On  |   00000000:18:00.0 Off |                  N/A |
+| 40%   61C    P3             72W /  250W |       1MiB /  11264MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_DATA_BATCH=batch4
+SLURM_JOB_ID=1792680
+HOSTNAME=tg060
+CUDA_VISIBLE_DEVICES=
+===== PREPARE_AND_VALIDATE sun397 =====
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset sun397 --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources --verified-source-archive /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/SUN397.tar.gz
+Downloading and preparing dataset 36.41 GiB (download: 36.41 GiB, generated: Unknown size, total: 36.41 GiB) to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/sun397/tfds/4.0.0...
+Dataset sun397 downloaded and prepared to /home/woody/rlvl/rlvl177v/datasets/vtab_sources/tfds/sun397/tfds/4.0.0. Subsequent calls will reuse this data.
+PREPARED sun397
+COMMAND /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/.venv/bin/python -m scripts.check_vtab_aoft_loader --dataset sun397 --data-root /home/woody/rlvl/rlvl177v/datasets/vtab
+{"batch_size": 4, "dataset": "sun397", "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist", "num_workers": 0, "splits": {"test": {"batch_shape": [4, 3, 224, 224], "count": 21750, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800": {"batch_shape": [4, 3, 224, 224], "count": 800, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "train800val200": {"batch_shape": [4, 3, 224, 224], "count": 1000, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}, "val200": {"batch_shape": [4, 3, 224, 224], "count": 200, "device": "cpu", "label_batch_shape": [4], "representative_label_type": "int", "representative_shape": [3, 224, 224]}}, "status": "PASS", "transform": "AOFT resize-224/to-tensor/normalize-0.5"}
+COMMAND /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset sun397 --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources --verified-source-archive /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/SUN397.tar.gz
+SKIPPED_VALID sun397
+{
+  "actual_tfds_version": "4.0.0",
+  "aoft_loader": {
+    "batch_size": 4,
+    "dataset": "sun397",
+    "loader_class": "AOFTDatasets.VTABDataLoader.ImageFilelist",
+    "num_workers": 0,
+    "splits": {
+      "test": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 21750,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 800,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "train800val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 1000,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      },
+      "val200": {
+        "batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "count": 200,
+        "device": "cpu",
+        "label_batch_shape": [
+          4
+        ],
+        "representative_label_type": "int",
+        "representative_shape": [
+          3,
+          224,
+          224
+        ]
+      }
+    },
+    "status": "PASS",
+    "transform": "AOFT resize-224/to-tensor/normalize-0.5"
+  },
+  "class_count": 397,
+  "counts": {
+    "test": 21750,
+    "train800": 800,
+    "train800val200": 1000,
+    "val200": 200
+  },
+  "dataset": "sun397",
+  "environment": {
+    "python": "3.7.12",
+    "tensorflow": "2.7.4",
+    "tensorflow_datasets": "4.4.0+nightly",
+    "tfds_nightly_distribution": "4.4.0.dev202201080107",
+    "visible_gpus": []
+  },
+  "excluded_sources": [
+    "t/track/outdoor/sun_aophkoiosslinihb.jpg"
+  ],
+  "exclusion_log": [
+    {
+      "action": "EXCLUDED_EXACT_SOURCE",
+      "configured_source": "t/track/outdoor/sun_aophkoiosslinihb.jpg",
+      "native_value": "t/track/outdoor/sun_aophkoiosslinihb.jpg",
+      "source_position": "train:UPSTREAM_EXCLUDED_BEFORE_DECODE",
+      "split": "builder_train"
+    }
+  ],
+  "historical_builder_split_counts": {
+    "test": 21750,
+    "train": 76128,
+    "validation": 10875
+  },
+  "idempotent_second_run_status": "SKIPPED_VALID",
+  "protocol_fingerprint": "5fef0c451af591848d6c9d77e1128cdfc15a225626ae57236d2851ddf315f075",
+  "requested_tfds_builder": "sun397/tfds:4.0.0",
+  "source_acquisition": {
+    "archive_mtime_ns": 1787600389123909399,
+    "archive_path": "/home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/SUN397.tar.gz",
+    "dataset": "sun397",
+    "expected_sha256": "f404130965a7ad77bed5ececc71e720ab50f3cc1e1bb257257610d38f3b928ec",
+    "expected_size_bytes": 39077296924,
+    "mode": "VERIFIED_LOCAL_ARCHIVE",
+    "observed_sha256": "f404130965a7ad77bed5ececc71e720ab50f3cc1e1bb257257610d38f3b928ec",
+    "observed_size_bytes": 39077296924,
+    "original_source_failure": "Official Princeton SUN397.tar.gz and Partitions.zip now redirect to official paths returning HTTP 404.",
+    "source_classification": "CHECKSUM_VERIFIED_IMMUTABLE_MIRROR",
+    "source_url": "https://huggingface.co/datasets/Veiiaj3dad/CLIP-Prompt-learning-sun397/resolve/d459eb43d8525c240a1142d83938eee51a86e215/SUN397.tar.gz?download=true",
+    "status": "VERIFIED",
+    "verified_at": "2026-08-24T19:41:38Z"
+  },
+  "split_expressions": {
+    "test": "test",
+    "train800": "train[:800]",
+    "train800val200": "train[:800]+validation[:200]",
+    "val200": "validation[:200]"
+  },
+  "status": "PASS",
+  "storage_bytes": 4093305913,
+  "timestamp": "2026-08-24T22:16:43Z",
+  "validation": {
+    "class_range": [
+      0,
+      396
+    ],
+    "counts": {
+      "test.txt": 21750,
+      "train800.txt": 800,
+      "train800val200.txt": 1000,
+      "val200.txt": 200
+    },
+    "dataset": "sun397",
+    "errors": [],
+    "label_max": 396,
+    "label_min": 0,
+    "status": "PASS",
+    "unique_images": 22750,
+    "unique_labels": 397,
+    "unique_source_ids": 22750,
+    "warnings": []
+  }
+}
+{
+  "added": [],
+  "missing": [],
+  "python_files": 8266,
+  "status": "PASS"
+}
+PART1_DATA_BATCH_COMPLETE=batch4
+=== JOB_STATISTICS ===
+=== current date     : Tue Aug 25 12:17:39 AM CEST 2026
+= Job-ID             : 1792680 on tinygpu
+= Job-Name           : aoft-p1-data
+= Job-Command        : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1_data.sbatch
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 01:56:03
+= Total RAM usage    : 20.7 GiB of requested  GiB (%)   
+= Node list          : tg060
+= Subm/Elig/Start/End: 2026-08-24T22:21:07 / 2026-08-24T22:21:07 / 2026-08-24T22:21:36 / 2026-08-25T00:17:39
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc              52.5G   104.9G   209.7G        N/A     164K     500K   1,000K        N/A    
+    /home/woody           170.7G  1000.0G  1500.0G        N/A     444K   5,000K   7,500K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

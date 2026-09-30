@@ -1,0 +1,151 @@
+### Starting TaskPrologue of job 1799899 on tg085 at Tue Sep  1 19:27:46 CEST 2026
+Running on cores 2-3,18-19,34-35,50-51 with governor powersave
+Tue Sep  1 19:27:46 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:1B:00.0 Off |                  N/A |
+| 37%   66C    P0            108W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+IMPROVEMENT_PLAN=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part2_improvement/plans/final.csv
+SLURM_JOB_ID=1799899
+SLURM_ARRAY_JOB_ID=1799848
+SLURM_ARRAY_TASK_ID=34
+HOSTNAME=tg085
+CONFIG=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part2_improvement/runs/eurosat/budget_100/adapter_aoft_star/augmentation_only/seed_44/submitted_config.json
+RUN_DIR=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part2_improvement/runs/eurosat/budget_100/adapter_aoft_star/augmentation_only/seed_44
+STAGE=final
+NVIDIA GeForce RTX 3080, 10240 MiB
+{
+  "augmentation_fingerprint": "74d718fa722b48477f2a762c6de62363143aed1341c01b4a3f44fa1d0da329b0",
+  "budget": 100,
+  "category": "specialized",
+  "checkpoint": "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part2_improvement/runs/eurosat/budget_100/adapter_aoft_star/augmentation_only/seed_44/trainable_checkpoint.pt",
+  "condition": "augmentation_only",
+  "configuration_hash": "212146faa0df9f2da9b01a04ac4bd9fdfc714373ae018b0eeb1759876f347cad",
+  "dataset": "eurosat",
+  "epochs": 100,
+  "epochs_complete": 100,
+  "final_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77",
+  "final_train_accuracy_percent": 97.5,
+  "final_train_ce_loss": 0.7271856689453124,
+  "final_train_consistency_loss": 0.0025664139725267887,
+  "final_train_loss": 0.7271856689453124,
+  "final_trainable_digest": "cf776cc8ea4d22dd65d52ef3dbefebd50657ba183e9048ffb824278f44e8b656",
+  "gpu_type": "NVIDIA GeForce RTX 3080",
+  "head_parameters": 7690,
+  "initial_frozen_digest": "792adcf92c725a4860d31fb3154691d55813de9dafe4ead16d24b7c414d9be77",
+  "initial_trainable_digest": "475350a0228284572b1c8a064fde4159b87218287e998690a935249c46805cdb",
+  "lambda_consistency": 0.0,
+  "method": "adapter_aoft_star",
+  "model_parameters_finite": true,
+  "no_test_access": false,
+  "peak_gpu_memory_bytes": 6123366400,
+  "runtime_seconds": 95.41590168098628,
+  "seed": 44,
+  "slurm_array_job_id": "1799848",
+  "slurm_array_task_id": "34",
+  "slurm_job_id": "1799899",
+  "stage": "final",
+  "status": "PASS",
+  "step_diagnostic": {
+    "amp_enabled": true,
+    "finite_forward": true,
+    "finite_gradients": true,
+    "head_changed": true,
+    "nonzero_gradient_parameters": 2,
+    "peft_changed": false,
+    "two_view_batch": true
+  },
+  "subset_sha256": "cec9202f0e809205c1d0694c4f8825353b9b6eac9155cea5ca712ecbd40c5250",
+  "timestamp": "2026-09-01T17:29:36Z",
+  "total_trainable_parameters": 26218,
+  "trainable_peft_parameters": 18528,
+  "training_stability": {
+    "catastrophic_training_collapse": false,
+    "criterion": "final accuracy drop > 30 points AND final loss > max(3 * minimum loss, 1)",
+    "final_train_accuracy_percent": 97.5,
+    "final_train_loss": 0.7271856689453124,
+    "final_train_loss_limit": 2.1651434326171874,
+    "minimum_train_loss": 0.7217144775390625,
+    "peak_train_accuracy_percent": 99.0,
+    "status": "PASS",
+    "train_accuracy_drop_points": 1.5,
+    "uses_validation_or_test_metrics": false
+  },
+  "validation_accuracy_percent": null,
+  "validation_examples": null,
+  "validation_loss": null,
+  "validation_subset_sha256": ""
+}
+{
+  "augmentation_fingerprint": "74d718fa722b48477f2a762c6de62363143aed1341c01b4a3f44fa1d0da329b0",
+  "budget": 100,
+  "category": "specialized",
+  "checkpoint_sha256": "ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d",
+  "condition": "augmentation_only",
+  "configuration_hash": "212146faa0df9f2da9b01a04ac4bd9fdfc714373ae018b0eeb1759876f347cad",
+  "dataset": "eurosat",
+  "evaluation_runtime_seconds": 9.508294098995975,
+  "final_test_accuracy": 79.94444444444444,
+  "final_train_accuracy_percent": 97.5,
+  "final_train_ce_loss": 0.7271856689453124,
+  "final_train_consistency_loss": 0.0025664139725267887,
+  "final_train_loss": 0.7271856689453124,
+  "gpu_type": "NVIDIA GeForce RTX 3080",
+  "head_parameters": 7690,
+  "lambda_consistency": 0.0,
+  "method": "adapter_aoft_star",
+  "peak_gpu_memory_bytes": 6123366400,
+  "reason": "CR_AOFT_FINAL_EVALUATION",
+  "seed": 44,
+  "slurm_job_id": "1799899",
+  "status": "PASS",
+  "subset_sha256": "cec9202f0e809205c1d0694c4f8825353b9b6eac9155cea5ca712ecbd40c5250",
+  "test_examples": 5400,
+  "test_loss": 1.030228271484375,
+  "timestamp": "2026-09-01T17:29:54Z",
+  "total_trainable_parameters": 26218,
+  "trainable_peft_parameters": 18528,
+  "training_checkpoint_sha256": "3fd8511844142e6df0ffc1651ce9eb87b8c546a59644e8eadca32d763580b3f5",
+  "training_runtime_seconds": 95.41590168098628
+}
+CR_AOFT_STAGE_COMPLETE=/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/results/part2_improvement/runs/eurosat/budget_100/adapter_aoft_star/augmentation_only/seed_44
+=== JOB_STATISTICS ===
+=== current date     : Tue Sep  1 07:29:55 PM CEST 2026
+= Job-ID             : 1799899 on tinygpu
+= Job-Name           : aoft-cr
+= Job-Command        : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part2_improvement.sbatch
+= Initial workdir    : /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project
+= Queue/Partition    : work
+= Slurm account      : rlvl with QOS=normal
+= Requested resources:  for 04:00:00
+= Elapsed runtime    : 00:02:10
+= Total RAM usage    : 2.0 GiB of requested  GiB (%)   
+= Node list          : tg085
+= Subm/Elig/Start/End: 2026-09-01T18:42:47 / 2026-09-01T19:27:45 / 2026-09-01T19:27:45 / 2026-09-01T19:29:55
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody           170.7G  1000.0G  1500.0G        N/A     444K   5,000K   7,500K        N/A    
+    /home/hpc              54.1G   104.9G   209.7G        N/A     157K     500K   1,000K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 3080, 00000000:1B:00.0, 50644, 61 %, 42 %, 6606 MiB, 99965 ms
+NVIDIA GeForce RTX 3080, 00000000:1B:00.0, 51233, 59 %, 33 %, 1188 MiB, 12108 ms

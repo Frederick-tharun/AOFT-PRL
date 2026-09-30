@@ -1,0 +1,76 @@
+2026-08-24 21:11:08.843827: W tensorflow/core/platform/cloud/google_auth_provider.cc:184] All attempts to get a Google authentication bearer token failed, returning an empty token. Retrieving token from files failed with "NOT_FOUND: Could not locate the credentials file.". Retrieving token from GCE failed with "ABORTED: All 10 retry attempts failed. The last failure: Error executing an HTTP request: HTTP response code 503 with body '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<meta type="copyright" content="Copyright (C) 1996-2021 The Squid Software Foundation and contributors">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>ERROR: The requested URL could not be retrieved</title>
+<style type="text/css"><!-- 
+ /*
+ * Copyright (C) 1996-2025 The Squid Software Foundation and contributors
+ *
+ * Squid software is distributed under GPLv2+ lice'".
+2026-08-24 21:11:23.981039: W tensorflow/core/platform/cloud/google_auth_provider.cc:184] All attempts to get a Google authentication bearer token failed, returning an empty token. Retrieving token from files failed with "NOT_FOUND: Could not locate the credentials file.". Retrieving token from GCE failed with "ABORTED: All 10 retry attempts failed. The last failure: Error executing an HTTP request: HTTP response code 503 with body '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<meta type="copyright" content="Copyright (C) 1996-2021 The Squid Software Foundation and contributors">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>ERROR: The requested URL could not be retrieved</title>
+<style type="text/css"><!-- 
+ /*
+ * Copyright (C) 1996-2025 The Squid Software Foundation and contributors
+ *
+ * Squid software is distributed under GPLv2+ lice'".
+
+Dl Completed...: 0 url [00:00, ? url/s]
+
+Dl Size...: 0 MiB [00:00, ? MiB/s][A
+
+
+Extraction completed...: 0 file [00:00, ? file/s][A[A
+Extraction completed...: 0 file [00:00, ? file/s]
+
+Dl Size...: 0 MiB [00:00, ? MiB/s]
+
+Dl Completed...: 0 url [00:00, ? url/s]
+Traceback (most recent call last):
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py", line 511, in <module>
+    raise SystemExit(main())
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py", line 501, in main
+    verified_source_archive=args.verified_source_archive,
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py", line 337, in prepare_dataset
+    builder.download_and_prepare()
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/dataset_builder.py", line 463, in download_and_prepare
+    download_config=download_config,
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/dataset_builder.py", line 1157, in _download_and_prepare
+    dl_manager, **optional_pipeline_kwargs)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/image_classification/eurosat.py", line 127, in _split_generators
+    path = dl_manager.download_and_extract(self.builder_config.download_url)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/download_manager.py", line 634, in download_and_extract
+    return _map_promise(self._download_extract, url_or_urls)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/download_manager.py", line 766, in _map_promise
+    all_promises = tf.nest.map_structure(map_fn, all_inputs)  # Apply the function
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow/python/util/nest.py", line 869, in map_structure
+    structure[0], [func(*x) for x in entries],
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow/python/util/nest.py", line 869, in <listcomp>
+    structure[0], [func(*x) for x in entries],
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/utils/py_utils.py", line 457, in lock_decorated
+    return fn(*args, **kwargs)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/download_manager.py", line 501, in _download_extract
+    return self._download(resource).then(callback)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/utils/py_utils.py", line 457, in lock_decorated
+    return fn(*args, **kwargs)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/download_manager.py", line 331, in _download
+    url, sha256=hashlib.sha256(url.encode('utf-8')).hexdigest())
+AttributeError: 'NoneType' object has no attribute 'encode'
+Traceback (most recent call last):
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 557, in <module>
+    raise SystemExit(main())
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 545, in main
+    result = prepare_one(args.dataset)
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 398, in prepare_one
+    first = _run_checked(prepare)
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 251, in _run_checked
+    raise RuntimeError("command exited {}: {}".format(result.returncode, " ".join(command)))
+RuntimeError: command exited 1: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset eurosat --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources --verified-source-archive /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/EuroSAT.zip

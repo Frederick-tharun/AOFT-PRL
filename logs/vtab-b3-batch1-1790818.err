@@ -1,0 +1,157 @@
+2026-08-23 16:49:12.736467: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5a87a9e37090 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001261 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 16:50:14.217098: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5a87a9e37090 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001194 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 16:51:16.355893: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5a87a9e37090 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001024 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 16:52:18.369460: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5a87a9e37090 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.006576 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 16:53:20.025980: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5a87a9e37090 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001047 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 16:54:22.024585: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5a87a9e37090 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001015 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 16:55:26.961842: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5a87a9e37090 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001154 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 16:56:34.183042: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5a87a9e37090 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001228 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 16:57:48.106638: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5a87a9e37090 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001037 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 16:59:14.951243: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5a87a9e37090 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001048 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:00:48.463242: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5a87a9e37090 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001151 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:01:56.484738: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6be850 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001032 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:02:57.186778: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6be850 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001245 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:03:59.318507: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6be850 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001045 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:05:00.051669: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6be850 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.00121 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:06:02.947038: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6be850 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001213 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:07:06.481460: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6be850 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001132 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:08:11.229661: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6be850 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001137 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:09:19.576692: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6be850 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001107 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:10:33.700459: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6be850 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001088 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:12:01.444461: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6be850 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001063 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:13:35.278646: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6be850 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/dataset_info%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001195 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:14:36.747110: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6b4d00 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/datasets%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.000913 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:15:38.736921: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6b4d00 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/datasets%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001152 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:16:40.051853: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6b4d00 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/datasets%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001033 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:17:42.558808: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6b4d00 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/datasets%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001285 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:18:44.585255: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6b4d00 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/datasets%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001223 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:19:48.382712: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6b4d00 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/datasets%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001272 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:20:52.838450: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6b4d00 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/datasets%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.00118 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:22:01.266142: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6b4d00 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/datasets%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001089 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:23:15.919292: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6b4d00 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/datasets%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001154 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:24:42.953459: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6b4d00 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/datasets%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.00119 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+2026-08-23 17:26:16.659054: E tensorflow/core/platform/cloud/curl_http_request.cc:614] The transmission  of request 0x5bb7db6b4d00 (URI: https://www.googleapis.com/storage/v1/b/tfds-data/o/datasets%2Fdtd%2F3.0.1?fields=size%2Cgeneration%2Cupdated) has been stuck at 0 of 0 bytes for 61 seconds and will be aborted. CURL timing information: lookup time: 0.001192 (No error), connect time: 0 (No error), pre-transfer time: 0 (No error), start-transfer time: 0 (No error)
+
+Dl Completed...: 0 url [00:00, ? url/s]
+
+Dl Size...: 0 MiB [00:00, ? MiB/s][A
+
+
+Extraction completed...: 0 file [00:00, ? file/s][A[A
+Dl Completed...:   0%|          | 0/1 [00:00<?, ? url/s]
+
+Dl Size...: 0 MiB [00:00, ? MiB/s][A
+
+
+Extraction completed...: 0 file [00:00, ? file/s][A[A
+Extraction completed...: 0 file [02:15, ? file/s]
+
+Dl Size...: 0 MiB [02:15, ? MiB/s]
+
+Dl Completed...:   0%|          | 0/1 [02:15<?, ? url/s]
+Traceback (most recent call last):
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/urllib3/connection.py", line 207, in _new_conn
+    socket_options=self.socket_options,
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [Errno 110] Connection timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/urllib3/connectionpool.py", line 803, in urlopen
+    **response_kw,
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/urllib3/connectionpool.py", line 492, in _make_request
+    raise new_e
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/urllib3/connectionpool.py", line 468, in _make_request
+    self._validate_conn(conn)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/urllib3/connectionpool.py", line 1097, in _validate_conn
+    conn.connect()
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/urllib3/connection.py", line 611, in connect
+    self.sock = sock = self._new_conn()
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/urllib3/connection.py", line 220, in _new_conn
+    ) from e
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPSConnection object at 0x70f831c67a90>: Failed to establish a new connection: [Errno 110] Connection timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/requests/adapters.py", line 497, in send
+    chunked=chunked,
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/urllib3/connectionpool.py", line 846, in urlopen
+    method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/urllib3/util/retry.py", line 515, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.robots.ox.ac.uk', port=443): Max retries exceeded with url: /~vgg/data/dtd/download/dtd-r1.0.1.tar.gz (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x70f831c67a90>: Failed to establish a new connection: [Errno 110] Connection timed out'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py", line 361, in <module>
+    raise SystemExit(main())
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py", line 351, in main
+    force=args.force,
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py", line 215, in prepare_dataset
+    builder.download_and_prepare()
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/dataset_builder.py", line 463, in download_and_prepare
+    download_config=download_config,
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/dataset_builder.py", line 1157, in _download_and_prepare
+    dl_manager, **optional_pipeline_kwargs)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/image_classification/dtd.py", line 65, in _split_generators
+    data_path = dl_manager.download_and_extract(_DATA_URL)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/download_manager.py", line 634, in download_and_extract
+    return _map_promise(self._download_extract, url_or_urls)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/download_manager.py", line 767, in _map_promise
+    res = tf.nest.map_structure(lambda p: p.get(), all_promises)  # Wait promises
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow/python/util/nest.py", line 869, in map_structure
+    structure[0], [func(*x) for x in entries],
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow/python/util/nest.py", line 869, in <listcomp>
+    structure[0], [func(*x) for x in entries],
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/download_manager.py", line 767, in <lambda>
+    res = tf.nest.map_structure(lambda p: p.get(), all_promises)  # Wait promises
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/promise/promise.py", line 512, in get
+    return self._target_settled_value(_raise=True)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/promise/promise.py", line 516, in _target_settled_value
+    return self._target()._settled_value(_raise)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/promise/promise.py", line 226, in _settled_value
+    reraise(type(raise_val), raise_val, self._traceback)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/six.py", line 724, in reraise
+    raise value
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/promise/promise.py", line 844, in handle_future_result
+    resolve(future.result())
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/concurrent/futures/_base.py", line 428, in result
+    return self.__get_result()
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/concurrent/futures/_base.py", line 384, in __get_result
+    raise self._exception
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/concurrent/futures/thread.py", line 57, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/downloader.py", line 216, in _sync_download
+    with _open_url(url, verify=verify) as (response, iter_content):
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/contextlib.py", line 112, in __enter__
+    return next(self.gen)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/tensorflow_datasets/core/download/downloader.py", line 277, in _open_with_requests
+    with session.get(url, stream=True, **kwargs) as response:
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/site-packages/requests/adapters.py", line 519, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='www.robots.ox.ac.uk', port=443): Max retries exceeded with url: /~vgg/data/dtd/download/dtd-r1.0.1.tar.gz (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x70f831c67a90>: Failed to establish a new connection: [Errno 110] Connection timed out'))
+B3 BATCH 1 FAIL: command exited 1: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset dtd --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources
+Traceback (most recent call last):
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_vtab_b3_batch1.py", line 517, in <module>
+    raise SystemExit(main())
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_vtab_b3_batch1.py", line 354, in main
+    first_prepare = run_checked(prepare_command, repo_root)
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_vtab_b3_batch1.py", line 69, in run_checked
+    "command exited {}: {}".format(result.returncode, " ".join(command))
+RuntimeError: command exited 1: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset dtd --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources

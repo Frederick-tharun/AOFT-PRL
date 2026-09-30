@@ -1,0 +1,34 @@
+2026-08-24 22:18:08.098099: W tensorflow/core/platform/cloud/google_auth_provider.cc:184] All attempts to get a Google authentication bearer token failed, returning an empty token. Retrieving token from files failed with "NOT_FOUND: Could not locate the credentials file.". Retrieving token from GCE failed with "ABORTED: All 10 retry attempts failed. The last failure: Error executing an HTTP request: HTTP response code 503 with body '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<meta type="copyright" content="Copyright (C) 1996-2021 The Squid Software Foundation and contributors">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>ERROR: The requested URL could not be retrieved</title>
+<style type="text/css"><!-- 
+ /*
+ * Copyright (C) 1996-2025 The Squid Software Foundation and contributors
+ *
+ * Squid software is distributed under GPLv2+ lice'".
+2026-08-24 22:18:22.930312: W tensorflow/core/platform/cloud/google_auth_provider.cc:184] All attempts to get a Google authentication bearer token failed, returning an empty token. Retrieving token from files failed with "NOT_FOUND: Could not locate the credentials file.". Retrieving token from GCE failed with "ABORTED: All 10 retry attempts failed. The last failure: Error executing an HTTP request: HTTP response code 503 with body '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<meta type="copyright" content="Copyright (C) 1996-2021 The Squid Software Foundation and contributors">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>ERROR: The requested URL could not be retrieved</title>
+<style type="text/css"><!-- 
+ /*
+ * Copyright (C) 1996-2025 The Squid Software Foundation and contributors
+ *
+ * Squid software is distributed under GPLv2+ lice'".
+Traceback (most recent call last):
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "/home/woody/rlvl/rlvl177v/envs/vtab-legacy/lib/python3.7/runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 938, in <module>
+    raise SystemExit(main())
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 916, in main
+    result = prepare_one(args.dataset)
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 403, in prepare_one
+    first = _run_checked(prepare)
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 256, in _run_checked
+    raise RuntimeError("command exited {}: {}".format(result.returncode, " ".join(command)))
+RuntimeError: command exited 1: /home/woody/rlvl/rlvl177v/envs/vtab-legacy/bin/python /home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/prepare_vtab_data.py --dataset sun397 --data-root /home/woody/rlvl/rlvl177v/datasets/vtab --source-root /home/woody/rlvl/rlvl177v/datasets/vtab_sources --verified-source-archive /home/woody/rlvl/rlvl177v/datasets/vtab_sources/verified_archives/SUN397.tar.gz

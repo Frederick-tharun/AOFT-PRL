@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 939, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 927, in main
+    result = validate_final_run(args.run_dir)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hpc/rlvl/rlvl177v/PRL/AOFT_Project/scripts/run_part1.py", line 762, in validate_final_run
+    if TEST_ACCESS_LOG.is_file():
+       ^^^^^^^^^^^^^^^
+NameError: name 'TEST_ACCESS_LOG' is not defined
